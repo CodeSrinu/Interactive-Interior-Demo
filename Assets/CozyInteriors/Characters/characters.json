@@ -1,0 +1,280 @@
+[
+  {
+    "bones": 22,
+    "clips": [
+      {
+        "fps": 30,
+        "frames": 90,
+        "ground_speed": null,
+        "loop": true,
+        "name": "Idle"
+      },
+      {
+        "fps": 30,
+        "frames": 30,
+        "ground_speed": 1.4,
+        "loop": true,
+        "name": "Walk"
+      },
+      {
+        "fps": 30,
+        "frames": 90,
+        "ground_speed": null,
+        "loop": true,
+        "name": "Talk"
+      },
+      {
+        "fps": 30,
+        "frames": 60,
+        "ground_speed": null,
+        "loop": true,
+        "name": "Sweep"
+      }
+    ],
+    "fbx": "CI_Parent/CI_Parent.fbx",
+    "foot_y_m": 0.0774,
+    "glb": "CI_Parent/CI_Parent.glb",
+    "height_m": 1.72,
+    "name": "CI_Parent",
+    "rig": "humanoid",
+    "role": "npc",
+    "tris": {
+      "lod0": 2050,
+      "lod1": 1100
+    }
+  },
+  {
+    "bones": 22,
+    "clips": [
+      {
+        "fps": 30,
+        "frames": 90,
+        "ground_speed": null,
+        "loop": true,
+        "name": "Idle"
+      },
+      {
+        "fps": 30,
+        "frames": 30,
+        "ground_speed": 0.7478,
+        "loop": true,
+        "name": "Walk"
+      },
+      {
+        "fps": 30,
+        "frames": 20,
+        "ground_speed": 1.7092,
+        "loop": true,
+        "name": "Run"
+      },
+      {
+        "fps": 30,
+        "frames": 90,
+        "ground_speed": null,
+        "loop": true,
+        "name": "Talk"
+      }
+    ],
+    "fbx": "CI_Child/CI_Child.fbx",
+    "foot_y_m": 0.0495,
+    "glb": "CI_Child/CI_Child.glb",
+    "height_m": 1.1,
+    "name": "CI_Child",
+    "rig": "humanoid",
+    "role": "child",
+    "tris": {
+      "lod0": 2474,
+      "lod1": 1244
+    }
+  },
+  {
+    "bones": 22,
+    "clips": [
+      {
+        "fps": 30,
+        "frames": 90,
+        "ground_speed": null,
+        "loop": true,
+        "name": "Idle"
+      },
+      {
+        "fps": 30,
+        "frames": 30,
+        "ground_speed": 1.1163,
+        "loop": true,
+        "name": "Walk"
+      },
+      {
+        "fps": 30,
+        "frames": 90,
+        "ground_speed": null,
+        "loop": true,
+        "name": "Talk"
+      },
+      {
+        "fps": 30,
+        "frames": 90,
+        "ground_speed": null,
+        "loop": true,
+        "name": "Sit"
+      }
+    ],
+    "fbx": "CI_Grandparent/CI_Grandparent.fbx",
+    "foot_y_m": 0.0702,
+    "glb": "CI_Grandparent/CI_Grandparent.glb",
+    "height_m": 1.56,
+    "name": "CI_Grandparent",
+    "rig": "humanoid",
+    "role": "npc",
+    "tris": {
+      "lod0": 2164,
+      "lod1": 1136
+    }
+  },
+  {
+    "bones": 22,
+    "clips": [
+      {
+        "fps": 30,
+        "frames": 90,
+        "ground_speed": null,
+        "loop": true,
+        "name": "Idle"
+      },
+      {
+        "fps": 30,
+        "frames": 30,
+        "ground_speed": 1.4,
+        "loop": true,
+        "name": "Walk"
+      },
+      {
+        "fps": 30,
+        "frames": 90,
+        "ground_speed": null,
+        "loop": true,
+        "name": "Talk"
+      },
+      {
+        "fps": 30,
+        "frames": 60,
+        "ground_speed": null,
+        "loop": true,
+        "name": "Stir"
+      }
+    ],
+    "fbx": "CI_Barista/CI_Barista.fbx",
+    "foot_y_m": 0.0756,
+    "glb": "CI_Barista/CI_Barista.glb",
+    "height_m": 1.68,
+    "name": "CI_Barista",
+    "rig": "humanoid",
+    "role": "npc",
+    "tris": {
+      "lod0": 2500,
+      "lod1": 1354
+    }
+  },
+  {
+    "bones": 20,
+    "clips": [
+      {
+        "fps": 30,
+        "frames": 90,
+        "ground_speed": null,
+        "loop": true,
+        "name": "Idle"
+      },
+      {
+        "fps": 30,
+        "frames": 12,
+        "ground_speed": 0.5413,
+        "loop": true,
+        "name": "Walk"
+      },
+      {
+        "fps": 30,
+        "frames": 18,
+        "ground_speed": 0.9329,
+        "loop": true,
+        "name": "Run"
+      },
+      {
+        "fps": 30,
+        "frames": 60,
+        "ground_speed": null,
+        "loop": true,
+        "name": "Eat"
+      },
+      {
+        "fps": 30,
+        "frames": 90,
+        "ground_speed": null,
+        "loop": true,
+        "name": "Sit"
+      },
+      {
+        "fps": 30,
+        "frames": 120,
+        "ground_speed": null,
+        "loop": true,
+        "name": "Sleep"
+      }
+    ],
+    "fbx": "CI_Cat/CI_Cat.fbx",
+    "foot_y_m": null,
+    "glb": "CI_Cat/CI_Cat.glb",
+    "height_m": 0.3,
+    "name": "CI_Cat",
+    "rig": "generic",
+    "role": "animal",
+    "tris": {
+      "lod0": 1140,
+      "lod1": 564
+    }
+  },
+  {
+    "bones": 20,
+    "clips": [
+      {
+        "fps": 30,
+        "frames": 90,
+        "ground_speed": null,
+        "loop": true,
+        "name": "Idle"
+      },
+      {
+        "fps": 30,
+        "frames": 12,
+        "ground_speed": 0.8895,
+        "loop": true,
+        "name": "Walk"
+      },
+      {
+        "fps": 30,
+        "frames": 18,
+        "ground_speed": 1.5328,
+        "loop": true,
+        "name": "Run"
+      },
+      {
+        "fps": 30,
+        "frames": 60,
+        "ground_speed": null,
+        "loop": true,
+        "name": "Eat"
+      }
+    ],
+    "fbx": "CI_Dog/CI_Dog.fbx",
+    "foot_y_m": null,
+    "glb": "CI_Dog/CI_Dog.glb",
+    "height_m": 0.5,
+    "name": "CI_Dog",
+    "rig": "generic",
+    "role": "animal",
+    "tris": {
+      "lod0": 1124,
+      "lod1": 560
+    }
+  }
+]

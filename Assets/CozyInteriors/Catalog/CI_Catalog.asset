@@ -1,0 +1,4403 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 797c3362889854d83a3a06799a5821fd, type: 3}
+  m_Name: CI_Catalog
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.CozyCatalog
+  entries:
+  - id: CI_Bakery_Baguette_Basket
+    displayName: Baguette Basket
+    room: Bakery
+    function: baguette basket
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.313, y: 0.297}
+    height: 0.579
+    surfaces: []
+    icon: {fileID: 2800000, guid: c5400d3b82f9c41709f2dccfa5a6c427, type: 3}
+    prefab: {fileID: 8250484480502952507, guid: c0ee0985e32e14aed9241b2dc26ea7de, type: 3}
+  - id: CI_Bakery_BreadBasket_Wicker
+    displayName: Bread Basket Wicker
+    room: Bakery
+    function: bread basket
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.423, y: 0.317}
+    height: 0.115
+    surfaces: []
+    icon: {fileID: 2800000, guid: 5629a72a013404dcab7824903e8ed586, type: 3}
+    prefab: {fileID: 5332102345333372013, guid: 863d053d0ee7042bc9fa79108665f820, type: 3}
+  - id: CI_Bakery_BreadRack
+    displayName: Bread Rack
+    room: Bakery
+    function: bread rack
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1, y: 0.42}
+    height: 1.76
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.455
+        y: -0.165
+        width: 0.91
+        height: 0.33
+      height: 0.158
+    - rect:
+        serializedVersion: 2
+        x: -0.455
+        y: -0.165
+        width: 0.91
+        height: 0.33
+      height: 0.548
+    - rect:
+        serializedVersion: 2
+        x: -0.455
+        y: -0.165
+        width: 0.91
+        height: 0.33
+      height: 0.938
+    - rect:
+        serializedVersion: 2
+        x: -0.455
+        y: -0.165
+        width: 0.91
+        height: 0.33
+      height: 1.328
+    - rect:
+        serializedVersion: 2
+        x: -0.5
+        y: -0.21
+        width: 1
+        height: 0.39
+      height: 1.7
+    icon: {fileID: 2800000, guid: 8ae3b536d797341f086f9d59c56d2b19, type: 3}
+    prefab: {fileID: 1280908080136638829, guid: 3faa984e987fa4171b02f44c2df955b6, type: 3}
+  - id: CI_Bakery_BreadShelves_Wall
+    displayName: Bread Shelves Wall
+    room: Bakery
+    function: bread shelves
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 1.4, y: 0.32}
+    height: 1.1
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.67
+        y: -0.297
+        width: 1.34
+        height: 0.27699998
+      height: -0.484
+    - rect:
+        serializedVersion: 2
+        x: -0.67
+        y: -0.227
+        width: 1.34
+        height: 0.207
+      height: -0.148
+    - rect:
+        serializedVersion: 2
+        x: -0.67
+        y: -0.187
+        width: 1.34
+        height: 0.16700001
+      height: 0.176
+    icon: {fileID: 2800000, guid: acb8287d71ad0482da21ee2af905f15f, type: 3}
+    prefab: {fileID: 2991327557786488466, guid: 5d90ae54de4ee4dcfa7739dff796bf9b, type: 3}
+  - id: CI_Bakery_Bun_Tray
+    displayName: Bun Tray
+    room: Bakery
+    function: bun tray
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.42, y: 0.3}
+    height: 0.074
+    surfaces: []
+    icon: {fileID: 2800000, guid: 46d121f2b964e4468a6e6979bc4f4879, type: 3}
+    prefab: {fileID: 526733332694663885, guid: a1daecc2c98c646be80ea6ba3beae5a6, type: 3}
+  - id: CI_Bakery_CakeBox_Stack
+    displayName: Cake Box Stack
+    room: Bakery
+    function: cake boxes
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.321, y: 0.302}
+    height: 0.334
+    surfaces: []
+    icon: {fileID: 2800000, guid: fab327408a9344a7bbe138a62a3f6b47, type: 3}
+    prefab: {fileID: 3609076864970563625, guid: 1d3032d238d3a4ba8ac07da62d08eff9, type: 3}
+  - id: CI_Bakery_Cake_Stand
+    displayName: Cake Stand
+    room: Bakery
+    function: cake stand
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.32, y: 0.304}
+    height: 0.246
+    surfaces: []
+    icon: {fileID: 2800000, guid: 6cffd81101d0d475890967bddc8e18ca, type: 3}
+    prefab: {fileID: 4175452008946551485, guid: d05d65af0580e4e69aa32697cae4ce58, type: 3}
+  - id: CI_Bakery_CashRegister
+    displayName: Cash Register
+    room: Bakery
+    function: cash register
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.427, y: 0.432}
+    height: 0.4
+    surfaces: []
+    icon: {fileID: 2800000, guid: 35c40ce7fe77e4a14ae8d7290d7638f0, type: 3}
+    prefab: {fileID: 2845895615727594527, guid: 20f04d82278a542ee86afa7c53a1d1e2, type: 3}
+  - id: CI_Bakery_CookieJar
+    displayName: Cookie Jar
+    room: Bakery
+    function: cookie jar
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.13, y: 0.13}
+    height: 0.196
+    surfaces: []
+    icon: {fileID: 2800000, guid: 58023eb336f114bd682c9352aedcc18a, type: 3}
+    prefab: {fileID: 6090546410598350575, guid: 2c50ef8cf7f1d49268e7134ec1e882de, type: 3}
+  - id: CI_Bakery_CoolingRack
+    displayName: Cooling Rack
+    room: Bakery
+    function: cooling rack
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.46, y: 0.326}
+    height: 0.052
+    surfaces: []
+    icon: {fileID: 2800000, guid: 0cb28c23eba754452b8e11021564cbff, type: 3}
+    prefab: {fileID: 5065120300643651804, guid: 46f19738412f6496bbb0cba885a5e1bd, type: 3}
+  - id: CI_Bakery_Croissant_Tray
+    displayName: Croissant Tray
+    room: Bakery
+    function: croissant tray
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.42, y: 0.3}
+    height: 0.064
+    surfaces: []
+    icon: {fileID: 2800000, guid: 66780f7007e1d46f587f0ba604600fd1, type: 3}
+    prefab: {fileID: 3860127556495602828, guid: 7724e0f5e15544d13a0330494fab697e, type: 3}
+  - id: CI_Bakery_Cupcake_Tray
+    displayName: Cupcake Tray
+    room: Bakery
+    function: cupcake tray
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.4, y: 0.28}
+    height: 0.104
+    surfaces: []
+    icon: {fileID: 2800000, guid: 5dbf92e48cf26490d82d1e38501525b5, type: 3}
+    prefab: {fileID: 2464574793394554308, guid: b88a6a5d83cd44debbb7973a87561c88, type: 3}
+  - id: CI_Bakery_DeckOven
+    displayName: Deck Oven
+    room: Bakery
+    function: deck oven
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1.5, y: 0.922}
+    height: 1.9
+    surfaces: []
+    icon: {fileID: 2800000, guid: 09c689e3d14f74fd39dd5cc180fac63b, type: 3}
+    prefab: {fileID: 5047465531901149614, guid: cea3b98c251714c61959a6333e5f4af1, type: 3}
+  - id: CI_Bakery_DisplayCounter_Glass
+    displayName: Display Counter Glass
+    room: Bakery
+    function: display counter
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 1.5, y: 0.7}
+    height: 1
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.75
+        y: -0.12
+        width: 1.5
+        height: 0.47
+      height: 1
+    icon: {fileID: 2800000, guid: aeba06b39b4854d83a4c4343bb758e59, type: 3}
+    prefab: {fileID: 6544925819481895915, guid: 48058ef84b5de4c329d4c247c9dcf93d, type: 3}
+  - id: CI_Bakery_DoughMixer
+    displayName: Dough Mixer
+    room: Bakery
+    function: dough mixer
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.56, y: 0.866}
+    height: 1.27
+    surfaces: []
+    icon: {fileID: 2800000, guid: 38a661c56eb614d459938745d51bfabb, type: 3}
+    prefab: {fileID: 4134791132457333677, guid: 0160f72e77c9f45ae911691fffea1ed5, type: 3}
+  - id: CI_Bakery_Dough_Board
+    displayName: Dough Board
+    room: Bakery
+    function: dough board
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.48, y: 0.387}
+    height: 0.095
+    surfaces: []
+    icon: {fileID: 2800000, guid: d32e86425e3924639badabcb7e64e7ec, type: 3}
+    prefab: {fileID: 6820532538610333840, guid: 6ce9d89434d194dd08935c935f442e44, type: 3}
+  - id: CI_Bakery_EggCrate
+    displayName: Egg Crate
+    room: Bakery
+    function: egg crate
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.31, y: 0.16}
+    height: 0.068
+    surfaces: []
+    icon: {fileID: 2800000, guid: 889c0c6c0a2af43019492a2a94361b6d, type: 3}
+    prefab: {fileID: 3235305839194533912, guid: a092be1a668cf4a798a5108384b916a5, type: 3}
+  - id: CI_Bakery_FlourBin
+    displayName: Flour Bin
+    room: Bakery
+    function: flour bin
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.576, y: 0.481}
+    height: 1.176
+    surfaces: []
+    icon: {fileID: 2800000, guid: ffa694f961ba4437dbc5b389d1296f8c, type: 3}
+    prefab: {fileID: 4225413092599770408, guid: 0f9b52385e0f1466fafb6e23c6af7ab0, type: 3}
+  - id: CI_Bakery_FlourSacks
+    displayName: Flour Sacks
+    room: Bakery
+    function: flour sacks
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.617, y: 0.716}
+    height: 0.36
+    surfaces: []
+    icon: {fileID: 2800000, guid: 32aba4d1245384aa0bb97efbc3ea7019, type: 3}
+    prefab: {fileID: 9061130896330978326, guid: fcbd084d8f27b42febf4e9ba3797eb79, type: 3}
+  - id: CI_Bakery_FruitPie
+    displayName: Fruit Pie
+    room: Bakery
+    function: fruit pie
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.243, y: 0.231}
+    height: 0.052
+    surfaces: []
+    icon: {fileID: 2800000, guid: 968da012222014a33ba8266d5431034f, type: 3}
+    prefab: {fileID: 1416073897728853654, guid: 9debd9eeaa00848e7806121d7d0e27e5, type: 3}
+  - id: CI_Bakery_Loaf_Braided
+    displayName: Loaf Braided
+    room: Bakery
+    function: braided loaf
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.336, y: 0.122}
+    height: 0.091
+    surfaces: []
+    icon: {fileID: 2800000, guid: adfb4cff559774d75b7463ea5e637832, type: 3}
+    prefab: {fileID: 6440809349892884252, guid: c683165d4823c4cef89407679002d28c, type: 3}
+  - id: CI_Bakery_Loaf_Round
+    displayName: Loaf Round
+    room: Bakery
+    function: bread loaf
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.207, y: 0.207}
+    height: 0.096
+    surfaces: []
+    icon: {fileID: 2800000, guid: e5ba1387e771142708b46586e1fd62f0, type: 3}
+    prefab: {fileID: 3415926805687499691, guid: 947e531a90176483eaded74b3230ed93, type: 3}
+  - id: CI_Bakery_MeasuringJug
+    displayName: Measuring Jug
+    room: Bakery
+    function: measuring jug
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.185, y: 0.126}
+    height: 0.158
+    surfaces: []
+    icon: {fileID: 2800000, guid: 00795a6496eac4148be61777ee72f579, type: 3}
+    prefab: {fileID: 6614067602418589152, guid: 51e09f38f3a474d8c9eaa06f6203d7e5, type: 3}
+  - id: CI_Bakery_MenuBoard
+    displayName: Menu Board
+    room: Bakery
+    function: menu board
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.9, y: 0.04}
+    height: 0.723
+    surfaces: []
+    icon: {fileID: 2800000, guid: 3abf823d3ede34afeb5e1f20585a2e22, type: 3}
+    prefab: {fileID: 8821521015526518814, guid: 6e371a8df95a444f19b3706f8d5773cd, type: 3}
+  - id: CI_Bakery_MixingBowl_Whisk
+    displayName: Mixing Bowl Whisk
+    room: Bakery
+    function: mixing bowl
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.26, y: 0.26}
+    height: 0.198
+    surfaces: []
+    icon: {fileID: 2800000, guid: f0dc8f861db8a4ba6822c79e67bd4447, type: 3}
+    prefab: {fileID: 7108061035955977667, guid: d5de2bd25bca84da3b74cb29874a98b8, type: 3}
+  - id: CI_Bakery_OvenPeel
+    displayName: Oven Peel
+    room: Bakery
+    function: oven peel
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.3, y: 0.025}
+    height: 1.603
+    surfaces: []
+    icon: {fileID: 2800000, guid: 667a820ea2d91437a9d690fd954b3a2b, type: 3}
+    prefab: {fileID: 3042498532279884707, guid: e9a91b1a59ce041faa5c05ac059125eb, type: 3}
+  - id: CI_Bakery_PaperBag_Stack
+    displayName: Paper Bag Stack
+    room: Bakery
+    function: paper bags
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.272, y: 0.163}
+    height: 0.251
+    surfaces: []
+    icon: {fileID: 2800000, guid: 0be94a829dc804c29a6740d3ba60bc28, type: 3}
+    prefab: {fileID: 8419679213182885044, guid: fd21d3aaca2c04d0eb5e27700d2c6e24, type: 3}
+  - id: CI_Bakery_PriceBoard_Small
+    displayName: Price Board Small
+    room: Bakery
+    function: price board
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.18, y: 0.06}
+    height: 0.198
+    surfaces: []
+    icon: {fileID: 2800000, guid: 8c9f34a9b52d140e9a77eebec629e2fc, type: 3}
+    prefab: {fileID: 951622418844464158, guid: 9536e8144b77f415baf49482a494a989, type: 3}
+  - id: CI_Bakery_ProofingTrolley
+    displayName: Proofing Trolley
+    room: Bakery
+    function: proofing trolley
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.64, y: 0.54}
+    height: 1.6
+    surfaces: []
+    icon: {fileID: 2800000, guid: 3f1ead5416430476fb8202d3744a8c68, type: 3}
+    prefab: {fileID: 4691497399210522480, guid: f94f256837cb14976810cd34f1f55660, type: 3}
+  - id: CI_Bakery_RollingPin
+    displayName: Rolling Pin
+    room: Bakery
+    function: rolling pin
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.44, y: 0.064}
+    height: 0.062
+    surfaces: []
+    icon: {fileID: 2800000, guid: 9139dff8a726b46b9b40a435b58b6fab, type: 3}
+    prefab: {fileID: 7632026934200254242, guid: 038ed7aad25ce4028afcbb402ed33362, type: 3}
+  - id: CI_Bakery_SackTrolley
+    displayName: Sack Trolley
+    room: Bakery
+    function: sack trolley
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.545, y: 0.556}
+    height: 1.275
+    surfaces: []
+    icon: {fileID: 2800000, guid: 89a0d5cdc11e4456b8bdba4c26b62b07, type: 3}
+    prefab: {fileID: 7675847522449709770, guid: 6bad72aed4a854218b33cd4ec3d25800, type: 3}
+  - id: CI_Bakery_Scale
+    displayName: Scale
+    room: Bakery
+    function: scale
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.493, y: 0.206}
+    height: 0.37
+    surfaces: []
+    icon: {fileID: 2800000, guid: 2c28600c0bad84bf6abd489be9cb11cc, type: 3}
+    prefab: {fileID: 7431832486892245408, guid: 4af8e69fb0783497599acc813c2682ff, type: 3}
+  - id: CI_Bakery_TillCounter
+    displayName: Till Counter
+    room: Bakery
+    function: till counter
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 1.4, y: 0.7}
+    height: 1
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.7
+        y: -0.35
+        width: 1.4
+        height: 0.7
+      height: 1
+    icon: {fileID: 2800000, guid: bb3367c1fb1714fc2b165666442de654, type: 3}
+    prefab: {fileID: 7021825032733476034, guid: 8c84b50fb868f492986252a47efecac2, type: 3}
+  - id: CI_Bakery_WorkTable_Floured
+    displayName: Work Table Floured
+    room: Bakery
+    function: work table
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 1.8, y: 0.8}
+    height: 1.012
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.9
+        y: -0.4
+        width: 1.8
+        height: 0.8
+      height: 0.9
+    - rect:
+        serializedVersion: 2
+        x: -0.8
+        y: -0.3
+        width: 1.6
+        height: 0.6
+      height: 0.19
+    icon: {fileID: 2800000, guid: 519b24dfb7e3c4baeac1f280fcdbd50d, type: 3}
+    prefab: {fileID: 4015625472366846317, guid: 2c6d145510086408ab3b6a68543b75d9, type: 3}
+  - id: CI_Bathroom_Basin_Pedestal
+    displayName: Basin Pedestal
+    room: Bathroom
+    function: pedestal basin
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.58, y: 0.47}
+    height: 0.936
+    surfaces: []
+    icon: {fileID: 2800000, guid: d23bb84cec86b418898d82c305e9feb7, type: 3}
+    prefab: {fileID: 6677649205772757130, guid: a609fef9c300448a5af5b4719ce5da25, type: 3}
+  - id: CI_Bathroom_BathCaddy
+    displayName: Bath Caddy
+    room: Bathroom
+    function: bath caddy
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.736, y: 0.179}
+    height: 0.099
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.23
+        y: -0.08
+        width: 0.46
+        height: 0.16
+      height: 0.054
+    icon: {fileID: 2800000, guid: 2c6475734a6e34a57b8d29ce14ddfae5, type: 3}
+    prefab: {fileID: 7273241630239719264, guid: a0fbf205272064c65894853e354500d8, type: 3}
+  - id: CI_Bathroom_BathCandles
+    displayName: Bath Candles
+    room: Bathroom
+    function: bath candles
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.16, y: 0.16}
+    height: 0.142
+    surfaces: []
+    icon: {fileID: 2800000, guid: f87530ad72cfe473eafa77ddad19d375, type: 3}
+    prefab: {fileID: 6943042712375877710, guid: 6f0a107bd4cde417c82676e84a1b58b7, type: 3}
+  - id: CI_Bathroom_BathMat
+    displayName: Bath Mat
+    room: Bathroom
+    function: bath mat
+    placement: 1
+    wallBacked: 0
+    footprint: {x: 0.7, y: 0.5}
+    height: 0.018
+    surfaces: []
+    icon: {fileID: 2800000, guid: 6e285abdc394e4a99b7082fb14c5da6a, type: 3}
+    prefab: {fileID: 8367003323144109405, guid: 560d66bafed4841b2ade0560f3be066c, type: 3}
+  - id: CI_Bathroom_BathSalts_Jars
+    displayName: Bath Salts Jars
+    room: Bathroom
+    function: bath salts jars
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.229, y: 0.086}
+    height: 0.142
+    surfaces: []
+    icon: {fileID: 2800000, guid: 78b55e9f34ebd451990a871ce3a008ec, type: 3}
+    prefab: {fileID: 2738829305708758905, guid: 773177d9c7d1d4ca6bfa6d6134b3da6f, type: 3}
+  - id: CI_Bathroom_BathStool
+    displayName: Bath Stool
+    room: Bathroom
+    function: bath stool
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.342, y: 0.352}
+    height: 0.425
+    surfaces: []
+    icon: {fileID: 2800000, guid: 3e901292a2261466fa2d1ae29b00a0c2, type: 3}
+    prefab: {fileID: 8696200675721297454, guid: a95d74d810b0a464498b295b4ccdaad3, type: 3}
+  - id: CI_Bathroom_BathroomScale
+    displayName: Bathroom Scale
+    room: Bathroom
+    function: bathroom scale
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.32, y: 0.32}
+    height: 0.075
+    surfaces: []
+    icon: {fileID: 2800000, guid: 1672e98916451412a851c343ecf51512, type: 3}
+    prefab: {fileID: 5627192849451562102, guid: 637177d0a56e746caae7ae4d14fe9628, type: 3}
+  - id: CI_Bathroom_Bathtub_Clawfoot
+    displayName: Bathtub Clawfoot
+    room: Bathroom
+    function: bathtub
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1.7, y: 0.75}
+    height: 0.6
+    surfaces: []
+    icon: {fileID: 2800000, guid: 21bc5d401778a46c28a93e18ffdfd3dc, type: 3}
+    prefab: {fileID: 8401617066233726284, guid: d1c45187ea9ea4695b3ef52b6d071d77, type: 3}
+  - id: CI_Bathroom_Bin_Small
+    displayName: Bin Small
+    room: Bathroom
+    function: small bin
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.256, y: 0.308}
+    height: 0.365
+    surfaces: []
+    icon: {fileID: 2800000, guid: 631b14310f3f2404e8b8703173a583c1, type: 3}
+    prefab: {fileID: 2836503910373869112, guid: b15b6774d31074a9ab35649b5d6954d1, type: 3}
+  - id: CI_Bathroom_Bottle_Set
+    displayName: Bottle Set
+    room: Bathroom
+    function: bottle set
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.218, y: 0.062}
+    height: 0.17
+    surfaces: []
+    icon: {fileID: 2800000, guid: 779119145bdb5490585131f7a57aaf5d, type: 3}
+    prefab: {fileID: 8167369214154996573, guid: e85f0d3f1f6044f558a9b861295ac688, type: 3}
+  - id: CI_Bathroom_LaundryHamper
+    displayName: Laundry Hamper
+    room: Bathroom
+    function: laundry hamper
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.501, y: 0.375}
+    height: 0.638
+    surfaces: []
+    icon: {fileID: 2800000, guid: 2f5fb3202a4714e168e2ec15d678fd67, type: 3}
+    prefab: {fileID: 2038696785998254889, guid: 5fae4af1a59fb416ca481732f99f2559, type: 3}
+  - id: CI_Bathroom_LinenCabinet_Tall
+    displayName: Linen Cabinet Tall
+    room: Bathroom
+    function: linen cabinet
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.54, y: 0.425}
+    height: 1.8
+    surfaces: []
+    icon: {fileID: 2800000, guid: 9ba5ffa66a1ad4d9a81715d20d7c6384, type: 3}
+    prefab: {fileID: 7879659567019764482, guid: ecacc7aa1730f4966a7d53e1c1591168, type: 3}
+  - id: CI_Bathroom_MirrorCabinet
+    displayName: Mirror Cabinet
+    room: Bathroom
+    function: mirror cabinet
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.5, y: 0.38}
+    height: 0.7
+    surfaces: []
+    icon: {fileID: 2800000, guid: ed6c51de2f959477abd43d4e1c8dc0d6, type: 3}
+    prefab: {fileID: 1175733179759127037, guid: a2efad13a6730470b8175f2727c54f52, type: 3}
+  - id: CI_Bathroom_Mirror_Round
+    displayName: Mirror Round
+    room: Bathroom
+    function: round mirror
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.56, y: 0.054}
+    height: 0.655
+    surfaces: []
+    icon: {fileID: 2800000, guid: 0d32cecbf948d49ea9d5dd03b81476d8, type: 3}
+    prefab: {fileID: 947386156983760951, guid: 89ccac4b16fe24483a4b27bdb7880d6d, type: 3}
+  - id: CI_Bathroom_RobeHooks
+    displayName: Robe Hooks
+    room: Bathroom
+    function: robe hooks
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.49, y: 0.166}
+    height: 0.828
+    surfaces: []
+    icon: {fileID: 2800000, guid: b80d453f0d7d941ab80c64e53c1150e8, type: 3}
+    prefab: {fileID: 6133111761779583162, guid: 958cccd80576e4a2f8b48f5bd3080a26, type: 3}
+  - id: CI_Bathroom_RollBasket
+    displayName: Roll Basket
+    room: Bathroom
+    function: towel basket
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.511, y: 0.3}
+    height: 0.335
+    surfaces: []
+    icon: {fileID: 2800000, guid: 4f9c75c04d4a9423497f9bcddfe21d35, type: 3}
+    prefab: {fileID: 2910056349450567760, guid: d6f776b276cb9400b8bb32b8e9621ab3, type: 3}
+  - id: CI_Bathroom_RubberDuck
+    displayName: Rubber Duck
+    room: Bathroom
+    function: rubber duck
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.112, y: 0.174}
+    height: 0.11
+    surfaces: []
+    icon: {fileID: 2800000, guid: 561479c4687a84090be38712788fb18d, type: 3}
+    prefab: {fileID: 2359370982370378193, guid: de04b8af090d34962a5d2fba46db274f, type: 3}
+  - id: CI_Bathroom_Sconce_Wall
+    displayName: Sconce Wall
+    room: Bathroom
+    function: wall sconce
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.372, y: 0.153}
+    height: 0.23
+    surfaces: []
+    icon: {fileID: 2800000, guid: cc23b83bef4bf437db1994bd9a3e9ca5, type: 3}
+    prefab: {fileID: 6686302377119930384, guid: 9f39ee6c7ee9b42a6939c947159c978e, type: 3}
+  - id: CI_Bathroom_ShowerRail
+    displayName: Shower Rail
+    room: Bathroom
+    function: shower rail
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 1.76, y: 0.105}
+    height: 1.8
+    surfaces: []
+    icon: {fileID: 2800000, guid: a5b085bc9d94e460d8ed7031be6d7345, type: 3}
+    prefab: {fileID: 1097214514115389453, guid: 7b76699c1637e4811aa359732ab94e1d, type: 3}
+  - id: CI_Bathroom_SoapDish
+    displayName: Soap Dish
+    room: Bathroom
+    function: soap dish
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.14, y: 0.1}
+    height: 0.034
+    surfaces: []
+    icon: {fileID: 2800000, guid: 09e1f6e9b73934be7b32db3d27c7ace7, type: 3}
+    prefab: {fileID: 7917257746836804869, guid: 4b77e9e6c67734f339ea3b6d7cdcfa0c, type: 3}
+  - id: CI_Bathroom_SpongeBrush_Set
+    displayName: Sponge Brush Set
+    room: Bathroom
+    function: sponge and brush set
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.3, y: 0.155}
+    height: 0.044
+    surfaces: []
+    icon: {fileID: 2800000, guid: 17667c590eb3d4ab6aa6a34052532e8b, type: 3}
+    prefab: {fileID: 4003493541489740922, guid: 171e0149fb8a94d34b798ed75ea27dd0, type: 3}
+  - id: CI_Bathroom_StepStool
+    displayName: Step Stool
+    room: Bathroom
+    function: step stool
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.412, y: 0.31}
+    height: 0.3
+    surfaces: []
+    icon: {fileID: 2800000, guid: d84584d36a9e548ea8da154282f2cf42, type: 3}
+    prefab: {fileID: 1638557050271066807, guid: fe26f30cb079d4783af3894c58c3582c, type: 3}
+  - id: CI_Bathroom_Toilet
+    displayName: Toilet
+    room: Bathroom
+    function: toilet
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.445, y: 0.735}
+    height: 0.785
+    surfaces: []
+    icon: {fileID: 2800000, guid: 50ba227acac834d97a6929710f9427a4, type: 3}
+    prefab: {fileID: 2226514189437232105, guid: 27e28685bb8e74b96b83219ae0826c07, type: 3}
+  - id: CI_Bathroom_ToiletRollHolder
+    displayName: Toilet Roll Holder
+    room: Bathroom
+    function: toilet roll holder
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.165, y: 0.107}
+    height: 0.084
+    surfaces: []
+    icon: {fileID: 2800000, guid: ddd4a48d90f9444669f2a9c289efbaf1, type: 3}
+    prefab: {fileID: 8011819604120837612, guid: d5c708101423c436b81fbbe49c6d2a83, type: 3}
+  - id: CI_Bathroom_ToothbrushCup
+    displayName: Toothbrush Cup
+    room: Bathroom
+    function: toothbrush cup
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.089, y: 0.088}
+    height: 0.229
+    surfaces: []
+    icon: {fileID: 2800000, guid: b33e9492c15ac4376965d774f2f4b7a6, type: 3}
+    prefab: {fileID: 5191632559625423674, guid: f3c1fac2946a14a2da2503159c9fb366, type: 3}
+  - id: CI_Bathroom_TowelRadiator
+    displayName: Towel Radiator
+    room: Bathroom
+    function: radiator
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.518, y: 0.098}
+    height: 1.057
+    surfaces: []
+    icon: {fileID: 2800000, guid: 213e1a4d0d8884089976d90d3dce72aa, type: 3}
+    prefab: {fileID: 8199044406879619978, guid: eba93e336b3914c42869d2feaf31d083, type: 3}
+  - id: CI_Bathroom_TowelRail_Towels
+    displayName: Towel Rail Towels
+    room: Bathroom
+    function: towel rail
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.7, y: 0.093}
+    height: 0.61
+    surfaces: []
+    icon: {fileID: 2800000, guid: 859cf61834d6b421282cb44214ec7faa, type: 3}
+    prefab: {fileID: 4591899924141378673, guid: 9bb3cdbd0dbf94e6d95005f7e0737afa, type: 3}
+  - id: CI_Bathroom_Towel_Stack
+    displayName: Towel Stack
+    room: Bathroom
+    function: towel stack
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.26, y: 0.192}
+    height: 0.24
+    surfaces: []
+    icon: {fileID: 2800000, guid: 715763c134e14465191d400ecd3ff9e9, type: 3}
+    prefab: {fileID: 525866101901581779, guid: a5d05b5f28d4a4d238757dd7a04bb1e1, type: 3}
+  - id: CI_Bathroom_Vanity_Basin
+    displayName: Vanity Basin
+    room: Bathroom
+    function: vanity
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.976, y: 0.508}
+    height: 1.006
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.43
+        y: -0.195
+        width: 0.8
+        height: 0.39999998
+      height: 0.85
+    icon: {fileID: 2800000, guid: df1de885e07ae47fdb709260224e0433, type: 3}
+    prefab: {fileID: 6552119440447491243, guid: 67cdcf35f44cd46db9f52b4dd70212f5, type: 3}
+  - id: CI_Bathroom_WallShelf
+    displayName: Wall Shelf
+    room: Bathroom
+    function: bathroom shelf
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.6, y: 0.16}
+    height: 0.325
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.28
+        y: -0.14
+        width: 0.56
+        height: 0.120000005
+      height: -0.018
+    icon: {fileID: 2800000, guid: e6f33fda83e59478796df4ceaacefc45, type: 3}
+    prefab: {fileID: 544591191938132542, guid: 28ef00d731ee34374afa5463a7256ade, type: 3}
+  - id: CI_Bedroom_AlarmClock
+    displayName: Alarm Clock
+    room: Bedroom
+    function: alarm clock
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.11, y: 0.043}
+    height: 0.115
+    surfaces: []
+    icon: {fileID: 2800000, guid: 78252104e6af2419ab951915280be257, type: 3}
+    prefab: {fileID: 2825301670258359738, guid: 1665c19926eeb49d6b868293a83eb563, type: 3}
+  - id: CI_Bedroom_Armchair_Reading
+    displayName: Armchair Reading
+    room: Bedroom
+    function: reading chair
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.805, y: 0.725}
+    height: 0.88
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.175
+        y: -0.245
+        width: 0.39999998
+        height: 0.4
+      height: 0.31
+    icon: {fileID: 2800000, guid: 28b239eb2d2f945289d831bca28aaf02, type: 3}
+    prefab: {fileID: 5881144164415804428, guid: 61fcd72e93a8a44b68d15ac14c4fb9a0, type: 3}
+  - id: CI_Bedroom_Bed_Double
+    displayName: Bed Double
+    room: Bedroom
+    function: bed
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1.4, y: 2}
+    height: 1.05
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.6
+        y: -0.9
+        width: 1.2
+        height: 1.3
+      height: 0.55
+    icon: {fileID: 2800000, guid: d7084223fbfc6420e9d149be1760cf36, type: 3}
+    prefab: {fileID: 2735113393901345357, guid: b3db18d3d1cee4bedbc26433b827a7fa, type: 3}
+  - id: CI_Bedroom_Bed_Single
+    displayName: Bed Single
+    room: Bedroom
+    function: bed
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.9, y: 2}
+    height: 0.905
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.35
+        y: -0.85
+        width: 0.7
+        height: 1.2
+      height: 0.51
+    icon: {fileID: 2800000, guid: 577a434fdb64d48ec9e301f6624af156, type: 3}
+    prefab: {fileID: 8038478731971071209, guid: cc65642a8cc5543a7bdd89f92f6b36ee, type: 3}
+  - id: CI_Bedroom_BedsideTable_Drawer
+    displayName: Bedside Table Drawer
+    room: Bedroom
+    function: bedside table
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.46, y: 0.396}
+    height: 0.58
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.19
+        y: -0.14
+        width: 0.38
+        height: 0.3
+      height: 0.58
+    icon: {fileID: 2800000, guid: 1475aed19a0c64a95acad59f9ca6d8b1, type: 3}
+    prefab: {fileID: 4782328969233999251, guid: 16672f7025f3b4d8aaa590a99eaa9ac5, type: 3}
+  - id: CI_Bedroom_BedsideTable_Round
+    displayName: Bedside Table Round
+    room: Bedroom
+    function: bedside table
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.42, y: 0.409}
+    height: 0.487
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.17
+        y: -0.17
+        width: 0.34
+        height: 0.34
+      height: 0.487
+    icon: {fileID: 2800000, guid: 3be5a51c7af874616805051a4fb06652, type: 3}
+    prefab: {fileID: 7659902685235196939, guid: ecb57fc1d67c14f9484dd6778bd32d6c, type: 3}
+  - id: CI_Bedroom_BlanketChest
+    displayName: Blanket Chest
+    room: Bedroom
+    function: storage chest
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.97, y: 0.521}
+    height: 0.544
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.45
+        y: -0.2
+        width: 0.9
+        height: 0.4
+      height: 0.474
+    icon: {fileID: 2800000, guid: 30eff635c95d94a5cbffc801d856e112, type: 3}
+    prefab: {fileID: 273359169916638793, guid: d2fcfd7419108492f973d654ece44faf, type: 3}
+  - id: CI_Bedroom_Blankets_Folded
+    displayName: Blankets Folded
+    room: Bedroom
+    function: folded blankets
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.626, y: 0.451}
+    height: 0.233
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.205
+        y: -0.17
+        width: 0.39999998
+        height: 0.34
+      height: 0.23
+    icon: {fileID: 2800000, guid: b7fa496c4059c41beb81f8aac3abef14, type: 3}
+    prefab: {fileID: 6911276785639645806, guid: 0e2c16e5d194b496cb046948729ae9bf, type: 3}
+  - id: CI_Bedroom_BreakfastTray
+    displayName: Breakfast Tray
+    room: Bedroom
+    function: breakfast tray
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.5, y: 0.32}
+    height: 0.219
+    surfaces: []
+    icon: {fileID: 2800000, guid: 78741b199dd9f427bba6391195f9fdd6, type: 3}
+    prefab: {fileID: 1132754594914354079, guid: 2cd11dce52b1346d5b6cf597acb2d1bb, type: 3}
+  - id: CI_Bedroom_Chest_Tall
+    displayName: Chest Tall
+    room: Bedroom
+    function: chest of drawers
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.79, y: 0.446}
+    height: 1.11
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.3
+        y: -0.175
+        width: 0.6
+        height: 0.36
+      height: 1.11
+    icon: {fileID: 2800000, guid: d9bd392da0ad344e19b4c33dcec3c88b, type: 3}
+    prefab: {fileID: 2654231186854323725, guid: da67d9437ee0a435486906930dafbe2e, type: 3}
+  - id: CI_Bedroom_CoatStand
+    displayName: Coat Stand
+    room: Bedroom
+    function: coat hanger
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.431, y: 0.401}
+    height: 1.8
+    surfaces: []
+    icon: {fileID: 2800000, guid: e7b4a52d3f3c445e9b85825806d02cb2, type: 3}
+    prefab: {fileID: 7846509754167977379, guid: e91781ab5ada34fdeabdef28c7d37236, type: 3}
+  - id: CI_Bedroom_Dresser_Mirror
+    displayName: Dresser Mirror
+    room: Bedroom
+    function: dressing table
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1.14, y: 0.52}
+    height: 1.538
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.5
+        y: -0.2
+        width: 1
+        height: 0.4
+      height: 0.77
+    icon: {fileID: 2800000, guid: 8ea7ad0b8a4ba472cbedf75f7d3e0e03, type: 3}
+    prefab: {fileID: 4394761539839646688, guid: e2804b5d657a645fe8cf5391ba42562b, type: 3}
+  - id: CI_Bedroom_Dresser_Stool
+    displayName: Dresser Stool
+    room: Bedroom
+    function: dressing stool
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.38, y: 0.38}
+    height: 0.474
+    surfaces: []
+    icon: {fileID: 2800000, guid: c984754750195430d8d2e76bda1017c0, type: 3}
+    prefab: {fileID: 2509563888526554644, guid: b1f1d2c5a4df64e77b27325b5f15963c, type: 3}
+  - id: CI_Bedroom_Hatbox_Stack
+    displayName: Hatbox Stack
+    room: Bedroom
+    function: hatboxes
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.424, y: 0.403}
+    height: 0.48
+    surfaces: []
+    icon: {fileID: 2800000, guid: d21d5a94e5d7b46b8aca8b127ae90144, type: 3}
+    prefab: {fileID: 6797794376604066754, guid: 56fd868036aaa401f93f54e618a62989, type: 3}
+  - id: CI_Bedroom_HotWaterBottle
+    displayName: Hot Water Bottle
+    room: Bedroom
+    function: hot water bottle
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.17, y: 0.238}
+    height: 0.069
+    surfaces: []
+    icon: {fileID: 2800000, guid: 1d7d881a490374928b873d84629fce1f, type: 3}
+    prefab: {fileID: 7922438562365285193, guid: b1db0f1b25b374c1594c210d0b209ccc, type: 3}
+  - id: CI_Bedroom_JewelleryBox
+    displayName: Jewellery Box
+    room: Bedroom
+    function: jewellery box
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.2, y: 0.237}
+    height: 0.206
+    surfaces: []
+    icon: {fileID: 2800000, guid: 1824505dd8ef946109e1dd7c62ddb2ce, type: 3}
+    prefab: {fileID: 5105041045865150544, guid: f5894aff3109040718edeca8bf5e55b2, type: 3}
+  - id: CI_Bedroom_KnittingBasket
+    displayName: Knitting Basket
+    room: Bedroom
+    function: yarn basket
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.373, y: 0.416}
+    height: 0.425
+    surfaces: []
+    icon: {fileID: 2800000, guid: ee25cfdc9d5ed4f088d163916ebaa29b, type: 3}
+    prefab: {fileID: 331030230413123433, guid: 962bc4debac004811bfca3b8d1266a99, type: 3}
+  - id: CI_Bedroom_Lamp_Bedside
+    displayName: Lamp Bedside
+    room: Bedroom
+    function: bedside lamp
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.304, y: 0.289}
+    height: 0.46
+    surfaces: []
+    icon: {fileID: 2800000, guid: 0c92987254e8b4a5caed5fd6ad846324, type: 3}
+    prefab: {fileID: 438923691675379117, guid: 990c8bf7fa1c941b6aebcc0845fceb45, type: 3}
+  - id: CI_Bedroom_LaundryBasket
+    displayName: Laundry Basket
+    room: Bedroom
+    function: laundry basket
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.5, y: 0.459}
+    height: 0.575
+    surfaces: []
+    icon: {fileID: 2800000, guid: f6618e8ab4690437880cf030a730c548, type: 3}
+    prefab: {fileID: 1941887990069708102, guid: cc9d4a33480b849e48169c644ceaac97, type: 3}
+  - id: CI_Bedroom_Mirror_Floor
+    displayName: Mirror Floor
+    room: Bedroom
+    function: floor mirror
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.68, y: 0.42}
+    height: 1.62
+    surfaces: []
+    icon: {fileID: 2800000, guid: 5519e3b3f2fc94db99699e0d7f70f2d0, type: 3}
+    prefab: {fileID: 959350696383410210, guid: f7797c422337b4fcfabfd9ea227c68b5, type: 3}
+  - id: CI_Bedroom_Pendant_Fabric
+    displayName: Pendant Fabric
+    room: Bedroom
+    function: fabric pendant
+    placement: 4
+    wallBacked: 0
+    footprint: {x: 0.468, y: 0.468}
+    height: 0.77
+    surfaces: []
+    icon: {fileID: 2800000, guid: 9627c04f872354d6cbedd85a374daa47, type: 3}
+    prefab: {fileID: 4686006368166044692, guid: e79a5d098949444419673ca738882609, type: 3}
+  - id: CI_Bedroom_PerfumeBottles
+    displayName: Perfume Bottles
+    room: Bedroom
+    function: perfume bottles
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.189, y: 0.057}
+    height: 0.13
+    surfaces: []
+    icon: {fileID: 2800000, guid: f2d8121495c0d422d89361453acf9da1, type: 3}
+    prefab: {fileID: 7423805215041597309, guid: c8f39e48b25d34c52a80596592a8c069, type: 3}
+  - id: CI_Bedroom_PhotoFrame_Pair
+    displayName: Photo Frame Pair
+    room: Bedroom
+    function: photo frames
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.288, y: 0.101}
+    height: 0.153
+    surfaces: []
+    icon: {fileID: 2800000, guid: 2f9c8de2789fc4fc098c093e8920d2d4, type: 3}
+    prefab: {fileID: 6955431276841806807, guid: c2a57ae681563419ea0e364b26406fcb, type: 3}
+  - id: CI_Bedroom_PillowPile
+    displayName: Pillow Pile
+    room: Bedroom
+    function: pillow pile
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.602, y: 0.468}
+    height: 0.28
+    surfaces: []
+    icon: {fileID: 2800000, guid: c4e2c4233a6034125a3a2c26d134aa79, type: 3}
+    prefab: {fileID: 7483751023700734995, guid: 9a946e03c0dd242e3bc7aa9fe5da1b3c, type: 3}
+  - id: CI_Bedroom_Robe_Hook
+    displayName: Robe Hook
+    room: Bedroom
+    function: coat hanger
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.673, y: 0.176}
+    height: 0.803
+    surfaces: []
+    icon: {fileID: 2800000, guid: db27a5f00f7e1413ba81d407ced6c7f6, type: 3}
+    prefab: {fileID: 9068597361433439995, guid: eed2f560e0d0440478f330f5afcb9edf, type: 3}
+  - id: CI_Bedroom_Slippers
+    displayName: Slippers
+    room: Bedroom
+    function: slippers
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.237, y: 0.296}
+    height: 0.073
+    surfaces: []
+    icon: {fileID: 2800000, guid: e1aa00d02fab8483f854378c706a6fc6, type: 3}
+    prefab: {fileID: 7640718966469420117, guid: 97c387107e9e449ef912d59d2a31ecaf, type: 3}
+  - id: CI_Bedroom_Suitcase_Old
+    displayName: Suitcase Old
+    room: Bedroom
+    function: suitcase
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.61, y: 0.425}
+    height: 0.237
+    surfaces: []
+    icon: {fileID: 2800000, guid: 883e10f7342564a4ab1acbc98dd02a90, type: 3}
+    prefab: {fileID: 748028201498112879, guid: d98e1686fade24c7c93c1cca923e1949, type: 3}
+  - id: CI_Bedroom_Wardrobe_Double
+    displayName: Wardrobe Double
+    room: Bedroom
+    function: wardrobe
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1.16, y: 0.64}
+    height: 2.01
+    surfaces: []
+    icon: {fileID: 2800000, guid: ec597d4ee8e284dd585aefe0aa25c688, type: 3}
+    prefab: {fileID: 2085546002539874346, guid: e965e4c0b673345039f89ae5a19dd6ec, type: 3}
+  - id: CI_Bedroom_Wardrobe_Narrow
+    displayName: Wardrobe Narrow
+    room: Bedroom
+    function: wardrobe
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.72, y: 0.598}
+    height: 1.539
+    surfaces: []
+    icon: {fileID: 2800000, guid: 353b1b23157364344abddf02522361d0, type: 3}
+    prefab: {fileID: 8937718334083749307, guid: ca3d5ab1897ea4e8fa7454ca1aa17b99, type: 3}
+  - id: CI_Bedroom_WindowSeat
+    displayName: Window Seat
+    room: Bedroom
+    function: window seat
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1.37, y: 0.632}
+    height: 0.851
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.517
+        y: -0.265
+        width: 1.1500001
+        height: 0.39999998
+      height: 0.52
+    icon: {fileID: 2800000, guid: 27bf402e3330f4aef89b1709732d772b, type: 3}
+    prefab: {fileID: 4407964622818745757, guid: ed5dfacb31251420e98176b22026a6fc, type: 3}
+  - id: CI_Cafe_BackShelf
+    displayName: Back Shelf
+    room: Cafe
+    function: back shelf
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1.4, y: 0.389}
+    height: 2.02
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.7
+        y: -0.165
+        width: 1.4
+        height: 0.36
+      height: 0.88
+    - rect:
+        serializedVersion: 2
+        x: -0.66
+        y: -0.145
+        width: 1.32
+        height: 0.32
+      height: 1.22
+    - rect:
+        serializedVersion: 2
+        x: -0.66
+        y: -0.145
+        width: 1.32
+        height: 0.32
+      height: 1.55
+    - rect:
+        serializedVersion: 2
+        x: -0.66
+        y: -0.145
+        width: 1.32
+        height: 0.32
+      height: 1.88
+    icon: {fileID: 2800000, guid: eacb5defc00e544b6bf6755f7677c5d9, type: 3}
+    prefab: {fileID: 4703761579510621230, guid: 590c6f28629974003b17738d280f71b2, type: 3}
+  - id: CI_Cafe_BarShelf_Window
+    displayName: Bar Shelf Window
+    room: Cafe
+    function: window bar shelf
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1.5, y: 0.394}
+    height: 1.05
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.74
+        y: -0.185
+        width: 1.48
+        height: 0.38
+      height: 1.05
+    icon: {fileID: 2800000, guid: 843c9bd20a648404e8b6a280cea58c77, type: 3}
+    prefab: {fileID: 8669504644409185370, guid: 69487c73a281a46b1afd0776839f7e88, type: 3}
+  - id: CI_Cafe_BarStool
+    displayName: Bar Stool
+    room: Cafe
+    function: bar stool
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.38, y: 0.38}
+    height: 0.75
+    surfaces: []
+    icon: {fileID: 2800000, guid: 51bf95fd8978849a2ba76bb67f83ad47, type: 3}
+    prefab: {fileID: 2908142615606307255, guid: 4e12aab1dce564c4d828ada4a4967b0f, type: 3}
+  - id: CI_Cafe_BeanJars
+    displayName: Bean Jars
+    room: Cafe
+    function: bean jars
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.46, y: 0.15}
+    height: 0.35
+    surfaces: []
+    icon: {fileID: 2800000, guid: e2543ef9112134d04a436e0d59d9baf9, type: 3}
+    prefab: {fileID: 4750527495554845367, guid: c05ca8b8234ed43828acee4a03158e0a, type: 3}
+  - id: CI_Cafe_BeanSacks
+    displayName: Bean Sacks
+    room: Cafe
+    function: coffee bean sacks
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.719, y: 0.524}
+    height: 0.37
+    surfaces: []
+    icon: {fileID: 2800000, guid: a725e43f535644b7997cc620536a240b, type: 3}
+    prefab: {fileID: 204325208989424659, guid: df9a59ec670a249d4a0d0bb9c092610c, type: 3}
+  - id: CI_Cafe_BoothBench
+    displayName: Booth Bench
+    room: Cafe
+    function: booth bench
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1.5, y: 0.62}
+    height: 1.07
+    surfaces: []
+    icon: {fileID: 2800000, guid: 56db78cf526c94ceaa2afb1d6f6246fc, type: 3}
+    prefab: {fileID: 4913674140326515129, guid: ae6a74401826d40198063d3c76234f7f, type: 3}
+  - id: CI_Cafe_BudVase
+    displayName: Bud Vase
+    room: Cafe
+    function: bud vase
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.09, y: 0.09}
+    height: 0.274
+    surfaces: []
+    icon: {fileID: 2800000, guid: baceb4114199c405699cda499d5a5408, type: 3}
+    prefab: {fileID: 3187827800141933450, guid: bab8730e6670c417ebb3636e3768add5, type: 3}
+  - id: CI_Cafe_CakeDome
+    displayName: Cake Dome
+    room: Cafe
+    function: cake dome
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.34, y: 0.34}
+    height: 0.385
+    surfaces: []
+    icon: {fileID: 2800000, guid: 3c4e21c92e8154d86a519c11ae18e2da, type: 3}
+    prefab: {fileID: 5973292840582400206, guid: 1dfff296eb83c47aeaa75ebbbd49aba5, type: 3}
+  - id: CI_Cafe_Chair_Bistro
+    displayName: Chair Bistro
+    room: Cafe
+    function: chair
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.424, y: 0.499}
+    height: 0.878
+    surfaces: []
+    icon: {fileID: 2800000, guid: f652179bdcb7e4765bcc094f813a05a2, type: 3}
+    prefab: {fileID: 5954078889608590707, guid: 92b092bebd2f34f80957bc357540167d, type: 3}
+  - id: CI_Cafe_Chair_Lounge
+    displayName: Chair Lounge
+    room: Cafe
+    function: lounge chair
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.67, y: 0.68}
+    height: 0.86
+    surfaces: []
+    icon: {fileID: 2800000, guid: 1e7ed9066afd74b4fa5e7ec734a7285e, type: 3}
+    prefab: {fileID: 3191317025550703302, guid: c1c9e802eb5154b63a89bae66b87785b, type: 3}
+  - id: CI_Cafe_CoatRack_Wall
+    displayName: Coat Rack Wall
+    room: Cafe
+    function: wall coat rack
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.9, y: 0.17}
+    height: 0.58
+    surfaces: []
+    icon: {fileID: 2800000, guid: 4adbee00275c4425aae7cf1408a82ded, type: 3}
+    prefab: {fileID: 5072137558644987803, guid: 46d4a7967ad394764a6f59595de6846b, type: 3}
+  - id: CI_Cafe_CoffeeGrinder
+    displayName: Coffee Grinder
+    room: Cafe
+    function: coffee grinder
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.3, y: 0.267}
+    height: 0.51
+    surfaces: []
+    icon: {fileID: 2800000, guid: 3add533bd3133477a862f52a5cd5dfc3, type: 3}
+    prefab: {fileID: 8351480815229169143, guid: c46373c365e5d4efd955c20d8f170be6, type: 3}
+  - id: CI_Cafe_CondimentCaddy
+    displayName: Condiment Caddy
+    room: Cafe
+    function: condiment caddy
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.2, y: 0.12}
+    height: 0.174
+    surfaces: []
+    icon: {fileID: 2800000, guid: e5c5075961db5461da5cfd3526d6d8c7, type: 3}
+    prefab: {fileID: 8248835660788070577, guid: 1547ab8a32f744269b88886b95317b04, type: 3}
+  - id: CI_Cafe_Counter_Corner
+    displayName: Counter Corner
+    room: Cafe
+    function: cafe counter corner
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 1.56, y: 1.56}
+    height: 1
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.78
+        y: -0.78
+        width: 1.56
+        height: 0.71999997
+      height: 1
+    - rect:
+        serializedVersion: 2
+        x: -0.78
+        y: -0.06
+        width: 0.71999997
+        height: 0.84
+      height: 1
+    icon: {fileID: 2800000, guid: c211505c47cbb4a2fb1d3d376bbbb6cd, type: 3}
+    prefab: {fileID: 1875554494924563404, guid: f8acf166643134498ac0d8b1e5ac385e, type: 3}
+  - id: CI_Cafe_Counter_Straight
+    displayName: Counter Straight
+    room: Cafe
+    function: cafe counter
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 1.84, y: 0.7}
+    height: 1
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.88
+        y: -0.33
+        width: 1.76
+        height: 0.66
+      height: 1
+    icon: {fileID: 2800000, guid: 682fbd61831c844d481c3ddaef3fb8cb, type: 3}
+    prefab: {fileID: 623032119585898193, guid: 1fe6b0b54aa124f61880c416cc511504, type: 3}
+  - id: CI_Cafe_Cup_Saucer
+    displayName: Cup Saucer
+    room: Cafe
+    function: cup and saucer
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.196, y: 0.168}
+    height: 0.077
+    surfaces: []
+    icon: {fileID: 2800000, guid: 0ec5ccb4649d44be6be3f5e64dabf73d, type: 3}
+    prefab: {fileID: 6527097569697472075, guid: ea569627df76d4dc3be907f8b050b7e6, type: 3}
+  - id: CI_Cafe_Cup_Stack
+    displayName: Cup Stack
+    room: Cafe
+    function: cup stack
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.145, y: 0.096}
+    height: 0.11
+    surfaces: []
+    icon: {fileID: 2800000, guid: 4908c40df07e34fc5a007884ff4ced6a, type: 3}
+    prefab: {fileID: 6845479555213922279, guid: 87d8984293f844c7c9e77c5ca45051ab, type: 3}
+  - id: CI_Cafe_EspressoMachine
+    displayName: Espresso Machine
+    room: Cafe
+    function: espresso machine
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.634, y: 0.61}
+    height: 0.476
+    surfaces: []
+    icon: {fileID: 2800000, guid: 25f6710e9e5f8401194c19c90615a5ba, type: 3}
+    prefab: {fileID: 2828109459416420578, guid: f908385a6a7e447d081a4078261555ab, type: 3}
+  - id: CI_Cafe_LatteGlass
+    displayName: Latte Glass
+    room: Cafe
+    function: latte glass
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.131, y: 0.09}
+    height: 0.16
+    surfaces: []
+    icon: {fileID: 2800000, guid: 99978a3ec21f84265afb976f1b6a2a9e, type: 3}
+    prefab: {fileID: 1897905980951670935, guid: 170d465cecbb547c49e1931edb27f64d, type: 3}
+  - id: CI_Cafe_MenuBoard_Wall
+    displayName: Menu Board Wall
+    room: Cafe
+    function: cafe menu board
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.92, y: 0.085}
+    height: 0.638
+    surfaces: []
+    icon: {fileID: 2800000, guid: 6867cce217bf64410a23a3c56367129b, type: 3}
+    prefab: {fileID: 4987972228401510620, guid: ff33cbb911f884d3cb13b1093b7ab3af, type: 3}
+  - id: CI_Cafe_MilkJug
+    displayName: Milk Jug
+    room: Cafe
+    function: milk jug
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.163, y: 0.16}
+    height: 0.14
+    surfaces: []
+    icon: {fileID: 2800000, guid: a2de12965e9554b7b82bab8314a4a95d, type: 3}
+    prefab: {fileID: 415408007881939807, guid: bc90a4278f6854b1e8a645016dd10553, type: 3}
+  - id: CI_Cafe_NapkinHolder
+    displayName: Napkin Holder
+    room: Cafe
+    function: napkin holder
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.13, y: 0.13}
+    height: 0.114
+    surfaces: []
+    icon: {fileID: 2800000, guid: d1a3460fe929a4b37afd5b6047e58ee4, type: 3}
+    prefab: {fileID: 550737864977514134, guid: c13d0640d22ad45b091d5d8ad8987be7, type: 3}
+  - id: CI_Cafe_NewspaperRack
+    displayName: Newspaper Rack
+    room: Cafe
+    function: newspaper rack
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.432, y: 0.1}
+    height: 1.064
+    surfaces: []
+    icon: {fileID: 2800000, guid: cc8231316bfd04251933bc72b6a4a8ab, type: 3}
+    prefab: {fileID: 2993200447612306142, guid: 39f0e63cbf66244ab89ee5a7d3e0855c, type: 3}
+  - id: CI_Cafe_PastryCase_Small
+    displayName: Pastry Case Small
+    room: Cafe
+    function: pastry case
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.62, y: 0.41}
+    height: 0.5
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.28
+        y: -0.175
+        width: 0.56
+        height: 0.36
+      height: 0.172
+    icon: {fileID: 2800000, guid: 656031c9f6d284fba8dba38b97d82549, type: 3}
+    prefab: {fileID: 3807458886707288574, guid: 5c003880675af45d08bafdb48581eab3, type: 3}
+  - id: CI_Cafe_Pendant_Enamel
+    displayName: Pendant Enamel
+    room: Cafe
+    function: pendant lamp
+    placement: 4
+    wallBacked: 0
+    footprint: {x: 0.41, y: 0.41}
+    height: 0.69
+    surfaces: []
+    icon: {fileID: 2800000, guid: 079d9f4d3e72e47fab8dc097b1805217, type: 3}
+    prefab: {fileID: 1619793140906169068, guid: 86b417434cad244818f819a62519473d, type: 3}
+  - id: CI_Cafe_ServingTray
+    displayName: Serving Tray
+    room: Cafe
+    function: serving tray
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.512, y: 0.32}
+    height: 0.091
+    surfaces: []
+    icon: {fileID: 2800000, guid: 04c2cae2dae744ed48526f1ae9fea1e8, type: 3}
+    prefab: {fileID: 4230121947454515291, guid: 969cf2bcdaedf4ddb99a48e6fa9cb16a, type: 3}
+  - id: CI_Cafe_Sign_AFrame
+    displayName: Sign AFrame
+    room: Cafe
+    function: a-frame sign
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.5, y: 0.349}
+    height: 0.844
+    surfaces: []
+    icon: {fileID: 2800000, guid: 45241f15df5dd439abd17f43b5936cfd, type: 3}
+    prefab: {fileID: 8843973068441052420, guid: 9ebf666c346fa4456b9bfa45f86a4d7e, type: 3}
+  - id: CI_Cafe_SugarPourer
+    displayName: Sugar Pourer
+    room: Cafe
+    function: sugar pourer
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.135, y: 0.1}
+    height: 0.14
+    surfaces: []
+    icon: {fileID: 2800000, guid: 485c5084a132e43cfb323405dc57ced5, type: 3}
+    prefab: {fileID: 5564090581029470562, guid: e4578d41688154ab7813bc45e7cd89b7, type: 3}
+  - id: CI_Cafe_SyrupRack
+    displayName: Syrup Rack
+    room: Cafe
+    function: syrup rack
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.42, y: 0.14}
+    height: 0.33
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.19
+        y: -0.06
+        width: 0.38
+        height: 0.12
+      height: 0.02
+    icon: {fileID: 2800000, guid: df1c9700621ab483e8c12b197e63e9f6, type: 3}
+    prefab: {fileID: 6194400855153066885, guid: 1094b219178f8483cabd083dbb81e507, type: 3}
+  - id: CI_Cafe_Table_Bistro
+    displayName: Table Bistro
+    room: Cafe
+    function: bistro table
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.6, y: 0.6}
+    height: 0.746
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.26
+        y: -0.26
+        width: 0.52
+        height: 0.52
+      height: 0.746
+    icon: {fileID: 2800000, guid: 1dc23950ed20e4ea48205693fe797909, type: 3}
+    prefab: {fileID: 1949947820041462211, guid: ef50526e50dc64d6894a9bf46f54e6f0, type: 3}
+  - id: CI_Cafe_Table_TwoSquare
+    displayName: Table Two Square
+    room: Cafe
+    function: table for two
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.72, y: 0.72}
+    height: 0.75
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.34
+        y: -0.34
+        width: 0.68
+        height: 0.68
+      height: 0.75
+    icon: {fileID: 2800000, guid: 8fc82a7a35ca3417d907c255e4eb7745, type: 3}
+    prefab: {fileID: 8272343086584250058, guid: 350774ff51c104190ade3016df2e57c2, type: 3}
+  - id: CI_Cafe_Teapot
+    displayName: Teapot
+    room: Cafe
+    function: teapot
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.267, y: 0.18}
+    height: 0.16
+    surfaces: []
+    icon: {fileID: 2800000, guid: acbe7dcf63c7e40448536493c19087c0, type: 3}
+    prefab: {fileID: 6033116495286484706, guid: 98f72ebb5fb194c8a99844e6e18a8e48, type: 3}
+  - id: CI_Cafe_TipJar
+    displayName: Tip Jar
+    room: Cafe
+    function: tip jar
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.14, y: 0.14}
+    height: 0.172
+    surfaces: []
+    icon: {fileID: 2800000, guid: 8a7dd50d6db6944319628797a50c2a54, type: 3}
+    prefab: {fileID: 2948333510803416269, guid: 6732370cc3eac48acb062577aa82fef0, type: 3}
+  - id: CI_Cafe_UmbrellaStand
+    displayName: Umbrella Stand
+    room: Cafe
+    function: umbrella stand
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.3, y: 0.285}
+    height: 0.748
+    surfaces: []
+    icon: {fileID: 2800000, guid: bb3109149a2ea445198df85e89c244d8, type: 3}
+    prefab: {fileID: 621860711995141325, guid: 16afaacb959554a6fb3c19625387bafb, type: 3}
+  - id: CI_Decor_Basket_Lidded
+    displayName: Basket Lidded
+    room: Decor
+    function: lidded basket
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.5, y: 0.46}
+    height: 0.326
+    surfaces: []
+    icon: {fileID: 2800000, guid: 0633d1a74647345e29bc6a9892634c00, type: 3}
+    prefab: {fileID: 6170663941975696763, guid: ce7499926f5aa46719ac986d9171ef92, type: 3}
+  - id: CI_Decor_Basket_Open
+    displayName: Basket Open
+    room: Decor
+    function: open basket
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.414, y: 0.414}
+    height: 0.26
+    surfaces: []
+    icon: {fileID: 2800000, guid: d1aa4c071de4b48dda66d352d6386331, type: 3}
+    prefab: {fileID: 7782465140021100124, guid: 58e3a491fac37488eb649e1d29a4f75b, type: 3}
+  - id: CI_Decor_Blind_Roman
+    displayName: Blind Roman
+    room: Decor
+    function: roman blind
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.94, y: 0.105}
+    height: 1.22
+    surfaces: []
+    icon: {fileID: 2800000, guid: ccb591be96c7e40e4bab0b82b7026266, type: 3}
+    prefab: {fileID: 3804678088062844543, guid: ab98e0f5a16e645cea39e98bd68cf098, type: 3}
+  - id: CI_Decor_Book_Row
+    displayName: Book Row
+    room: Decor
+    function: book row
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.208, y: 0.151}
+    height: 0.24
+    surfaces: []
+    icon: {fileID: 2800000, guid: e7497d39ff6ae43ef86c330b681f7b47, type: 3}
+    prefab: {fileID: 3769078139848384671, guid: 1e6979b0dac2647b78f79536d2c88371, type: 3}
+  - id: CI_Decor_Book_Stack
+    displayName: Book Stack
+    room: Decor
+    function: book stack
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.225, y: 0.171}
+    height: 0.096
+    surfaces: []
+    icon: {fileID: 2800000, guid: 9b64671130dab43e2b19b804050d8c68, type: 3}
+    prefab: {fileID: 3533877017010225711, guid: 83c8c6aa2334d49e09f2a133ec414617, type: 3}
+  - id: CI_Decor_Bowl_Ceramic
+    displayName: Bowl Ceramic
+    room: Decor
+    function: ceramic bowl
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.221, y: 0.221}
+    height: 0.075
+    surfaces: []
+    icon: {fileID: 2800000, guid: 891ef72e1354743f1bc6e5903f31639a, type: 3}
+    prefab: {fileID: 6608555146978637766, guid: 711209038ca234f17a0d4f2b7a3b54f9, type: 3}
+  - id: CI_Decor_CeilingLight_ThreeArm
+    displayName: Ceiling Light Three Arm
+    room: Decor
+    function: ceiling light
+    placement: 4
+    wallBacked: 0
+    footprint: {x: 0.521, y: 0.47}
+    height: 0.2
+    surfaces: []
+    icon: {fileID: 2800000, guid: 7ac06e325aec24927a42030d036f75ad, type: 3}
+    prefab: {fileID: 3644539130446726870, guid: f95775a36ebbe40e086898c62061681a, type: 3}
+  - id: CI_Decor_Clock_Cuckoo
+    displayName: Clock Cuckoo
+    room: Decor
+    function: cuckoo clock
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.337, y: 0.178}
+    height: 0.614
+    surfaces: []
+    icon: {fileID: 2800000, guid: f6e64bd6dbdcf4531b9746bb532f2a79, type: 3}
+    prefab: {fileID: 2239155876533022845, guid: 68c06be3e6813431aae4dd4b78a0b4ec, type: 3}
+  - id: CI_Decor_Clock_Round
+    displayName: Clock Round
+    room: Decor
+    function: wall clock
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.36, y: 0.053}
+    height: 0.36
+    surfaces: []
+    icon: {fileID: 2800000, guid: 682425ba193334fbf865109cd429e1b7, type: 3}
+    prefab: {fileID: 8164992032730905889, guid: bbd9539253a744550875e6acc0fb71e7, type: 3}
+  - id: CI_Decor_Curtain_Cafe
+    displayName: Curtain Cafe
+    room: Decor
+    function: cafe curtain
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 1.22, y: 0.042}
+    height: 0.574
+    surfaces: []
+    icon: {fileID: 2800000, guid: 78bb8fecab92d470999c98a2a926f12e, type: 3}
+    prefab: {fileID: 1237023933078704456, guid: 94d6df13e7c4a495c8f68e63a3271d7d, type: 3}
+  - id: CI_Decor_Curtain_Long
+    displayName: Curtain Long
+    room: Decor
+    function: curtain pair
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 2.15, y: 0.128}
+    height: 2.23
+    surfaces: []
+    icon: {fileID: 2800000, guid: ddb951b9e46af45499a98f88971fa39c, type: 3}
+    prefab: {fileID: 127633196945106620, guid: 546f5226460e64d899749a3fce138a66, type: 3}
+  - id: CI_Decor_Cushion_Round
+    displayName: Cushion Round
+    room: Decor
+    function: round cushion
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.4, y: 0.4}
+    height: 0.13
+    surfaces: []
+    icon: {fileID: 2800000, guid: 9e25d71af47194ababbeac1c16af64f9, type: 3}
+    prefab: {fileID: 2434517993976810306, guid: 847a308b708774f30b88d8f92a054043, type: 3}
+  - id: CI_Decor_Cushion_Square
+    displayName: Cushion Square
+    room: Decor
+    function: square cushion
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.483, y: 0.483}
+    height: 0.16
+    surfaces: []
+    icon: {fileID: 2800000, guid: 12a483e5c5ba544ffbfd2b87770ec9af, type: 3}
+    prefab: {fileID: 7657063564996487546, guid: c69c9a4fbe9f94189a5efdbeee2a1de5, type: 3}
+  - id: CI_Decor_Doormat
+    displayName: Doormat
+    room: Decor
+    function: doormat
+    placement: 1
+    wallBacked: 0
+    footprint: {x: 0.75, y: 0.45}
+    height: 0.019
+    surfaces: []
+    icon: {fileID: 2800000, guid: a3038f1ed28e148d39b7ce95433b0dec, type: 3}
+    prefab: {fileID: 7131777651842311486, guid: b6e72af6b6e7d42408f0cf7c9132e70e, type: 3}
+  - id: CI_Decor_Frame_Cluster
+    displayName: Frame Cluster
+    room: Decor
+    function: frame cluster
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.67, y: 0.025}
+    height: 0.68
+    surfaces: []
+    icon: {fileID: 2800000, guid: e2da365b56d354ccea00406629006d20, type: 3}
+    prefab: {fileID: 8678407580571641952, guid: 9a99ef77c7f4545aab9afe958e3b12ef, type: 3}
+  - id: CI_Decor_Frame_Medium
+    displayName: Frame Medium
+    room: Decor
+    function: medium picture frame
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.46, y: 0.03}
+    height: 0.62
+    surfaces: []
+    icon: {fileID: 2800000, guid: aeb5dd785ec9c4b648dceb6b57ae342d, type: 3}
+    prefab: {fileID: 6693445980288446330, guid: 61749852ce07444ef8225eb083447b4d, type: 3}
+  - id: CI_Decor_Frame_Small
+    displayName: Frame Small
+    room: Decor
+    function: small picture frame
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.22, y: 0.022}
+    height: 0.28
+    surfaces: []
+    icon: {fileID: 2800000, guid: ee53ce10ee8bd4454975d03bc582fb24, type: 3}
+    prefab: {fileID: 7329589845128001644, guid: 6f442386f0b67439681084ebc58085b7, type: 3}
+  - id: CI_Decor_Jug_Tulips
+    displayName: Jug Tulips
+    room: Decor
+    function: tulip jug
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.307, y: 0.2}
+    height: 0.343
+    surfaces: []
+    icon: {fileID: 2800000, guid: a55ab6a2a8cce47e2973c8bd1cde92e7, type: 3}
+    prefab: {fileID: 1541648386675007585, guid: 3b8afbffde4754103babf55967bd5210, type: 3}
+  - id: CI_Decor_Pendant_Glass
+    displayName: Pendant Glass
+    room: Decor
+    function: pendant light
+    placement: 4
+    wallBacked: 0
+    footprint: {x: 0.3, y: 0.3}
+    height: 0.88
+    surfaces: []
+    icon: {fileID: 2800000, guid: 38eb09534501e4e3d85509b3e2320f5d, type: 3}
+    prefab: {fileID: 344674398225164357, guid: 4b3065a6b4dc34da3af2f24bbe42b26f, type: 3}
+  - id: CI_Decor_Plant_Cactus
+    displayName: Plant Cactus
+    room: Decor
+    function: cactus
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.16, y: 0.126}
+    height: 0.185
+    surfaces: []
+    icon: {fileID: 2800000, guid: f76c1c48a1faf4fbb8e2cf94dc71acb2, type: 3}
+    prefab: {fileID: 5898084237451125411, guid: 1f5cae644375141e0b206321dfa58e2a, type: 3}
+  - id: CI_Decor_Plant_FernStand
+    displayName: Plant Fern Stand
+    room: Decor
+    function: plant on stand
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 1.02, y: 1.058}
+    height: 0.955
+    surfaces: []
+    icon: {fileID: 2800000, guid: 91fc68be04b7740c5a81c62fafed7d55, type: 3}
+    prefab: {fileID: 1700901032981706729, guid: 8d48c0ef1409840aaa81edd74c23bc3b, type: 3}
+  - id: CI_Decor_Plant_IvyShelf
+    displayName: Plant Ivy Shelf
+    room: Decor
+    function: trailing plant pot
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.283, y: 0.29}
+    height: 0.32
+    surfaces: []
+    icon: {fileID: 2800000, guid: a6f31796e6c5d49bc9f228d27e824f8d, type: 3}
+    prefab: {fileID: 5889113765883557805, guid: 13248a106ce8546cab31497fe612ceea, type: 3}
+  - id: CI_Decor_Plant_Monstera
+    displayName: Plant Monstera
+    room: Decor
+    function: floor plant
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 1.044, y: 0.873}
+    height: 1.03
+    surfaces: []
+    icon: {fileID: 2800000, guid: 26da2bf3d3cb3478a82ae5e1c7d8ad52, type: 3}
+    prefab: {fileID: 5160115400115856718, guid: 878cba6738dae483b8cc33c569ed1a21, type: 3}
+  - id: CI_Decor_Plant_OliveTree
+    displayName: Plant Olive Tree
+    room: Decor
+    function: potted tree
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.937, y: 0.974}
+    height: 1.451
+    surfaces: []
+    icon: {fileID: 2800000, guid: 7d787a091d022476ca994698f793b22e, type: 3}
+    prefab: {fileID: 118801324947109556, guid: 671273ffd682d45a3b55081be1ffc183, type: 3}
+  - id: CI_Decor_Plant_PothosHanging
+    displayName: Plant Pothos Hanging
+    room: Decor
+    function: hanging plant
+    placement: 4
+    wallBacked: 0
+    footprint: {x: 0.453, y: 0.449}
+    height: 0.921
+    surfaces: []
+    icon: {fileID: 2800000, guid: dd31fde3d81364131ab4e7b4d1586fb6, type: 3}
+    prefab: {fileID: 6011941728497165670, guid: 6305c0e8a46034db1966ced3c819bb7c, type: 3}
+  - id: CI_Decor_Plant_SnakePlant
+    displayName: Plant Snake Plant
+    room: Decor
+    function: upright plant
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.263, y: 0.236}
+    height: 0.813
+    surfaces: []
+    icon: {fileID: 2800000, guid: 73b909553078c413ebc3a00c5555bf0d, type: 3}
+    prefab: {fileID: 5874176932297912671, guid: cce6d8e3a4258443bb7b7315c7b2b303, type: 3}
+  - id: CI_Decor_Plant_SucculentTrio
+    displayName: Plant Succulent Trio
+    room: Decor
+    function: succulent set
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.361, y: 0.138}
+    height: 0.2
+    surfaces: []
+    icon: {fileID: 2800000, guid: 38433630d0ced4b0e98418710f8417c5, type: 3}
+    prefab: {fileID: 5077218854875539905, guid: 56f91e0778c6147f7a59f2896e1e06bf, type: 3}
+  - id: CI_Decor_Radiator_Panel
+    displayName: Radiator Panel
+    room: Decor
+    function: radiator
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.9, y: 0.1}
+    height: 0.725
+    surfaces: []
+    icon: {fileID: 2800000, guid: 237a29db4d9fd4efc936e35ceab3a965, type: 3}
+    prefab: {fileID: 2761394294049900146, guid: 79403745dc7e9436fb7dbf70703bbb33, type: 3}
+  - id: CI_Decor_Rug_BraidedOval
+    displayName: Rug Braided Oval
+    room: Decor
+    function: braided rug
+    placement: 1
+    wallBacked: 0
+    footprint: {x: 1.4, y: 0.9}
+    height: 0.016
+    surfaces: []
+    icon: {fileID: 2800000, guid: bf99d49dc723e49b78f4cd096b7c5abb, type: 3}
+    prefab: {fileID: 7334238091408170949, guid: d7734064348864724bcd4a56382aee20, type: 3}
+  - id: CI_Decor_Rug_LargeRect
+    displayName: Rug Large Rect
+    room: Decor
+    function: area rug
+    placement: 1
+    wallBacked: 0
+    footprint: {x: 2, y: 3}
+    height: 0.014
+    surfaces: []
+    icon: {fileID: 2800000, guid: c36c80c4b6a3d42aebf1c83936089ddd, type: 3}
+    prefab: {fileID: 2482729799418650483, guid: 0f1ce153d18ab420c9d0c956f3f7c3d2, type: 3}
+  - id: CI_Decor_Rug_Round
+    displayName: Rug Round
+    room: Decor
+    function: rug
+    placement: 1
+    wallBacked: 0
+    footprint: {x: 1.6, y: 1.6}
+    height: 0.012
+    surfaces: []
+    icon: {fileID: 2800000, guid: 991a27fc800004ceea919f9d1759be0f, type: 3}
+    prefab: {fileID: 7508079711537513696, guid: 056910bff74914a0aaab7937225bc278, type: 3}
+  - id: CI_Decor_Rug_Runner
+    displayName: Rug Runner
+    room: Decor
+    function: runner rug
+    placement: 1
+    wallBacked: 0
+    footprint: {x: 0.7, y: 2.42}
+    height: 0.012
+    surfaces: []
+    icon: {fileID: 2800000, guid: a42f7a9d2f6e3411eb14f19c53adbfe2, type: 3}
+    prefab: {fileID: 3516011313666067810, guid: dd912972e1338472cb6b3219ea1d51aa, type: 3}
+  - id: CI_Decor_Rug_Sheepskin
+    displayName: Rug Sheepskin
+    room: Decor
+    function: sheepskin rug
+    placement: 1
+    wallBacked: 0
+    footprint: {x: 0.759, y: 1.166}
+    height: 0.016
+    surfaces: []
+    icon: {fileID: 2800000, guid: e265119bdad3945ce88d0ebe19a45c08, type: 3}
+    prefab: {fileID: 3281946617212258466, guid: ae177f1e730394b1189b2538c21751a2, type: 3}
+  - id: CI_Decor_Rug_SmallRect
+    displayName: Rug Small Rect
+    room: Decor
+    function: accent rug
+    placement: 1
+    wallBacked: 0
+    footprint: {x: 0.8, y: 1.3}
+    height: 0.01
+    surfaces: []
+    icon: {fileID: 2800000, guid: 329e614cfda554893944084e02db3410, type: 3}
+    prefab: {fileID: 5938617099648466709, guid: 38d8493f04ad946c5bbdcf43a0f21444, type: 3}
+  - id: CI_Decor_Sconce_Plain
+    displayName: Sconce Plain
+    room: Decor
+    function: wall sconce
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.14, y: 0.171}
+    height: 0.16
+    surfaces: []
+    icon: {fileID: 2800000, guid: 63acf5bd422aa433d9ff2d579086e095, type: 3}
+    prefab: {fileID: 2872374562350976862, guid: 0007fea018d2748709e2d8f8641651f0, type: 3}
+  - id: CI_Decor_ShoeRack
+    displayName: Shoe Rack
+    room: Decor
+    function: shoe rack
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.82, y: 0.3}
+    height: 0.5
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.41
+        y: -0.15
+        width: 0.82
+        height: 0.3
+      height: 0.5
+    icon: {fileID: 2800000, guid: c2f08e611e54e4da18c740a3830c0636, type: 3}
+    prefab: {fileID: 8464507993374325275, guid: cb6c44fecee684125babdc15ef759dd9, type: 3}
+  - id: CI_Decor_Socket_Plate
+    displayName: Socket Plate
+    room: Decor
+    function: wall socket
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.146, y: 0.016}
+    height: 0.086
+    surfaces: []
+    icon: {fileID: 2800000, guid: 9da4f6d0bf36d476ebc4067bdff016ef, type: 3}
+    prefab: {fileID: 4259862765189566569, guid: 083860f7a6e06409abc56fa0b0604046, type: 3}
+  - id: CI_Decor_StorageBox_Pair
+    displayName: Storage Box Pair
+    room: Decor
+    function: storage box pair
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.66, y: 0.267}
+    height: 0.31
+    surfaces: []
+    icon: {fileID: 2800000, guid: 2b6a6cead72d8451b93105bccbd8d0a9, type: 3}
+    prefab: {fileID: 8165017569859422409, guid: 0b717c80b8692454ba6340de4017d136, type: 3}
+  - id: CI_Decor_Switch_Plate
+    displayName: Switch Plate
+    room: Decor
+    function: light switch
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.086, y: 0.023}
+    height: 0.086
+    surfaces: []
+    icon: {fileID: 2800000, guid: e8441adfd3d8b4b64b1dcbb5971b6b90, type: 3}
+    prefab: {fileID: 8881460765541556430, guid: 730eddf44119b49f69f9c3b698378e71, type: 3}
+  - id: CI_Decor_Vase_DriedFlowers
+    displayName: Vase Dried Flowers
+    room: Decor
+    function: dried flower vase
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.161, y: 0.154}
+    height: 0.679
+    surfaces: []
+    icon: {fileID: 2800000, guid: f7a51f0df737e4866b530a4f2e0f11a3, type: 3}
+    prefab: {fileID: 7995896699188069604, guid: 8958cd24852fa478ca927c8d6ece5a99, type: 3}
+  - id: CI_Kids_Ball
+    displayName: Ball
+    room: Kids
+    function: play ball
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.199, y: 0.199}
+    height: 0.2
+    surfaces: []
+    icon: {fileID: 2800000, guid: c927e6d42a4394068a78ed7a7750fe5b, type: 3}
+    prefab: {fileID: 3887891392218465929, guid: 48b44c853b19040158782f24c09acc6b, type: 3}
+  - id: CI_Kids_BeanBag
+    displayName: Bean Bag
+    room: Kids
+    function: bean bag
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.7, y: 0.683}
+    height: 0.378
+    surfaces: []
+    icon: {fileID: 2800000, guid: 3ecbad57008af47819a7b98f117d08b0, type: 3}
+    prefab: {fileID: 1118047630789308713, guid: 31bbae6b1fb344a009cda67ae2f62c03, type: 3}
+  - id: CI_Kids_Block_Pile
+    displayName: Block Pile
+    room: Kids
+    function: toy blocks
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.175, y: 0.102}
+    height: 0.09
+    surfaces: []
+    icon: {fileID: 2800000, guid: b8ced00aaf07f40a9853aa2dccb3f127, type: 3}
+    prefab: {fileID: 1876039204781601816, guid: 3bc177c6b6d0b46ea87f064af04cebfa, type: 3}
+  - id: CI_Kids_BunkBed
+    displayName: Bunk Bed
+    room: Kids
+    function: bunk bed
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.95, y: 2.023}
+    height: 1.7
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.38
+        y: -0.84
+        width: 0.76
+        height: 1.7
+      height: 0.53
+    - rect:
+        serializedVersion: 2
+        x: -0.38
+        y: -0.84
+        width: 0.76
+        height: 1.7
+      height: 1.5
+    icon: {fileID: 2800000, guid: 54e05d31a3dc74ca58bd5156ba9926f0, type: 3}
+    prefab: {fileID: 7347561528482894465, guid: 77ccdfef65fad49c2844cfe4c67066f8, type: 3}
+  - id: CI_Kids_Chair
+    displayName: Chair
+    room: Kids
+    function: kids chair
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.32, y: 0.3}
+    height: 0.634
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.132
+        y: -0.13
+        width: 0.26
+        height: 0.25
+      height: 0.32
+    icon: {fileID: 2800000, guid: cd39067ae16d54246849ad997bf15cc8, type: 3}
+    prefab: {fileID: 6530737795400759522, guid: 469fb79042299435fb79e42527661210, type: 3}
+  - id: CI_Kids_Cot
+    displayName: Cot
+    room: Kids
+    function: cot
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.839, y: 1.3}
+    height: 0.95
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.34
+        y: -0.55
+        width: 0.54
+        height: 1.1
+      height: 0.39
+    icon: {fileID: 2800000, guid: e4fd7545d7aed4b33aed2f3f076ac6a6, type: 3}
+    prefab: {fileID: 8084435997554978900, guid: 30855527713814dedb3753e141090afd, type: 3}
+  - id: CI_Kids_CotMobile
+    displayName: Cot Mobile
+    room: Kids
+    function: cot mobile
+    placement: 4
+    wallBacked: 0
+    footprint: {x: 0.403, y: 0.35}
+    height: 0.54
+    surfaces: []
+    icon: {fileID: 2800000, guid: 4bf50de83a33f4f22899ef6c97926157, type: 3}
+    prefab: {fileID: 4648119857676049728, guid: 322070df7352048a190b5e50564bdb69, type: 3}
+  - id: CI_Kids_CrayonBox
+    displayName: Crayon Box
+    room: Kids
+    function: crayon box
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.12, y: 0.08}
+    height: 0.14
+    surfaces: []
+    icon: {fileID: 2800000, guid: eb848fdbde66b40f59db7270826992c6, type: 3}
+    prefab: {fileID: 8633806986737053060, guid: ddf6b37809d7d4495b9d876d045f3d99, type: 3}
+  - id: CI_Kids_CubbyShelf
+    displayName: Cubby Shelf
+    room: Kids
+    function: cubby shelf
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.9, y: 0.32}
+    height: 0.8
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.426
+        y: -0.15
+        width: 0.852
+        height: 0.3
+      height: 0.024
+    - rect:
+        serializedVersion: 2
+        x: -0.426
+        y: -0.15
+        width: 0.852
+        height: 0.3
+      height: 0.412
+    - rect:
+        serializedVersion: 2
+        x: -0.426
+        y: -0.15
+        width: 0.852
+        height: 0.3
+      height: 0.8
+    icon: {fileID: 2800000, guid: fd422811ae7d04f64866cac2008e6a1b, type: 3}
+    prefab: {fileID: 4889791886748884451, guid: 6ccb2a30979d34dc5bc13f84325ebb26, type: 3}
+  - id: CI_Kids_Desk
+    displayName: Desk
+    room: Kids
+    function: kids desk
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.8, y: 0.5}
+    height: 0.562
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.39
+        y: -0.24
+        width: 0.78
+        height: 0.44
+      height: 0.55
+    icon: {fileID: 2800000, guid: eead649dedfea4e45a58a480a43adf39, type: 3}
+    prefab: {fileID: 4733369486513249559, guid: 064b9d7c387ad4a6d865fb35ee1d2d05, type: 3}
+  - id: CI_Kids_Easel
+    displayName: Easel
+    room: Kids
+    function: easel
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.72, y: 0.479}
+    height: 1.158
+    surfaces: []
+    icon: {fileID: 2800000, guid: 6fa5b1986c12044338f6513a280fe5a1, type: 3}
+    prefab: {fileID: 4358091960885142789, guid: b8993accb09a946a288ae60d92a50534, type: 3}
+  - id: CI_Kids_GrowthChart
+    displayName: Growth Chart
+    room: Kids
+    function: growth chart
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.2, y: 0.026}
+    height: 1.306
+    surfaces: []
+    icon: {fileID: 2800000, guid: d0f340c6efcc8400ab5c52be1fbf593d, type: 3}
+    prefab: {fileID: 1172695862258732799, guid: af1189c4d33f2441a85d497d5f755d74, type: 3}
+  - id: CI_Kids_Kite_Wall
+    displayName: Kite Wall
+    room: Kids
+    function: wall kite
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.44, y: 0.016}
+    height: 0.98
+    surfaces: []
+    icon: {fileID: 2800000, guid: 8524014ed81bc4595aaed0a72342bf66, type: 3}
+    prefab: {fileID: 3237719615647174161, guid: 03360c520a76b4c32b7503033098d097, type: 3}
+  - id: CI_Kids_NightLamp_Mushroom
+    displayName: Night Lamp Mushroom
+    room: Kids
+    function: night lamp
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.17, y: 0.147}
+    height: 0.185
+    surfaces: []
+    icon: {fileID: 2800000, guid: 8739235cc358143608019375b50971da, type: 3}
+    prefab: {fileID: 6743593922725158457, guid: 16fb9bf9736c642bbb55f32fdc6835e7, type: 3}
+  - id: CI_Kids_PictureBooks
+    displayName: Picture Books
+    room: Kids
+    function: picture books
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.233, y: 0.299}
+    height: 0.195
+    surfaces: []
+    icon: {fileID: 2800000, guid: 3706842076a484bf0b5bb56668ad6867, type: 3}
+    prefab: {fileID: 1201531649830159922, guid: 760c44acecfc1414994751a63c85d612, type: 3}
+  - id: CI_Kids_PlayTent
+    displayName: Play Tent
+    room: Kids
+    function: play tent
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 1.04, y: 1.05}
+    height: 1.18
+    surfaces: []
+    icon: {fileID: 2800000, guid: 39c0d481e66734d5481ea40a4c9aa2b2, type: 3}
+    prefab: {fileID: 5704104294897243500, guid: 6c1b6df97cdae44c8a6e15f593e74603, type: 3}
+  - id: CI_Kids_PuppetTheatre
+    displayName: Puppet Theatre
+    room: Kids
+    function: puppet theatre
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.717, y: 0.314}
+    height: 1.12
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.3
+        y: -0.135
+        width: 0.6
+        height: 0.24000001
+      height: 0.45
+    icon: {fileID: 2800000, guid: e23c858901a60448ab85abb013d1f1a5, type: 3}
+    prefab: {fileID: 8315345916939141461, guid: 44b748c71936a4f22a7caceb846a3a12, type: 3}
+  - id: CI_Kids_RockingHorse
+    displayName: Rocking Horse
+    room: Kids
+    function: ride-on toy
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.893, y: 0.276}
+    height: 0.794
+    surfaces: []
+    icon: {fileID: 2800000, guid: 0c17a38c47d9a4bb4b3e91ad7afac521, type: 3}
+    prefab: {fileID: 5431994844091390344, guid: 077a97fc43a2149118dc18b5f13addf7, type: 3}
+  - id: CI_Kids_SpinningTop
+    displayName: Spinning Top
+    room: Kids
+    function: spinning top
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.095, y: 0.097}
+    height: 0.13
+    surfaces: []
+    icon: {fileID: 2800000, guid: 653edec5eb9d14b40adb0d873bc58a88, type: 3}
+    prefab: {fileID: 7808098283819438755, guid: 52ca2c84fbc464c018ac6edddceb23e9, type: 3}
+  - id: CI_Kids_StackingRings
+    displayName: Stacking Rings
+    room: Kids
+    function: stacking rings
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.2, y: 0.2}
+    height: 0.32
+    surfaces: []
+    icon: {fileID: 2800000, guid: 5352c0acbf42d4576b311137bc4f7225, type: 3}
+    prefab: {fileID: 8554521170881303781, guid: a1c41ca7613344d7c84d1947247755cc, type: 3}
+  - id: CI_Kids_TeddyBear
+    displayName: Teddy Bear
+    room: Kids
+    function: teddy bear
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.375, y: 0.34}
+    height: 0.37
+    surfaces: []
+    icon: {fileID: 2800000, guid: 218c2306c87ae4617b9808e6f579ace5, type: 3}
+    prefab: {fileID: 7132868515948445680, guid: f9f6b9f8328d54a6ba4ff73a1ef2d875, type: 3}
+  - id: CI_Kids_ToyBasket
+    displayName: Toy Basket
+    room: Kids
+    function: toy basket
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.487, y: 0.3}
+    height: 0.3
+    surfaces: []
+    icon: {fileID: 2800000, guid: def6422e0b4f7448e8f37d95a3131375, type: 3}
+    prefab: {fileID: 348327464015203408, guid: d39c2b83318344a86a2ba76361f434d7, type: 3}
+  - id: CI_Kids_ToyBoat
+    displayName: Toy Boat
+    room: Kids
+    function: toy boat
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.142, y: 0.26}
+    height: 0.29
+    surfaces: []
+    icon: {fileID: 2800000, guid: 31b3103ae5be344a3b5086df17cd1727, type: 3}
+    prefab: {fileID: 9041492766717292239, guid: a590488c16cb64b9ea8ab1a07dcfc00e, type: 3}
+  - id: CI_Kids_ToyCar
+    displayName: Toy Car
+    room: Kids
+    function: toy car
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.205, y: 0.116}
+    height: 0.087
+    surfaces: []
+    icon: {fileID: 2800000, guid: bd6fc78c6bd2e4b9d94c0c090a1f6dbc, type: 3}
+    prefab: {fileID: 2597305635494170805, guid: 3747dc6fd24224dfc8219f42fd3e7a0c, type: 3}
+  - id: CI_Kids_ToyChest
+    displayName: Toy Chest
+    room: Kids
+    function: toy chest
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.774, y: 0.481}
+    height: 0.459
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.304
+        y: -0.12
+        width: 0.6
+        height: 0.3
+      height: 0.4
+    icon: {fileID: 2800000, guid: c5546a9778e3248aab43febeafa9f44e, type: 3}
+    prefab: {fileID: 5428163157535907217, guid: 80e4900e706e34115b4594f222efb06f, type: 3}
+  - id: CI_Kids_ToyDinosaur
+    displayName: Toy Dinosaur
+    room: Kids
+    function: toy dinosaur
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.506, y: 0.157}
+    height: 0.25
+    surfaces: []
+    icon: {fileID: 2800000, guid: f189a36a5d83c456bab458e54dff1e9f, type: 3}
+    prefab: {fileID: 5741571729340821689, guid: 80fc51165d93e4d82a4753c00586f6a5, type: 3}
+  - id: CI_Kids_ToyDrum
+    displayName: Toy Drum
+    room: Kids
+    function: toy drum
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.227, y: 0.285}
+    height: 0.2
+    surfaces: []
+    icon: {fileID: 2800000, guid: 3f6e77cf47c7f4c69952005b35484078, type: 3}
+    prefab: {fileID: 256647039346740190, guid: 65dca66d8d5f744729cd7656b34d7d25, type: 3}
+  - id: CI_Kids_ToyRabbit
+    displayName: Toy Rabbit
+    room: Kids
+    function: toy rabbit
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.296, y: 0.288}
+    height: 0.45
+    surfaces: []
+    icon: {fileID: 2800000, guid: 0b35b98dbc3f047df87259c23f842c82, type: 3}
+    prefab: {fileID: 6339632155028818836, guid: c2a6f543be15945ff994ab39416a4eb4, type: 3}
+  - id: CI_Kids_TrainSet
+    displayName: Train Set
+    room: Kids
+    function: train set
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.73, y: 0.46}
+    height: 0.106
+    surfaces: []
+    icon: {fileID: 2800000, guid: 52426e4296b624155b0aefa76724adc0, type: 3}
+    prefab: {fileID: 3614108756147478531, guid: 75865bc0139784da08c9ea5deb769ede, type: 3}
+  - id: CI_Kids_Xylophone
+    displayName: Xylophone
+    room: Kids
+    function: xylophone
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.35, y: 0.271}
+    height: 0.046
+    surfaces: []
+    icon: {fileID: 2800000, guid: 5097b5ae9acd6449980d9a83ac8bb03b, type: 3}
+    prefab: {fileID: 7340841240526466132, guid: fdeb43145b2874f2daa74aa60ee62686, type: 3}
+  - id: CI_Kitchen_Base_0p4m
+    displayName: Base 0.4 m
+    room: Kitchen
+    function: base cabinet
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.4, y: 0.6}
+    height: 0.9
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.2
+        y: -0.3
+        width: 0.4
+        height: 0.6
+      height: 0.9
+    icon: {fileID: 2800000, guid: 55304b6a9e740438e832ec74d50e4ac6, type: 3}
+    prefab: {fileID: 3404633494388253692, guid: 97d27ff0f507240d798d4743767e1a96, type: 3}
+  - id: CI_Kitchen_Base_0p6m
+    displayName: Base 0.6 m
+    room: Kitchen
+    function: base cabinet
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.6, y: 0.6}
+    height: 0.9
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.3
+        y: -0.3
+        width: 0.6
+        height: 0.6
+      height: 0.9
+    icon: {fileID: 2800000, guid: 07c3e4aa09c9949249c3a41e306686bb, type: 3}
+    prefab: {fileID: 3484885883983550252, guid: ff1bdfad2fd084bcba5d392b30a2ad28, type: 3}
+  - id: CI_Kitchen_Base_Corner
+    displayName: Base Corner
+    room: Kitchen
+    function: corner base
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.9, y: 0.9}
+    height: 0.9
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.45
+        y: -0.15
+        width: 0.9
+        height: 0.6
+      height: 0.9
+    - rect:
+        serializedVersion: 2
+        x: -0.15
+        y: -0.45
+        width: 0.6
+        height: 0.29999998
+      height: 0.9
+    icon: {fileID: 2800000, guid: 194df561ad1924a539e43d1344fae794, type: 3}
+    prefab: {fileID: 1013820239138626276, guid: 83d46036f27b44a189c07fc6c3e81d84, type: 3}
+  - id: CI_Kitchen_Base_Drawer_0p6m
+    displayName: Base Drawer 0.6 m
+    room: Kitchen
+    function: drawer base
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.6, y: 0.6}
+    height: 0.9
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.3
+        y: -0.3
+        width: 0.6
+        height: 0.6
+      height: 0.9
+    icon: {fileID: 2800000, guid: af21e2c2427004964aa9d2dc20f06640, type: 3}
+    prefab: {fileID: 459481874690752215, guid: 7d7a1091949a54336bfb3576ded2fa48, type: 3}
+  - id: CI_Kitchen_Base_Sink_1m
+    displayName: Base Sink 1 m
+    room: Kitchen
+    function: sink base
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1, y: 0.6}
+    height: 1.136
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.5
+        y: -0.3
+        width: 0.19999999
+        height: 0.6
+      height: 0.9
+    - rect:
+        serializedVersion: 2
+        x: 0.3
+        y: -0.3
+        width: 0.19999999
+        height: 0.6
+      height: 0.9
+    icon: {fileID: 2800000, guid: 45634ee4be76041fdb565f9073665295, type: 3}
+    prefab: {fileID: 5669138981039212660, guid: c789b29d119e84aff9a4ab2811d84c17, type: 3}
+  - id: CI_Kitchen_Chair
+    displayName: Chair
+    room: Kitchen
+    function: kitchen chair
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.44, y: 0.466}
+    height: 0.921
+    surfaces: []
+    icon: {fileID: 2800000, guid: 0293c87e2e7d7425b99c34a89145d64b, type: 3}
+    prefab: {fileID: 7545281791331903128, guid: b817770f512ea4c7aa6e7bd1ca8251d4, type: 3}
+  - id: CI_Kitchen_CuttingBoard_Bread
+    displayName: Cutting Board Bread
+    room: Kitchen
+    function: bread board
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.425, y: 0.26}
+    height: 0.122
+    surfaces: []
+    icon: {fileID: 2800000, guid: 27e0aabec2200417bb4a90d828e603c2, type: 3}
+    prefab: {fileID: 2890566679977227882, guid: 008be565350f74e7096ef3ba166f1d62, type: 3}
+  - id: CI_Kitchen_DishRack
+    displayName: Dish Rack
+    room: Kitchen
+    function: dish rack
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.46, y: 0.24}
+    height: 0.26
+    surfaces: []
+    icon: {fileID: 2800000, guid: c7c3176988fd74501be9f7543211d0d3, type: 3}
+    prefab: {fileID: 1876243801492278105, guid: 7a92f5068e6494fcd84a9ad934e3b89a, type: 3}
+  - id: CI_Kitchen_DresserHutch
+    displayName: Dresser Hutch
+    room: Kitchen
+    function: dresser
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1.24, y: 0.48}
+    height: 2.035
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.6
+        y: -0.24
+        width: 1.2
+        height: 0.19999999
+      height: 0.875
+    - rect:
+        serializedVersion: 2
+        x: -0.53
+        y: -0.03
+        width: 1.06
+        height: 0.19
+      height: 1.172
+    - rect:
+        serializedVersion: 2
+        x: -0.53
+        y: -0.03
+        width: 1.06
+        height: 0.19
+      height: 1.492
+    - rect:
+        serializedVersion: 2
+        x: -0.53
+        y: -0.03
+        width: 1.06
+        height: 0.14999999
+      height: 1.792
+    icon: {fileID: 2800000, guid: ae1d650f41fd04c55bd4107349005c6c, type: 3}
+    prefab: {fileID: 386847519248045139, guid: 862762d39f336473da50f38d38b193b0, type: 3}
+  - id: CI_Kitchen_Fridge_Retro
+    displayName: Fridge Retro
+    room: Kitchen
+    function: fridge
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.7, y: 0.702}
+    height: 1.5
+    surfaces: []
+    icon: {fileID: 2800000, guid: 3ec9b312b0f534b01a549614ba12e774, type: 3}
+    prefab: {fileID: 5953700223121691155, guid: 197d8465b8fe343938028543b0dc8636, type: 3}
+  - id: CI_Kitchen_FruitBowl
+    displayName: Fruit Bowl
+    room: Kitchen
+    function: fruit bowl
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.317, y: 0.302}
+    height: 0.129
+    surfaces: []
+    icon: {fileID: 2800000, guid: 47b374f9df706476384bd9e96ddc46ac, type: 3}
+    prefab: {fileID: 1138021735440208260, guid: a72204fe115da4ebd89c5890ce750bd5, type: 3}
+  - id: CI_Kitchen_FryingPan
+    displayName: Frying Pan
+    room: Kitchen
+    function: frying pan
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.464, y: 0.238}
+    height: 0.087
+    surfaces: []
+    icon: {fileID: 2800000, guid: f17d2ad5cd21b4eb5a29b728a2ac2d76, type: 3}
+    prefab: {fileID: 6634063338586423493, guid: 9a373e7987be2433bb1f8635ae491612, type: 3}
+  - id: CI_Kitchen_HerbPots
+    displayName: Herb Pots
+    room: Kitchen
+    function: herb pots
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.42, y: 0.14}
+    height: 0.261
+    surfaces: []
+    icon: {fileID: 2800000, guid: 8f3e459442c2342fb8727d5bb72838c4, type: 3}
+    prefab: {fileID: 8528723378826136273, guid: 865ed9adf42b24dc8973cba044791c2e, type: 3}
+  - id: CI_Kitchen_Kettle
+    displayName: Kettle
+    room: Kitchen
+    function: kettle
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.267, y: 0.2}
+    height: 0.226
+    surfaces: []
+    icon: {fileID: 2800000, guid: 1c369a2c9816648b6a3a30fca8fc4b8f, type: 3}
+    prefab: {fileID: 9041244009280239836, guid: 327191ec2b5994dbfb44fc5c1384eefe, type: 3}
+  - id: CI_Kitchen_KnifeBlock
+    displayName: Knife Block
+    room: Kitchen
+    function: knife block
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.12, y: 0.19}
+    height: 0.274
+    surfaces: []
+    icon: {fileID: 2800000, guid: 12769e15583f04673bbcca75283e4ee4, type: 3}
+    prefab: {fileID: 5236831493477068342, guid: 88e2903e31637478692853a47d08e423, type: 3}
+  - id: CI_Kitchen_MugTree
+    displayName: Mug Tree
+    room: Kitchen
+    function: mug tree
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.236, y: 0.236}
+    height: 0.288
+    surfaces: []
+    icon: {fileID: 2800000, guid: c99a38ed46764468685e7207eed209c6, type: 3}
+    prefab: {fileID: 3708252445665928852, guid: a54981b12a2454c77bec5f4fd99acfb9, type: 3}
+  - id: CI_Kitchen_Pantry_Tall
+    displayName: Pantry Tall
+    room: Kitchen
+    function: tall pantry
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.6, y: 0.6}
+    height: 2.15
+    surfaces: []
+    icon: {fileID: 2800000, guid: 1d7467717c01e41bcb84282379d2e520, type: 3}
+    prefab: {fileID: 4267225418614146917, guid: 79bae8ef85af04e478e6abd06105f5e2, type: 3}
+  - id: CI_Kitchen_PedalBin
+    displayName: Pedal Bin
+    room: Kitchen
+    function: pedal bin
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.268, y: 0.32}
+    height: 0.43
+    surfaces: []
+    icon: {fileID: 2800000, guid: aa1976314f96c46c8a6674ec11c91a98, type: 3}
+    prefab: {fileID: 6828423145806784975, guid: 1b42796e644544712a43662c45f98b0a, type: 3}
+  - id: CI_Kitchen_Plate_Stack
+    displayName: Plate Stack
+    room: Kitchen
+    function: plate stack
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.262, y: 0.264}
+    height: 0.109
+    surfaces: []
+    icon: {fileID: 2800000, guid: 34f4379cfba0143a9892df7f9ea10356, type: 3}
+    prefab: {fileID: 143968007574236810, guid: 22d982aeb1a8f4014a994386eff7e8cb, type: 3}
+  - id: CI_Kitchen_PotRail
+    displayName: Pot Rail
+    room: Kitchen
+    function: pot rail
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.784, y: 0.108}
+    height: 0.403
+    surfaces: []
+    icon: {fileID: 2800000, guid: ff5cbea30989c482c97a0eef1e62f9c2, type: 3}
+    prefab: {fileID: 7495881749269227116, guid: 7a679b31764f7489288db88dde132274, type: 3}
+  - id: CI_Kitchen_RangeCooker
+    displayName: Range Cooker
+    room: Kitchen
+    function: range cooker
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1, y: 0.684}
+    height: 0.962
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.49
+        y: -0.3
+        width: 0.98
+        height: 0.63
+      height: 0.9
+    icon: {fileID: 2800000, guid: 10dcdd49b345546b49fdb17cbfe3f34e, type: 3}
+    prefab: {fileID: 6248554363920689245, guid: 4b2a7380050454914a63ef07e7d9c264, type: 3}
+  - id: CI_Kitchen_RangeHood
+    displayName: Range Hood
+    room: Kitchen
+    function: range hood
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 1, y: 0.543}
+    height: 0.75
+    surfaces: []
+    icon: {fileID: 2800000, guid: e6c446be0a0dc4691a89fe24adb2bbf4, type: 3}
+    prefab: {fileID: 1024038792790580101, guid: f4d990f25025d413395055a406c518c6, type: 3}
+  - id: CI_Kitchen_Saucepan
+    displayName: Saucepan
+    room: Kitchen
+    function: saucepan
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.287, y: 0.164}
+    height: 0.13
+    surfaces: []
+    icon: {fileID: 2800000, guid: e166349364ed544d9a140616cc191529, type: 3}
+    prefab: {fileID: 8941135878617195772, guid: e671ded2bf7094e4eacf220fbf5afd9b, type: 3}
+  - id: CI_Kitchen_Scale
+    displayName: Scale
+    room: Kitchen
+    function: scale
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.2, y: 0.2}
+    height: 0.198
+    surfaces: []
+    icon: {fileID: 2800000, guid: d024ce76ee44c44aea6b9fd882f4108f, type: 3}
+    prefab: {fileID: 3778638348104014396, guid: 2d804bf52f007401e95c0239a16bfc3f, type: 3}
+  - id: CI_Kitchen_SpiceRack
+    displayName: Spice Rack
+    room: Kitchen
+    function: spice rack
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.45, y: 0.099}
+    height: 0.4
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.202
+        y: -0.099
+        width: 0.404
+        height: 0.085999995
+      height: -0.184
+    - rect:
+        serializedVersion: 2
+        x: -0.202
+        y: -0.099
+        width: 0.404
+        height: 0.085999995
+      height: -0.034
+    icon: {fileID: 2800000, guid: e98978176794f452b89e867a8b5054c0, type: 3}
+    prefab: {fileID: 2228415794823941094, guid: fd436477640724bf6b324213df325ba2, type: 3}
+  - id: CI_Kitchen_Stool
+    displayName: Stool
+    room: Kitchen
+    function: kitchen stool
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.344, y: 0.344}
+    height: 0.622
+    surfaces: []
+    icon: {fileID: 2800000, guid: a7a2ed0ab1a2643b5a7f4d32626b40e8, type: 3}
+    prefab: {fileID: 8205999793281759440, guid: 0a355c8d25f8544abb8448e960e6062a, type: 3}
+  - id: CI_Kitchen_StorageJars
+    displayName: Storage Jars
+    room: Kitchen
+    function: storage jars
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.294, y: 0.104}
+    height: 0.2
+    surfaces: []
+    icon: {fileID: 2800000, guid: 835dda3a7db6640de855608845250015, type: 3}
+    prefab: {fileID: 8352383809366976213, guid: 228c59d98aa554af59df7aaa729aa2ef, type: 3}
+  - id: CI_Kitchen_Table
+    displayName: Table
+    room: Kitchen
+    function: kitchen table
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 1.4, y: 0.804}
+    height: 0.75
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.7
+        y: -0.4
+        width: 1.4
+        height: 0.8
+      height: 0.75
+    icon: {fileID: 2800000, guid: e86d0a885041b44348f2419e4bbfc52f, type: 3}
+    prefab: {fileID: 2071777906464356645, guid: d03b467ddb2ce41bcb3099d778fbe8c1, type: 3}
+  - id: CI_Kitchen_TeaTowelRail
+    displayName: Tea Towel Rail
+    room: Kitchen
+    function: tea towel rail
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.492, y: 0.079}
+    height: 0.393
+    surfaces: []
+    icon: {fileID: 2800000, guid: 1231a0ffb1be94880b545a8c5085b987, type: 3}
+    prefab: {fileID: 2671830610611158669, guid: 2065e841e644d441ebb7436674be13de, type: 3}
+  - id: CI_Kitchen_Toaster
+    displayName: Toaster
+    room: Kitchen
+    function: toaster
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.285, y: 0.15}
+    height: 0.23
+    surfaces: []
+    icon: {fileID: 2800000, guid: f7028900dff544aa9b45264b785b8e62, type: 3}
+    prefab: {fileID: 7671257999588030468, guid: cd33f74ef084240e1b6ce5d26641326b, type: 3}
+  - id: CI_Kitchen_UtensilCrock
+    displayName: Utensil Crock
+    room: Kitchen
+    function: utensil crock
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.136, y: 0.136}
+    height: 0.28
+    surfaces: []
+    icon: {fileID: 2800000, guid: 8b96cf955f09a4c659e24f08591560de, type: 3}
+    prefab: {fileID: 3116861042156187132, guid: 3276fc753a37b484f8fcf6f7e618a4ef, type: 3}
+  - id: CI_Kitchen_WallCabinet_0p6m
+    displayName: Wall Cabinet 0.6 m
+    room: Kitchen
+    function: wall cabinet
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.6, y: 0.33}
+    height: 0.7
+    surfaces: []
+    icon: {fileID: 2800000, guid: 202ec5684392e4a63b8ea89f758bcce6, type: 3}
+    prefab: {fileID: 4791811524275436653, guid: 61d951af413da44e897a0d382b471a02, type: 3}
+  - id: CI_Kitchen_WallClock
+    displayName: Wall Clock
+    room: Kitchen
+    function: wall clock
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.36, y: 0.064}
+    height: 0.52
+    surfaces: []
+    icon: {fileID: 2800000, guid: 8feb5ab4ae1374c75ab61987e33c4ef5, type: 3}
+    prefab: {fileID: 5035388132379291341, guid: fecfe5cbe93cc469790df7b3f599b683, type: 3}
+  - id: CI_Kitchen_WallShelf_Open_0p6m
+    displayName: Wall Shelf Open 0.6 m
+    room: Kitchen
+    function: open wall shelf
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.6, y: 0.22}
+    height: 0.455
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.277
+        y: -0.199
+        width: 0.554
+        height: 0.198
+      height: -0.003
+    - rect:
+        serializedVersion: 2
+        x: -0.3
+        y: -0.22
+        width: 0.6
+        height: 0.22
+      height: 0.23
+    icon: {fileID: 2800000, guid: a13dd7e226ea14d6aa7e9b31dd720e64, type: 3}
+    prefab: {fileID: 2852202568405698173, guid: 9be5bf2e777d54fa9950b62620e580f4, type: 3}
+  - id: CI_Living_Armchair_Wingback
+    displayName: Armchair Wingback
+    room: Living
+    function: armchair
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.898, y: 0.921}
+    height: 1.078
+    surfaces: []
+    icon: {fileID: 2800000, guid: b01e079935a2f40e3b977bfcfd77bfe3, type: 3}
+    prefab: {fileID: 5049728952793345949, guid: 704199b562a41436c8a37dc414d07148, type: 3}
+  - id: CI_Living_BoardGame_Stack
+    displayName: Board Game Stack
+    room: Living
+    function: board games
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.277, y: 0.26}
+    height: 0.147
+    surfaces: []
+    icon: {fileID: 2800000, guid: 8af57081c7df84af5a811fac3ccc8ae5, type: 3}
+    prefab: {fileID: 5479240899980415724, guid: fc01388e566674d1cb3ea3ff2d8a9ce0, type: 3}
+  - id: CI_Living_Bookcase_Low
+    displayName: Bookcase Low
+    room: Living
+    function: bookcase
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1.2, y: 0.32}
+    height: 0.9
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.067
+        y: -0.12
+        width: 0.055
+        height: 0.24
+      height: 0.084
+    - rect:
+        serializedVersion: 2
+        x: 0.012
+        y: -0.12
+        width: 0.548
+        height: 0.24
+      height: 0.084
+    - rect:
+        serializedVersion: 2
+        x: -0.56
+        y: -0.12
+        width: 0.548
+        height: 0.24
+      height: 0.492
+    - rect:
+        serializedVersion: 2
+        x: 0.36
+        y: -0.12
+        width: 0.19999999
+        height: 0.24
+      height: 0.492
+    - rect:
+        serializedVersion: 2
+        x: -0.58
+        y: -0.14
+        width: 1.16
+        height: 0.28
+      height: 0.9
+    icon: {fileID: 2800000, guid: 96f58c7a8ff944334a92ad4b7b489297, type: 3}
+    prefab: {fileID: 6888387937195351942, guid: 0bc1f299aa0b2440dad71ee36b893fee, type: 3}
+  - id: CI_Living_Bookcase_Tall
+    displayName: Bookcase Tall
+    room: Living
+    function: bookcase
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.9, y: 0.34}
+    height: 2
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: 0.366
+        y: -0.13
+        width: 0.041999996
+        height: 0.26
+      height: 0.08
+    - rect:
+        serializedVersion: 2
+        x: 0.003
+        y: -0.13
+        width: 0.405
+        height: 0.26
+      height: 0.46
+    - rect:
+        serializedVersion: 2
+        x: -0.408
+        y: -0.13
+        width: 0.816
+        height: 0.26
+      height: 0.84
+    - rect:
+        serializedVersion: 2
+        x: 0.214
+        y: -0.13
+        width: 0.19399999
+        height: 0.26
+      height: 1.22
+    - rect:
+        serializedVersion: 2
+        x: 0
+        y: -0.13
+        width: 0.408
+        height: 0.26
+      height: 1.58
+    - rect:
+        serializedVersion: 2
+        x: -0.43
+        y: -0.15
+        width: 0.86
+        height: 0.3
+      height: 2
+    icon: {fileID: 2800000, guid: 641649eb90e754cb490aa7819033f3b9, type: 3}
+    prefab: {fileID: 3995194138038443354, guid: 74ef82500f0674e9bba2e4e07f038966, type: 3}
+  - id: CI_Living_Candle_Cluster
+    displayName: Candle Cluster
+    room: Living
+    function: candles
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.23, y: 0.199}
+    height: 0.174
+    surfaces: []
+    icon: {fileID: 2800000, guid: 33a7d7e233a3e48ee98412fed6c82194, type: 3}
+    prefab: {fileID: 7599343096310995192, guid: 7ba4a20b99c0349f2906e4a0505cefa9, type: 3}
+  - id: CI_Living_CoffeeTable
+    displayName: Coffee Table
+    room: Living
+    function: coffee table
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 1.1, y: 0.6}
+    height: 0.42
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.53
+        y: -0.28
+        width: 1.06
+        height: 0.56
+      height: 0.42
+    icon: {fileID: 2800000, guid: c436fc2d3339b4b32b3548bdd6621f54, type: 3}
+    prefab: {fileID: 2197580908754030624, guid: 270eb3fffb9ea41438b399804aee1390, type: 3}
+  - id: CI_Living_Cushion_Pair
+    displayName: Cushion Pair
+    room: Living
+    function: cushion pair
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.513, y: 0.463}
+    height: 0.245
+    surfaces: []
+    icon: {fileID: 2800000, guid: 9d16f07c142094e2cb0b2f1b28aa4dc6, type: 3}
+    prefab: {fileID: 8684971412076681433, guid: 75ba652482a124b41ad66e403932dc27, type: 3}
+  - id: CI_Living_FireTools
+    displayName: Fire Tools
+    room: Living
+    function: fire tools
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.232, y: 0.23}
+    height: 0.741
+    surfaces: []
+    icon: {fileID: 2800000, guid: 7dd4e71ad10ed41e79e74b2b6f312658, type: 3}
+    prefab: {fileID: 4676674555336776113, guid: 5d0c70405e772403182a831c439200e7, type: 3}
+  - id: CI_Living_Fireplace_Mantel
+    displayName: Fireplace Mantel
+    room: Living
+    function: fireplace
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1.5, y: 0.5}
+    height: 1.16
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.7
+        y: -0.03
+        width: 1.4
+        height: 0.26
+      height: 1.16
+    icon: {fileID: 2800000, guid: c6af3afc5807c4029bbb155cef213f52, type: 3}
+    prefab: {fileID: 5150040449159166271, guid: cc8150108663e4382836e3e2c0c67b37, type: 3}
+  - id: CI_Living_FloorCushion
+    displayName: Floor Cushion
+    room: Living
+    function: floor cushion
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.723, y: 0.722}
+    height: 0.17
+    surfaces: []
+    icon: {fileID: 2800000, guid: bf696d384c2684dec92adcf50ff42314, type: 3}
+    prefab: {fileID: 5701049721432756333, guid: e1c5ee7d36f9f47a5b61a74321d54bfa, type: 3}
+  - id: CI_Living_Footstool
+    displayName: Footstool
+    room: Living
+    function: footstool
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.44, y: 0.44}
+    height: 0.4
+    surfaces: []
+    icon: {fileID: 2800000, guid: e525866bb8afd4b17839f8197e067e84, type: 3}
+    prefab: {fileID: 6175163896517329379, guid: 10edfed4d18e34b5cb0c9e31110dbe11, type: 3}
+  - id: CI_Living_Frame_Landscape
+    displayName: Frame Landscape
+    room: Living
+    function: large picture frame
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 1, y: 0.045}
+    height: 0.72
+    surfaces: []
+    icon: {fileID: 2800000, guid: 54acecf3596f542118dfacdb294b7fd2, type: 3}
+    prefab: {fileID: 9189218725903521375, guid: 3b32e3a76270744ff99bfaf3fa0779c2, type: 3}
+  - id: CI_Living_Lamp_Floor
+    displayName: Lamp Floor
+    room: Living
+    function: floor lamp
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.425, y: 0.425}
+    height: 1.6
+    surfaces: []
+    icon: {fileID: 2800000, guid: 1ad21534fbd27418e82a9084cc5be448, type: 3}
+    prefab: {fileID: 4209047828404227249, guid: d95d0e68c4cb74c288e218c671a0a8a9, type: 3}
+  - id: CI_Living_Lamp_Table
+    displayName: Lamp Table
+    room: Living
+    function: table lamp
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.3, y: 0.3}
+    height: 0.48
+    surfaces: []
+    icon: {fileID: 2800000, guid: c8edaa7afdb894aa8a4111067a6d9db9, type: 3}
+    prefab: {fileID: 919072803334824259, guid: c9a24725bd2f24fe2b41a26c135035a6, type: 3}
+  - id: CI_Living_LogBasket
+    displayName: Log Basket
+    room: Living
+    function: log basket
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.495, y: 0.302}
+    height: 0.341
+    surfaces: []
+    icon: {fileID: 2800000, guid: 83ffc47b996f34bb6bc7c33cb9cbd6ee, type: 3}
+    prefab: {fileID: 7806909136120327670, guid: b84bc67340c02481990bc9f0bb38a1e2, type: 3}
+  - id: CI_Living_MagazineRack
+    displayName: Magazine Rack
+    room: Living
+    function: magazine rack
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.384, y: 0.28}
+    height: 0.399
+    surfaces: []
+    icon: {fileID: 2800000, guid: 1dbce36d4f7874b2d9a261824f81c9a5, type: 3}
+    prefab: {fileID: 3548176632612092469, guid: bc971fe1505054dc682c6c79d4ee3f56, type: 3}
+  - id: CI_Living_MantelClock
+    displayName: Mantel Clock
+    room: Living
+    function: mantel clock
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.26, y: 0.1}
+    height: 0.2
+    surfaces: []
+    icon: {fileID: 2800000, guid: 92ca15b4ae34340018195fb06e0e8627, type: 3}
+    prefab: {fileID: 3730443901558423850, guid: 1ab6ba874993d4bf2a68fc4b8dbeb841, type: 3}
+  - id: CI_Living_PetBed
+    displayName: Pet Bed
+    room: Living
+    function: pet bed
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.777, y: 0.596}
+    height: 0.14
+    surfaces: []
+    icon: {fileID: 2800000, guid: b07c204e9b08e4855a78b42f428beebc, type: 3}
+    prefab: {fileID: 5827389001828462910, guid: 3275519de78314ffe891ed5d9c8f9ff4, type: 3}
+  - id: CI_Living_Piano_Stool
+    displayName: Piano Stool
+    room: Living
+    function: piano stool
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.62, y: 0.38}
+    height: 0.554
+    surfaces: []
+    icon: {fileID: 2800000, guid: 2f8b6b358599143ccb2dd344ca2a5360, type: 3}
+    prefab: {fileID: 4864434246334202025, guid: c17d70d8258ba46738ccebdb2a671735, type: 3}
+  - id: CI_Living_Piano_Upright
+    displayName: Piano Upright
+    room: Living
+    function: piano
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1.47, y: 0.6}
+    height: 1.25
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.7
+        y: -0.03
+        width: 1.4
+        height: 0.32
+      height: 1.25
+    icon: {fileID: 2800000, guid: 510ff9b1b06d2428bb21ec4b62081786, type: 3}
+    prefab: {fileID: 8867458458040560926, guid: f829505e6b9f9425a9c9f839cc4b4ac1, type: 3}
+  - id: CI_Living_Pouf
+    displayName: Pouf
+    room: Living
+    function: pouf
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.51, y: 0.51}
+    height: 0.402
+    surfaces: []
+    icon: {fileID: 2800000, guid: 9db701e25778b48b59d4023076a6a5b7, type: 3}
+    prefab: {fileID: 5084986790944834420, guid: bcac568aee49649599623460bb3eacb4, type: 3}
+  - id: CI_Living_RecordCabinet
+    displayName: Record Cabinet
+    room: Living
+    function: record player cabinet
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.9, y: 0.481}
+    height: 1.088
+    surfaces: []
+    icon: {fileID: 2800000, guid: 220c0806f751c4716841881b76cd5353, type: 3}
+    prefab: {fileID: 5899243838217095716, guid: 8ea4a087c0bb8429dbbb4e767f1bffb1, type: 3}
+  - id: CI_Living_RecordCrate
+    displayName: Record Crate
+    room: Living
+    function: record crate
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.364, y: 0.33}
+    height: 0.327
+    surfaces: []
+    icon: {fileID: 2800000, guid: 3d238122d530b40b6ab32c85e8a6e61f, type: 3}
+    prefab: {fileID: 5979494239775431801, guid: c768f90281f684edd93946be78381b88, type: 3}
+  - id: CI_Living_RockingChair
+    displayName: Rocking Chair
+    room: Living
+    function: rocking chair
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.53, y: 0.9}
+    height: 1.075
+    surfaces: []
+    icon: {fileID: 2800000, guid: 2d916a111be4d493b832045d84a024f2, type: 3}
+    prefab: {fileID: 1338728940088805357, guid: 10d04ff4c9b3f4a078ae6b36d4da56af, type: 3}
+  - id: CI_Living_SideTable
+    displayName: Side Table
+    room: Living
+    function: side table
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.45, y: 0.469}
+    height: 0.6
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.15
+        y: -0.15
+        width: 0.3
+        height: 0.3
+      height: 0.6
+    icon: {fileID: 2800000, guid: 720f141820f0e4f56b301e59a05e9932, type: 3}
+    prefab: {fileID: 69797861498142616, guid: 1dc12bb78ea5c446883eb5fd1b7ec551, type: 3}
+  - id: CI_Living_Sideboard
+    displayName: Sideboard
+    room: Living
+    function: sideboard
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1.6, y: 0.467}
+    height: 0.85
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.78
+        y: -0.205
+        width: 1.56
+        height: 0.41
+      height: 0.85
+    icon: {fileID: 2800000, guid: 6b4c49d75e793426a87b9f84ea12234f, type: 3}
+    prefab: {fileID: 1826630546420051495, guid: 6b5498169056b4f0ea8221774d1f035f, type: 3}
+  - id: CI_Living_Sofa_Loveseat
+    displayName: Sofa Loveseat
+    room: Living
+    function: sofa
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1.45, y: 0.9}
+    height: 0.885
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.6
+        y: -0.42
+        width: 1.2
+        height: 0.58
+      height: 0.42
+    icon: {fileID: 2800000, guid: 745f7ab5dea6442649225022d7dadcf5, type: 3}
+    prefab: {fileID: 613934486623074721, guid: 0775d84af662647069c17d9ceebcaabb, type: 3}
+  - id: CI_Living_Sofa_ThreeSeat
+    displayName: Sofa Three Seat
+    room: Living
+    function: sofa
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 2, y: 0.898}
+    height: 0.845
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.82
+        y: -0.38
+        width: 1.64
+        height: 0.58
+      height: 0.42
+    icon: {fileID: 2800000, guid: 47a62766100cf42f09021c7690cec7a1, type: 3}
+    prefab: {fileID: 9188995244910831794, guid: 06e74a715253d4b458136b43dfbe06cb, type: 3}
+  - id: CI_Living_TeaSet_Tray
+    displayName: Tea Set Tray
+    room: Living
+    function: tea set
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.461, y: 0.32}
+    height: 0.135
+    surfaces: []
+    icon: {fileID: 2800000, guid: 1539b9cc4435145bc8fc949a8c0aae73, type: 3}
+    prefab: {fileID: 4838930949899255235, guid: 8e9f730e4fd4d40289f02541a94545c2, type: 3}
+  - id: CI_Living_Throw_Draped
+    displayName: Throw Draped
+    room: Living
+    function: throw
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.611, y: 0.398}
+    height: 0.09
+    surfaces: []
+    icon: {fileID: 2800000, guid: b471ff6ab8ae54e0a9f4b666488360ec, type: 3}
+    prefab: {fileID: 6849862542558537253, guid: 164a5cca10f564345bf1c50efa40685a, type: 3}
+  - id: CI_Living_ValveRadio
+    displayName: Valve Radio
+    room: Living
+    function: radio
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.34, y: 0.22}
+    height: 0.34
+    surfaces: []
+    icon: {fileID: 2800000, guid: 2f6f18e8d54724e859820f58c9795359, type: 3}
+    prefab: {fileID: 1984519682258041467, guid: f61da4f4a0c534cf2bbe8d242e79ecfc, type: 3}
+  - id: CI_Living_WallShelf
+    displayName: Wall Shelf
+    room: Living
+    function: wall shelf
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.8, y: 0.2}
+    height: 0.279
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.38
+        y: -0.19
+        width: 0.76
+        height: 0.15
+      height: 0.135
+    icon: {fileID: 2800000, guid: bd1ec3dc545074ed8a46865324c27971, type: 3}
+    prefab: {fileID: 7151175423685274545, guid: 3b757f07539ac490daa82f7590641f6f, type: 3}
+  - id: CI_Office_ArchiveBoxes
+    displayName: Archive Boxes
+    room: Office
+    function: archive boxes
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.439, y: 0.315}
+    height: 0.45
+    surfaces: []
+    icon: {fileID: 2800000, guid: a8562c152976d40519a056d49959dfd0, type: 3}
+    prefab: {fileID: 5695444044756096298, guid: 1ae8caf07aea548d497ecf4aa41b5c69, type: 3}
+  - id: CI_Office_Book_Stack_Desk
+    displayName: Book Stack Desk
+    room: Office
+    function: desk book stack
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.25, y: 0.178}
+    height: 0.112
+    surfaces: []
+    icon: {fileID: 2800000, guid: 46d6ee16e3d5a4cff892dc137599239b, type: 3}
+    prefab: {fileID: 6365260642420983315, guid: 8b2334131c2be456e81cd5d2a430a036, type: 3}
+  - id: CI_Office_Bookcase_Glazed
+    displayName: Bookcase Glazed
+    room: Office
+    function: bookcase
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 1, y: 0.457}
+    height: 1.55
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.48
+        y: -0.205
+        width: 0.96
+        height: 0.065
+      height: 0.48
+    - rect:
+        serializedVersion: 2
+        x: -0.48
+        y: -0.11
+        width: 0.96
+        height: 0.32
+      height: 1.55
+    icon: {fileID: 2800000, guid: ccc50fffc47744663ac86c6c44473ec7, type: 3}
+    prefab: {fileID: 5614551932946277856, guid: 98e0c8a174e7244198d847eaec320f85, type: 3}
+  - id: CI_Office_Calendar_Wall
+    displayName: Calendar Wall
+    room: Office
+    function: wall calendar
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.3, y: 0.02}
+    height: 0.476
+    surfaces: []
+    icon: {fileID: 2800000, guid: d25c7ba69ecef4df2b5b6053603bfe91, type: 3}
+    prefab: {fileID: 5974438028194736395, guid: 6dd9866d04fd74eeea2d0af72d5bc4ba, type: 3}
+  - id: CI_Office_Chair_Swivel
+    displayName: Chair Swivel
+    room: Office
+    function: swivel chair
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.588, y: 0.588}
+    height: 0.754
+    surfaces: []
+    icon: {fileID: 2800000, guid: b1f505b8b2e76440ba2429082e83563f, type: 3}
+    prefab: {fileID: 4434875364381878094, guid: 78b8e4cc59b2c49f2a3e05e02affe895, type: 3}
+  - id: CI_Office_CoatHooks
+    displayName: Coat Hooks
+    room: Office
+    function: coat hanger
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.705, y: 0.233}
+    height: 0.516
+    surfaces: []
+    icon: {fileID: 2800000, guid: 391bd981193264fd1a6064a1ffa81141, type: 3}
+    prefab: {fileID: 3902619024496676670, guid: be138cefa0acb446684970c4c852f65a, type: 3}
+  - id: CI_Office_CorkBoard
+    displayName: Cork Board
+    room: Office
+    function: cork board
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.9, y: 0.038}
+    height: 0.6
+    surfaces: []
+    icon: {fileID: 2800000, guid: a499c0fa1f1a6461f8910592b710e5a6, type: 3}
+    prefab: {fileID: 8965747405304811210, guid: b15ed78fac6914a2886dd789a9396b44, type: 3}
+  - id: CI_Office_DeskFan
+    displayName: Desk Fan
+    room: Office
+    function: desk fan
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.308, y: 0.245}
+    height: 0.374
+    surfaces: []
+    icon: {fileID: 2800000, guid: 096927f28e4b049b784f86a107573a42, type: 3}
+    prefab: {fileID: 8636510998990407790, guid: 0e1ce9f9429904850b2dbdcc3433a5a8, type: 3}
+  - id: CI_Office_DeskOrganiser
+    displayName: Desk Organiser
+    room: Office
+    function: desk organiser
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.236, y: 0.11}
+    height: 0.231
+    surfaces: []
+    icon: {fileID: 2800000, guid: 1b78563095b644e9d8e83a3c62e97f84, type: 3}
+    prefab: {fileID: 6696959188333374489, guid: 73bd6ef07cf0442c8a3827f69b1a5875, type: 3}
+  - id: CI_Office_Desk_Pedestal
+    displayName: Desk Pedestal
+    room: Office
+    function: desk
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 1.4, y: 0.708}
+    height: 0.76
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.7
+        y: -0.35
+        width: 1.4
+        height: 0.7
+      height: 0.76
+    icon: {fileID: 2800000, guid: c54a362b7047d463b9d0c975b47d683e, type: 3}
+    prefab: {fileID: 7849407400603698833, guid: e56615f9b65b1472d980f4f56d5ad5db, type: 3}
+  - id: CI_Office_Desk_Writing
+    displayName: Desk Writing
+    room: Office
+    function: desk
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 1.1, y: 0.555}
+    height: 0.97
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.53
+        y: -0.26
+        width: 1.06
+        height: 0.35
+      height: 0.75
+    icon: {fileID: 2800000, guid: a78cb780b61d24616a93bd0c3dc6f4cd, type: 3}
+    prefab: {fileID: 3653354597426532186, guid: 288865862e1764c3b8f2f446bd53d93e, type: 3}
+  - id: CI_Office_DocumentCart
+    displayName: Document Cart
+    room: Office
+    function: document cart
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.634, y: 0.417}
+    height: 0.874
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: 0.08
+        y: -0.17
+        width: 0.21
+        height: 0.34
+      height: 0.72
+    icon: {fileID: 2800000, guid: 0e331068db1df4325b2269b4a9dfc575, type: 3}
+    prefab: {fileID: 7561346042213078051, guid: d17d42596bc5d405387860a7491b72bf, type: 3}
+  - id: CI_Office_DraftingStool
+    displayName: Drafting Stool
+    room: Office
+    function: drafting stool
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.36, y: 0.356}
+    height: 0.72
+    surfaces: []
+    icon: {fileID: 2800000, guid: b7ed33c62f091473dae4672e92078c5f, type: 3}
+    prefab: {fileID: 4755181447182309015, guid: 918cc35a70f5e4f5db892e2b8b3035bf, type: 3}
+  - id: CI_Office_DraftingTable
+    displayName: Drafting Table
+    room: Office
+    function: drafting table
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 1.2, y: 0.793}
+    height: 1.03
+    surfaces: []
+    icon: {fileID: 2800000, guid: bad3608023a1c41658ce6dab112625be, type: 3}
+    prefab: {fileID: 7760949403531559507, guid: 00f3f9b9e851748c6a5253ef0cd01b9d, type: 3}
+  - id: CI_Office_FilingCabinet
+    displayName: Filing Cabinet
+    room: Office
+    function: filing cabinet
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.46, y: 0.629}
+    height: 1.32
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.22
+        y: -0.3
+        width: 0.44
+        height: 0.6
+      height: 1.32
+    icon: {fileID: 2800000, guid: 3db9de5df7d854e2a93c27342d7dbd85, type: 3}
+    prefab: {fileID: 2741542071567161411, guid: 18517abb5c30941618acd9e8eaccf8ae, type: 3}
+  - id: CI_Office_Globe
+    displayName: Globe
+    room: Office
+    function: globe
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.296, y: 0.266}
+    height: 0.466
+    surfaces: []
+    icon: {fileID: 2800000, guid: e73d09beccfda49768f5533125db737e, type: 3}
+    prefab: {fileID: 2159205024124988903, guid: c0f707e41152242ddb3c89b429cda16c, type: 3}
+  - id: CI_Office_Headphones_Stand
+    displayName: Headphones Stand
+    room: Office
+    function: headphones
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.209, y: 0.104}
+    height: 0.249
+    surfaces: []
+    icon: {fileID: 2800000, guid: d3677d158d7c846bb8ada92435d1fcd0, type: 3}
+    prefab: {fileID: 2331461124495896299, guid: 85e3db58ab05a4678933fabee483ca91, type: 3}
+  - id: CI_Office_LadderShelf
+    displayName: Ladder Shelf
+    room: Office
+    function: ladder shelf
+    placement: 0
+    wallBacked: 1
+    footprint: {x: 0.62, y: 0.427}
+    height: 1.809
+    surfaces:
+    - rect:
+        serializedVersion: 2
+        x: -0.27
+        y: -0.179
+        width: 0.54
+        height: 0.329
+      height: 0.322
+    - rect:
+        serializedVersion: 2
+        x: -0.27
+        y: 0.08
+        width: 0.54
+        height: 0.07000001
+      height: 1.542
+    - rect:
+        serializedVersion: 2
+        x: 0.09
+        y: -0.09
+        width: 0.18
+        height: 0.24000001
+      height: 0.742
+    - rect:
+        serializedVersion: 2
+        x: -0.12
+        y: 0
+        width: 0.39000002
+        height: 0.15
+      height: 1.162
+    icon: {fileID: 2800000, guid: a93f1c98e794a4ea2aca371d1836635e, type: 3}
+    prefab: {fileID: 2639371814363010564, guid: 0aff5321d42934f13aeb1aebf09b8510, type: 3}
+  - id: CI_Office_Lamp_Banker
+    displayName: Lamp Banker
+    room: Office
+    function: desk lamp
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.3, y: 0.148}
+    height: 0.37
+    surfaces: []
+    icon: {fileID: 2800000, guid: a86246c6a2851484fad84ef69ac7f102, type: 3}
+    prefab: {fileID: 6181224886713582178, guid: 678fad35ed0d8418b8ea9c8dde833447, type: 3}
+  - id: CI_Office_Lamp_Magnifier
+    displayName: Lamp Magnifier
+    room: Office
+    function: magnifier lamp
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.21, y: 0.461}
+    height: 0.566
+    surfaces: []
+    icon: {fileID: 2800000, guid: 02ce1a0a4ce32482f912acbc50e94d9b, type: 3}
+    prefab: {fileID: 332231594507018560, guid: 31cfacc15b73040ccac3e565da9b6a1b, type: 3}
+  - id: CI_Office_Laptop_Closed
+    displayName: Laptop Closed
+    room: Office
+    function: laptop
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.294, y: 0.215}
+    height: 0.021
+    surfaces: []
+    icon: {fileID: 2800000, guid: 20dd97fc3ca8641388f31f30aba703d5, type: 3}
+    prefab: {fileID: 8839218034995552433, guid: 7d94fb2a97a5b439d98aa35002d88698, type: 3}
+  - id: CI_Office_LetterTray
+    displayName: Letter Tray
+    room: Office
+    function: letter tray
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.27, y: 0.384}
+    height: 0.134
+    surfaces: []
+    icon: {fileID: 2800000, guid: b65fe2152f59f467f9fb3814ee285b93, type: 3}
+    prefab: {fileID: 7958424168355715775, guid: 34c92a281510a4137ac5f1bd0c2e85ec, type: 3}
+  - id: CI_Office_Map_Framed
+    displayName: Map Framed
+    room: Office
+    function: wall map
+    placement: 2
+    wallBacked: 0
+    footprint: {x: 0.8, y: 0.03}
+    height: 0.6
+    surfaces: []
+    icon: {fileID: 2800000, guid: 300d9df544ef149f98b718838e74c794, type: 3}
+    prefab: {fileID: 2201979670475228229, guid: 9f7b2db715792401aa5860fedf7044cb, type: 3}
+  - id: CI_Office_Notebook_Open
+    displayName: Notebook Open
+    room: Office
+    function: open notebook
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.31, y: 0.26}
+    height: 0.02
+    surfaces: []
+    icon: {fileID: 2800000, guid: 25c6c7a4949b349b6b3446c61a9819aa, type: 3}
+    prefab: {fileID: 5061224135175316635, guid: 6ba51aad9238b4b1ca471ffaa9fb344b, type: 3}
+  - id: CI_Office_Paper_Stack
+    displayName: Paper Stack
+    room: Office
+    function: paper stack
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.339, y: 0.241}
+    height: 0.073
+    surfaces: []
+    icon: {fileID: 2800000, guid: 2e2b178c6abbb42778d7c67067141f02, type: 3}
+    prefab: {fileID: 721973667903693909, guid: c5f7a4c42991748d99e35b4392a401aa, type: 3}
+  - id: CI_Office_PenCup
+    displayName: Pen Cup
+    room: Office
+    function: pen cup
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.107, y: 0.077}
+    height: 0.161
+    surfaces: []
+    icon: {fileID: 2800000, guid: 2eb71edd67a8c4c36aa0c34b0aa426b2, type: 3}
+    prefab: {fileID: 3524564111589348891, guid: f07c81cd814c94b33abb546467ea8b9c, type: 3}
+  - id: CI_Office_Printer
+    displayName: Printer
+    room: Office
+    function: printer
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.42, y: 0.449}
+    height: 0.294
+    surfaces: []
+    icon: {fileID: 2800000, guid: 160b039ee91874fe08e34ed97a4f29ad, type: 3}
+    prefab: {fileID: 4293893997912497641, guid: 759317995ee4f4c2fb78099cd2706a99, type: 3}
+  - id: CI_Office_Telephone_Rotary
+    displayName: Telephone Rotary
+    room: Office
+    function: telephone
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.282, y: 0.218}
+    height: 0.126
+    surfaces: []
+    icon: {fileID: 2800000, guid: 9ac33f55633d04e338ce6cb6f27afd26, type: 3}
+    prefab: {fileID: 769060068440570495, guid: ead634d3d88c44e20996c12601825fc6, type: 3}
+  - id: CI_Office_Typewriter
+    displayName: Typewriter
+    room: Office
+    function: typewriter
+    placement: 3
+    wallBacked: 0
+    footprint: {x: 0.397, y: 0.306}
+    height: 0.277
+    surfaces: []
+    icon: {fileID: 2800000, guid: 0c1f50e06986947fcb8418e1a0de2d10, type: 3}
+    prefab: {fileID: 1050784585916223053, guid: 6210bb7c28b1b419bbf335d86fde7fac, type: 3}
+  - id: CI_Office_WasteBasket
+    displayName: Waste Basket
+    room: Office
+    function: waste basket
+    placement: 0
+    wallBacked: 0
+    footprint: {x: 0.381, y: 0.289}
+    height: 0.356
+    surfaces: []
+    icon: {fileID: 2800000, guid: c40048106e42943f1ade32c9cbbcdafd, type: 3}
+    prefab: {fileID: 5199967845339375583, guid: 91e542e580056410fb5a397a6973d26d, type: 3}
+  - id: CI_Shell_Ceiling_Beam_2m
+    displayName: Ceiling Beam 2 m
+    room: Shell
+    function: beamed ceiling
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 2, y: 2}
+    height: 0.36
+    surfaces: []
+    icon: {fileID: 2800000, guid: 0087cf73bbae14bd1bde7bcde68cd679, type: 3}
+    prefab: {fileID: 6594435089562082008, guid: 974998c2b0ab24ad4a39acc38af2425d, type: 3}
+  - id: CI_Shell_Ceiling_Flat_2m
+    displayName: Ceiling Flat 2 m
+    room: Shell
+    function: ceiling
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 2, y: 2}
+    height: 0.2
+    surfaces: []
+    icon: {fileID: 2800000, guid: c90aef923339449ff990863b158126ae, type: 3}
+    prefab: {fileID: 1807210681910707584, guid: 001ee427a86b046709c5dc1328887187, type: 3}
+  - id: CI_Shell_Corner_Inner
+    displayName: Corner Inner
+    room: Shell
+    function: inner corner
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 0.225, y: 0.225}
+    height: 2.7
+    surfaces: []
+    icon: {fileID: 2800000, guid: 7558181afb51f464cbf4fee5a92f28d9, type: 3}
+    prefab: {fileID: 8494069019311678656, guid: f95d98c2fe9574730b0fe27d1336eee5, type: 3}
+  - id: CI_Shell_Corner_Outer
+    displayName: Corner Outer
+    room: Shell
+    function: outer corner
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 0.237, y: 0.237}
+    height: 2.7
+    surfaces: []
+    icon: {fileID: 2800000, guid: 088c879b82ffd42d594ab18617de8adf, type: 3}
+    prefab: {fileID: 8682091338937667971, guid: 2741f0d58d50240c7b426fc27e7c426e, type: 3}
+  - id: CI_Shell_Door_Barn
+    displayName: Door Barn
+    room: Shell
+    function: sliding barn door
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 2, y: 0.233}
+    height: 2.305
+    surfaces: []
+    icon: {fileID: 2800000, guid: c124357bb82d149d1a0700379da13120, type: 3}
+    prefab: {fileID: 8136133048144507686, guid: a5a0eeae0bb1342029226625e60e6df1, type: 3}
+  - id: CI_Shell_Door_French
+    displayName: Door French
+    room: Shell
+    function: french window
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1.724, y: 0.186}
+    height: 2.17
+    surfaces: []
+    icon: {fileID: 2800000, guid: 4b4e201a347fb48eea51211473682fb2, type: 3}
+    prefab: {fileID: 2928378079981665463, guid: cdf6fc62d26044163b967a533acb4339, type: 3}
+  - id: CI_Shell_Door_Glazed
+    displayName: Door Glazed
+    room: Shell
+    function: door with window panes
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1.024, y: 0.186}
+    height: 2.17
+    surfaces: []
+    icon: {fileID: 2800000, guid: 99a62232b5edd4f13a5fa4dfb744b8b7, type: 3}
+    prefab: {fileID: 3986304107426608618, guid: 4f0eed703cd7f44289c04dfab74d3358, type: 3}
+  - id: CI_Shell_Door_Panel
+    displayName: Door Panel
+    room: Shell
+    function: door
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1.024, y: 0.186}
+    height: 2.17
+    surfaces: []
+    icon: {fileID: 2800000, guid: c5a73ada771ca41a0aef67ddb155a636, type: 3}
+    prefab: {fileID: 3648291551743953643, guid: ce0bc77f7d8664e649df7c0795708cc7, type: 3}
+  - id: CI_Shell_Door_Plank
+    displayName: Door Plank
+    room: Shell
+    function: plank door
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1.024, y: 0.186}
+    height: 2.17
+    surfaces: []
+    icon: {fileID: 2800000, guid: 183d957cb30d34b18a11f3e527e9962d, type: 3}
+    prefab: {fileID: 2411753764679213243, guid: 1ce82e3c7fe9a40e38ee899ad7192f74, type: 3}
+  - id: CI_Shell_Door_Shop
+    displayName: Door Shop
+    room: Shell
+    function: shop door with window
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1.024, y: 0.186}
+    height: 2.17
+    surfaces: []
+    icon: {fileID: 2800000, guid: 45960d55fa7e447fea240964f6c56f78, type: 3}
+    prefab: {fileID: 2725651237007624973, guid: 075b988b5de764a788f768f3ee7ce033, type: 3}
+  - id: CI_Shell_Floor_Carpet_1m
+    displayName: Floor Carpet 1 m
+    room: Shell
+    function: carpet floor 1 m
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1, y: 1}
+    height: 0.05
+    surfaces: []
+    icon: {fileID: 2800000, guid: 3c8ae768edf324807baa995edb493b7a, type: 3}
+    prefab: {fileID: 6736449132118883706, guid: 6b614d1977fa54eb5a74425635766a8c, type: 3}
+  - id: CI_Shell_Floor_Carpet_2m
+    displayName: Floor Carpet 2 m
+    room: Shell
+    function: carpet floor
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 2, y: 2}
+    height: 0.05
+    surfaces: []
+    icon: {fileID: 2800000, guid: af116d29aa59f477cb018d53a9d2ee21, type: 3}
+    prefab: {fileID: 5480321648897813760, guid: 50979dfcf7b9b4661883c8be776e798e, type: 3}
+  - id: CI_Shell_Floor_Herringbone_1m
+    displayName: Floor Herringbone 1 m
+    room: Shell
+    function: herringbone floor 1 m
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1, y: 1}
+    height: 0.05
+    surfaces: []
+    icon: {fileID: 2800000, guid: c6660814912cc46f0bf478cafc65f7df, type: 3}
+    prefab: {fileID: 3581649829402583781, guid: ba849961643194a01afa2fe479dd0d39, type: 3}
+  - id: CI_Shell_Floor_Herringbone_2m
+    displayName: Floor Herringbone 2 m
+    room: Shell
+    function: herringbone floor
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 2, y: 2}
+    height: 0.05
+    surfaces: []
+    icon: {fileID: 2800000, guid: 6c1310a2d5dd1400883160cea512513c, type: 3}
+    prefab: {fileID: 1183205253434724073, guid: 81e89665e0d0e4a00a460cedc5ba04cb, type: 3}
+  - id: CI_Shell_Floor_HexTile_1m
+    displayName: Floor Hex Tile 1 m
+    room: Shell
+    function: hex tile floor 1 m
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1, y: 1}
+    height: 0.05
+    surfaces: []
+    icon: {fileID: 2800000, guid: f7125eb5abdd2486daca6bfb766cf6ea, type: 3}
+    prefab: {fileID: 8359284855847918575, guid: 175fc2e5ca48445fb8701694032e6ccf, type: 3}
+  - id: CI_Shell_Floor_HexTile_2m
+    displayName: Floor Hex Tile 2 m
+    room: Shell
+    function: hex tile floor
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 2, y: 2}
+    height: 0.05
+    surfaces: []
+    icon: {fileID: 2800000, guid: 4187697a6063b47f5847a87af31bd4f9, type: 3}
+    prefab: {fileID: 5177320944346697756, guid: f710540ba12fb4839b022b2bf79cdd6d, type: 3}
+  - id: CI_Shell_Floor_Planks_1m
+    displayName: Floor Planks 1 m
+    room: Shell
+    function: plank floor 1 m
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1, y: 1}
+    height: 0.05
+    surfaces: []
+    icon: {fileID: 2800000, guid: a86fe5e2e178c4ca9a217b32ecb9bc58, type: 3}
+    prefab: {fileID: 2505310869948141815, guid: 29171d1d5ebdd42e08377342b8ad8faa, type: 3}
+  - id: CI_Shell_Floor_Planks_2m
+    displayName: Floor Planks 2 m
+    room: Shell
+    function: plank floor
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 2, y: 2}
+    height: 0.05
+    surfaces: []
+    icon: {fileID: 2800000, guid: 504ce064d001d4586af5a4161ff476a7, type: 3}
+    prefab: {fileID: 2555899526295032434, guid: f515d07b86852402a9c0d3d4b6b0714d, type: 3}
+  - id: CI_Shell_Floor_SquareTile_1m
+    displayName: Floor Square Tile 1 m
+    room: Shell
+    function: tile floor 1 m
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1, y: 1}
+    height: 0.05
+    surfaces: []
+    icon: {fileID: 2800000, guid: a2a6220c7ccce43088a94fe53a9582b8, type: 3}
+    prefab: {fileID: 1393288431845761757, guid: bcf63a51c7ee448bbb16809fbad00598, type: 3}
+  - id: CI_Shell_Floor_SquareTile_2m
+    displayName: Floor Square Tile 2 m
+    room: Shell
+    function: tile floor
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 2, y: 2}
+    height: 0.05
+    surfaces: []
+    icon: {fileID: 2800000, guid: dd0ffb28e244c4812a301b9be0f42a05, type: 3}
+    prefab: {fileID: 8216897457997619287, guid: 76ecbeb61ed904cdd887fb34de20ce1a, type: 3}
+  - id: CI_Shell_Floor_Terrazzo_1m
+    displayName: Floor Terrazzo 1 m
+    room: Shell
+    function: terrazzo floor 1 m
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1, y: 1}
+    height: 0.05
+    surfaces: []
+    icon: {fileID: 2800000, guid: 662106ae9948342a2abb460e99285568, type: 3}
+    prefab: {fileID: 7555062626359406952, guid: f51fa012c54b342e5b99cc8ccb9cab8f, type: 3}
+  - id: CI_Shell_Floor_Terrazzo_2m
+    displayName: Floor Terrazzo 2 m
+    room: Shell
+    function: terrazzo floor
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 2, y: 2}
+    height: 0.05
+    surfaces: []
+    icon: {fileID: 2800000, guid: 0080bf5e590fc47f786dd0ae1d43d5aa, type: 3}
+    prefab: {fileID: 8156065565358870923, guid: 3cb48975892cb498ca97271e10fbc66f, type: 3}
+  - id: CI_Shell_HalfWall_1m
+    displayName: Half Wall 1 m
+    room: Shell
+    function: half wall 1 m
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1, y: 0.21}
+    height: 1
+    surfaces: []
+    icon: {fileID: 2800000, guid: 60e8f0fe62b2f4ae4a4185730be87e8a, type: 3}
+    prefab: {fileID: 4050442377014108454, guid: 0258b04036f7948f0bad3eb719d9ce65, type: 3}
+  - id: CI_Shell_HalfWall_2m
+    displayName: Half Wall 2 m
+    room: Shell
+    function: half wall
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 2, y: 0.21}
+    height: 1
+    surfaces: []
+    icon: {fileID: 2800000, guid: 09a9b3866d4d94a82b1d28b4ae45965f, type: 3}
+    prefab: {fileID: 5960492305990273505, guid: 8117ffb0aaa1740d38ad3fa7eb1b2d83, type: 3}
+  - id: CI_Shell_Threshold
+    displayName: Threshold
+    room: Shell
+    function: threshold
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 0.9, y: 0.19}
+    height: 0.015
+    surfaces: []
+    icon: {fileID: 2800000, guid: f1f1dd68acd66483f80330f8f61eb115, type: 3}
+    prefab: {fileID: 3279364457187646653, guid: c1d744d2e2fdd467d829f4693a1092eb, type: 3}
+  - id: CI_Shell_Trim_Crown_1m
+    displayName: Trim Crown 1 m
+    room: Shell
+    function: crown moulding 1 m
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1, y: 0.09}
+    height: 0.1
+    surfaces: []
+    icon: {fileID: 2800000, guid: 635ddb15da5144e32a57b245b8dff11e, type: 3}
+    prefab: {fileID: 9105549004528079129, guid: d9ef5c99a5af346cbbe29adbca0c4dd8, type: 3}
+  - id: CI_Shell_Trim_Crown_2m
+    displayName: Trim Crown 2 m
+    room: Shell
+    function: crown moulding
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 2, y: 0.09}
+    height: 0.1
+    surfaces: []
+    icon: {fileID: 2800000, guid: 37542a51632d54240be561243fe3f372, type: 3}
+    prefab: {fileID: 3346249959421473610, guid: bbc9f6a3ece8a436aa4131e8f315c536, type: 3}
+  - id: CI_Shell_Trim_Dado_1m
+    displayName: Trim Dado 1 m
+    room: Shell
+    function: dado rail 1 m
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1, y: 0.024}
+    height: 0.07
+    surfaces: []
+    icon: {fileID: 2800000, guid: d5eed9ddb7cd04d4c9eef894127fb18e, type: 3}
+    prefab: {fileID: 2243754794566619245, guid: 89dda1b5e17cf4ed4ad72368949dc2d6, type: 3}
+  - id: CI_Shell_Trim_Dado_2m
+    displayName: Trim Dado 2 m
+    room: Shell
+    function: dado rail
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 2, y: 0.024}
+    height: 0.07
+    surfaces: []
+    icon: {fileID: 2800000, guid: 4407aac3a844542fab55ff1c26bc7cfd, type: 3}
+    prefab: {fileID: 2902147175644281086, guid: e1717839e620f46ae9d287544c4bba3f, type: 3}
+  - id: CI_Shell_Wall_0p5m
+    displayName: Wall 0.5 m
+    room: Shell
+    function: wall
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 0.5, y: 0.162}
+    height: 2.7
+    surfaces: []
+    icon: {fileID: 2800000, guid: 9ed317572284b4926bde3f5f433d61af, type: 3}
+    prefab: {fileID: 6136634762155861871, guid: 0d0bcfec452964c7c996ccc3738b1f87, type: 3}
+  - id: CI_Shell_Wall_1m
+    displayName: Wall 1 m
+    room: Shell
+    function: wall
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1, y: 0.162}
+    height: 2.7
+    surfaces: []
+    icon: {fileID: 2800000, guid: d883a1ba0409b45e796c2220b48d7836, type: 3}
+    prefab: {fileID: 266456060680913594, guid: d5bdd0cfad5f6401e923dc9ee76d1799, type: 3}
+  - id: CI_Shell_Wall_2m
+    displayName: Wall 2 m
+    room: Shell
+    function: wall
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 2, y: 0.162}
+    height: 2.7
+    surfaces: []
+    icon: {fileID: 2800000, guid: 7a7af342f77a84236b58285b5219c79c, type: 3}
+    prefab: {fileID: 4358263851376898505, guid: 06890b98d94c1437e961b1121361fe4a, type: 3}
+  - id: CI_Shell_Wall_Arch_1p5m
+    displayName: Wall Arch 1.5 m
+    room: Shell
+    function: arched opening wall
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1.5, y: 0.162}
+    height: 2.7
+    surfaces: []
+    icon: {fileID: 2800000, guid: 2d10aaccdf8e549f984cbdba24f05058, type: 3}
+    prefab: {fileID: 7181246070825549242, guid: 92c21730223204f099b80e5fd0d59e30, type: 3}
+  - id: CI_Shell_Wall_Dado_1m
+    displayName: Wall Dado 1 m
+    room: Shell
+    function: panelled dado wall
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1, y: 0.168}
+    height: 2.7
+    surfaces: []
+    icon: {fileID: 2800000, guid: 8fb825c2232e34f5c83f3b03eb1e0f0d, type: 3}
+    prefab: {fileID: 4741061019448202934, guid: 045a56e05103444bf8f634daef3b42d1, type: 3}
+  - id: CI_Shell_Wall_Dado_2m
+    displayName: Wall Dado 2 m
+    room: Shell
+    function: panelled dado wall
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 2, y: 0.168}
+    height: 2.7
+    surfaces: []
+    icon: {fileID: 2800000, guid: 85c5be10c405f4ff1869853df955e28a, type: 3}
+    prefab: {fileID: 5308298235753006768, guid: 03786a40fe66043b8a7bae19c9449ada, type: 3}
+  - id: CI_Shell_Wall_DoorDouble_2m
+    displayName: Wall Door Double 2 m
+    room: Shell
+    function: double door wall
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 2, y: 0.162}
+    height: 2.7
+    surfaces: []
+    icon: {fileID: 2800000, guid: 669465cb1a1984765928883aa654b288, type: 3}
+    prefab: {fileID: 2192082832962118671, guid: eb802deba4b6347c78bb4e77637aa7fe, type: 3}
+  - id: CI_Shell_Wall_Door_1m
+    displayName: Wall Door 1 m
+    room: Shell
+    function: door wall
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1, y: 0.162}
+    height: 2.7
+    surfaces: []
+    icon: {fileID: 2800000, guid: e82fcf32967724fe19ac66d5b50c898c, type: 3}
+    prefab: {fileID: 2719667211782050781, guid: 36d3fb3a6493b4934a9681187b220fd5, type: 3}
+  - id: CI_Shell_Wall_EndCap
+    displayName: Wall End Cap
+    room: Shell
+    function: wall end
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 0.087, y: 0.162}
+    height: 2.7
+    surfaces: []
+    icon: {fileID: 2800000, guid: 1aca6c1d8484643858b186abae32265d, type: 3}
+    prefab: {fileID: 1666300513003784673, guid: bbd18424353c6495ca54896f3ac4f023, type: 3}
+  - id: CI_Shell_Wall_Window_1m
+    displayName: Wall Window 1 m
+    room: Shell
+    function: small window wall
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1, y: 0.162}
+    height: 2.7
+    surfaces: []
+    icon: {fileID: 2800000, guid: 0a9d668758a4e46e5b715ccaa3baebc0, type: 3}
+    prefab: {fileID: 3941222347115831379, guid: 8cdd02695ae874c9a9db4aff2be873a5, type: 3}
+  - id: CI_Shell_Wall_Window_2m
+    displayName: Wall Window 2 m
+    room: Shell
+    function: window wall
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 2, y: 0.162}
+    height: 2.7
+    surfaces: []
+    icon: {fileID: 2800000, guid: 9a75b9269d77a4b6daa135ae8845ca56, type: 3}
+    prefab: {fileID: 4372994771044862244, guid: 232dd14f9aa96403ba7446b60e2b4bd4, type: 3}
+  - id: CI_Shell_Window_Casement
+    displayName: Window Casement
+    room: Shell
+    function: window
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1.12, y: 0.23}
+    height: 1.26
+    surfaces: []
+    icon: {fileID: 2800000, guid: 876d851bafd2b447eaf6b17370876ebe, type: 3}
+    prefab: {fileID: 6604090979143455945, guid: 4560168812643477fa468992aff89ecb, type: 3}
+  - id: CI_Shell_Window_Frosted
+    displayName: Window Frosted
+    room: Shell
+    function: frosted window
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 0.72, y: 0.2}
+    height: 0.66
+    surfaces: []
+    icon: {fileID: 2800000, guid: 7d9717ed693844bfdb3e5c6a96e34140, type: 3}
+    prefab: {fileID: 2507969159811586886, guid: 30b3a30ad1e654785b6a8a055291940d, type: 3}
+  - id: CI_Shell_Window_RoundTop
+    displayName: Window Round Top
+    room: Shell
+    function: round-top window
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1.12, y: 0.23}
+    height: 1.26
+    surfaces: []
+    icon: {fileID: 2800000, guid: 04b347822284d410488610ec8540df85, type: 3}
+    prefab: {fileID: 2444104485819391720, guid: e930b05851f374694bba6706c8f2501a, type: 3}
+  - id: CI_Shell_Window_Sash
+    displayName: Window Sash
+    room: Shell
+    function: sash window
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 1.12, y: 0.23}
+    height: 1.26
+    surfaces: []
+    icon: {fileID: 2800000, guid: 3d5e90b393230470f9c37b508ba57046, type: 3}
+    prefab: {fileID: 3106750561723329165, guid: ce54b402c2f3f4ddf8f2b84878215253, type: 3}
+  - id: CI_Shell_Window_Shop_2m
+    displayName: Window Shop 2 m
+    room: Shell
+    function: shop window
+    placement: 5
+    wallBacked: 0
+    footprint: {x: 2, y: 0.21}
+    height: 2.7
+    surfaces: []
+    icon: {fileID: 2800000, guid: 198a6ba1794fc465ab26f4c9e8bab93e, type: 3}
+    prefab: {fileID: 8072228992393601412, guid: 179f00e906e6c4744b0a2b201a0e7534, type: 3}
+  aliases: []

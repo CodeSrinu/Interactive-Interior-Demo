@@ -1,0 +1,1739 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 10
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 0
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 13
+  m_BakeOnSceneLoad: 0
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 1
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_AtlasSize: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 2
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 512
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 1
+    m_PVRDenoiserTypeDirect: 2
+    m_PVRDenoiserTypeIndirect: 2
+    m_PVRDenoiserTypeAO: 2
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 1
+    m_PVRFilteringGaussRadiusAO: 1
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
+  m_LightingSettings: {fileID: 0}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 3
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    buildHeightMesh: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &5933027
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5933029}
+  - component: {fileID: 5933028}
+  m_Layer: 0
+  m_Name: CI_Builder_Bedroom
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &5933028
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5933027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1439ad71295474b0e8323602caf3df79, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.RoomBuilder
+  shell: {fileID: 744517694}
+  catalog: {fileID: 11400000, guid: b47204ccb7b6f4bb9b2be6e6a90d69d8, type: 2}
+  ghostMaterial: {fileID: 2100000, guid: ece6cc4e312044822856a64536495050, type: 2}
+  gridMaterial: {fileID: 2100000, guid: 653e357bc23284bb7ad43ce0c42f7631, type: 2}
+  themeController: {fileID: 1759717152}
+  lighting: {fileID: 1759717150}
+  themes:
+  - {fileID: 11400000, guid: 2d54caddcdd154ade8417a956f02d474, type: 2}
+  - {fileID: 11400000, guid: 61ef6b3e619784da696b64b2d1e8cec4, type: 2}
+  - {fileID: 11400000, guid: 23aef8853223344a1aa7dc9be6b65ef1, type: 2}
+  - {fileID: 11400000, guid: 74742c51d51214751a269a1e085e63af, type: 2}
+--- !u!4 &5933029
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5933027}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &192870245
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 192870247}
+  - component: {fileID: 192870246}
+  m_Layer: 0
+  m_Name: CI_Builder_Bathroom
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &192870246
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 192870245}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1439ad71295474b0e8323602caf3df79, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.RoomBuilder
+  shell: {fileID: 1019947276}
+  catalog: {fileID: 11400000, guid: b47204ccb7b6f4bb9b2be6e6a90d69d8, type: 2}
+  ghostMaterial: {fileID: 2100000, guid: ece6cc4e312044822856a64536495050, type: 2}
+  gridMaterial: {fileID: 2100000, guid: 653e357bc23284bb7ad43ce0c42f7631, type: 2}
+  themeController: {fileID: 1759717152}
+  lighting: {fileID: 1759717150}
+  themes:
+  - {fileID: 11400000, guid: 2d54caddcdd154ade8417a956f02d474, type: 2}
+  - {fileID: 11400000, guid: 61ef6b3e619784da696b64b2d1e8cec4, type: 2}
+  - {fileID: 11400000, guid: 23aef8853223344a1aa7dc9be6b65ef1, type: 2}
+  - {fileID: 11400000, guid: 74742c51d51214751a269a1e085e63af, type: 2}
+--- !u!4 &192870247
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 192870245}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &233524820
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 233524824}
+  - component: {fileID: 233524823}
+  - component: {fileID: 233524822}
+  - component: {fileID: 233524821}
+  m_Layer: 0
+  m_Name: CI_UI
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &233524821
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 233524820}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a725e95195a4e4efbb9093fc55aa30b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Demo::CozyInteriors.Demo.BuilderInput
+  demo: {fileID: 798942223}
+  ui: {fileID: 233524822}
+  cam: {fileID: 1012062957}
+  orbit: {fileID: 1012062956}
+--- !u!114 &233524822
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 233524820}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 365e91b7ebbe14b0ca9f50671bf6278e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Demo::CozyInteriors.Demo.BuilderUi
+  demo: {fileID: 798942223}
+  hintSeconds: 8
+  messageSeconds: 4
+--- !u!114 &233524823
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 233524820}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19102, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.UIElements.UIDocument
+  m_PanelSettings: {fileID: 11400000, guid: 8cdbdd8fe9b5a4e4cb24d736e665162f, type: 2}
+  m_ParentUI: {fileID: 0}
+  sourceAsset: {fileID: 9197481963319205126, guid: 95181c8426fb14f788693ceb42954bc4, type: 3}
+  m_SortingOrder: 0
+  m_Position: 0
+  m_WorldSpaceSizeMode: 1
+  m_WorldSpaceWidth: 1920
+  m_WorldSpaceHeight: 1080
+  m_PivotReferenceSize: 0
+  m_Pivot: 0
+  m_WorldSpaceCollider: {fileID: 0}
+--- !u!4 &233524824
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 233524820}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &345108433
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 345108435}
+  - component: {fileID: 345108434}
+  m_Layer: 0
+  m_Name: CI_Builder_Living
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &345108434
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 345108433}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1439ad71295474b0e8323602caf3df79, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.RoomBuilder
+  shell: {fileID: 1372391063}
+  catalog: {fileID: 11400000, guid: b47204ccb7b6f4bb9b2be6e6a90d69d8, type: 2}
+  ghostMaterial: {fileID: 2100000, guid: ece6cc4e312044822856a64536495050, type: 2}
+  gridMaterial: {fileID: 2100000, guid: 653e357bc23284bb7ad43ce0c42f7631, type: 2}
+  themeController: {fileID: 1759717152}
+  lighting: {fileID: 1759717150}
+  themes:
+  - {fileID: 11400000, guid: 2d54caddcdd154ade8417a956f02d474, type: 2}
+  - {fileID: 11400000, guid: 61ef6b3e619784da696b64b2d1e8cec4, type: 2}
+  - {fileID: 11400000, guid: 23aef8853223344a1aa7dc9be6b65ef1, type: 2}
+  - {fileID: 11400000, guid: 74742c51d51214751a269a1e085e63af, type: 2}
+--- !u!4 &345108435
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 345108433}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &722153133
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 722153135}
+  - component: {fileID: 722153134}
+  m_Layer: 0
+  m_Name: CI_Builder_Office
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &722153134
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 722153133}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1439ad71295474b0e8323602caf3df79, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.RoomBuilder
+  shell: {fileID: 2044974565}
+  catalog: {fileID: 11400000, guid: b47204ccb7b6f4bb9b2be6e6a90d69d8, type: 2}
+  ghostMaterial: {fileID: 2100000, guid: ece6cc4e312044822856a64536495050, type: 2}
+  gridMaterial: {fileID: 2100000, guid: 653e357bc23284bb7ad43ce0c42f7631, type: 2}
+  themeController: {fileID: 1759717152}
+  lighting: {fileID: 1759717150}
+  themes:
+  - {fileID: 11400000, guid: 2d54caddcdd154ade8417a956f02d474, type: 2}
+  - {fileID: 11400000, guid: 61ef6b3e619784da696b64b2d1e8cec4, type: 2}
+  - {fileID: 11400000, guid: 23aef8853223344a1aa7dc9be6b65ef1, type: 2}
+  - {fileID: 11400000, guid: 74742c51d51214751a269a1e085e63af, type: 2}
+--- !u!4 &722153135
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 722153133}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &744517693
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1642142690802302300, guid: 3b0c8d22c8a164d7fbc1a5a1e5153854, type: 3}
+      propertyPath: m_Name
+      value: CI_Room_Bedroom
+      objectReference: {fileID: 0}
+    - target: {fileID: 6392963190448393417, guid: 3b0c8d22c8a164d7fbc1a5a1e5153854, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6392963190448393417, guid: 3b0c8d22c8a164d7fbc1a5a1e5153854, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6392963190448393417, guid: 3b0c8d22c8a164d7fbc1a5a1e5153854, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6392963190448393417, guid: 3b0c8d22c8a164d7fbc1a5a1e5153854, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6392963190448393417, guid: 3b0c8d22c8a164d7fbc1a5a1e5153854, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6392963190448393417, guid: 3b0c8d22c8a164d7fbc1a5a1e5153854, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6392963190448393417, guid: 3b0c8d22c8a164d7fbc1a5a1e5153854, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6392963190448393417, guid: 3b0c8d22c8a164d7fbc1a5a1e5153854, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6392963190448393417, guid: 3b0c8d22c8a164d7fbc1a5a1e5153854, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6392963190448393417, guid: 3b0c8d22c8a164d7fbc1a5a1e5153854, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3b0c8d22c8a164d7fbc1a5a1e5153854, type: 3}
+--- !u!114 &744517694 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4206293642310805314, guid: 3b0c8d22c8a164d7fbc1a5a1e5153854, type: 3}
+  m_PrefabInstance: {fileID: 744517693}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72bb5b84b806d4e1cb6e35006f7b259b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.RoomShell
+--- !u!1 &798942222
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 798942224}
+  - component: {fileID: 798942223}
+  m_Layer: 0
+  m_Name: CI_Demo
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &798942223
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 798942222}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93421736096a348df8198ddd47b21f99, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Demo::CozyInteriors.Demo.DemoRooms
+  rooms:
+  - name: Bedroom
+    builder: {fileID: 5933028}
+    example: {fileID: 4900000, guid: 912ee4419236b4961af5b529b6aa3c2b, type: 3}
+  - name: Kitchen
+    builder: {fileID: 1721619881}
+    example: {fileID: 4900000, guid: 22bf95b3cccaf466e80bb028cec8bced, type: 3}
+  - name: Living
+    builder: {fileID: 345108434}
+    example: {fileID: 4900000, guid: d49220004eff24d06b9ec9aaf130d387, type: 3}
+  - name: Bakery
+    builder: {fileID: 1747515503}
+    example: {fileID: 4900000, guid: fcc207fe1f5db49db9695706e0b90eb4, type: 3}
+  - name: Cafe
+    builder: {fileID: 815449960}
+    example: {fileID: 4900000, guid: 9da25227cd9444c7b95bb1188c94fe26, type: 3}
+  - name: Office
+    builder: {fileID: 722153134}
+    example: {fileID: 4900000, guid: 946777c7a62fe40a8997fa274a2f164e, type: 3}
+  - name: Bathroom
+    builder: {fileID: 192870246}
+    example: {fileID: 4900000, guid: 786427457cd8a43919576e8d41809471, type: 3}
+  - name: Kids
+    builder: {fileID: 1546685274}
+    example: {fileID: 4900000, guid: 5bd6cbf79695c4bda938e860f949d10d, type: 3}
+  themes:
+  - {fileID: 11400000, guid: 2d54caddcdd154ade8417a956f02d474, type: 2}
+  - {fileID: 11400000, guid: 61ef6b3e619784da696b64b2d1e8cec4, type: 2}
+  - {fileID: 11400000, guid: 23aef8853223344a1aa7dc9be6b65ef1, type: 2}
+  - {fileID: 11400000, guid: 74742c51d51214751a269a1e085e63af, type: 2}
+  lighting: {fileID: 1759717150}
+  cutaway: {fileID: 887777612}
+  orbit: {fileID: 1012062956}
+  backdrops:
+  - {r: 0.6666667, g: 0.6509804, b: 0.61960787, a: 1}
+  - {r: 0.5019608, g: 0.40784314, b: 0.3372549, a: 1}
+  - {r: 0.20392157, g: 0.21176471, b: 0.27450982, a: 1}
+--- !u!4 &798942224
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 798942222}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &815449959
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 815449961}
+  - component: {fileID: 815449960}
+  m_Layer: 0
+  m_Name: CI_Builder_Cafe
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &815449960
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 815449959}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1439ad71295474b0e8323602caf3df79, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.RoomBuilder
+  shell: {fileID: 1454220158}
+  catalog: {fileID: 11400000, guid: b47204ccb7b6f4bb9b2be6e6a90d69d8, type: 2}
+  ghostMaterial: {fileID: 2100000, guid: ece6cc4e312044822856a64536495050, type: 2}
+  gridMaterial: {fileID: 2100000, guid: 653e357bc23284bb7ad43ce0c42f7631, type: 2}
+  themeController: {fileID: 1759717152}
+  lighting: {fileID: 1759717150}
+  themes:
+  - {fileID: 11400000, guid: 2d54caddcdd154ade8417a956f02d474, type: 2}
+  - {fileID: 11400000, guid: 61ef6b3e619784da696b64b2d1e8cec4, type: 2}
+  - {fileID: 11400000, guid: 23aef8853223344a1aa7dc9be6b65ef1, type: 2}
+  - {fileID: 11400000, guid: 74742c51d51214751a269a1e085e63af, type: 2}
+--- !u!4 &815449961
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 815449959}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &883679865
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3996578016732319531, guid: dc7f8ce0368bc46c583ca713f7dc5163, type: 3}
+      propertyPath: m_Name
+      value: CI_Room_Bakery
+      objectReference: {fileID: 0}
+    - target: {fileID: 3996578016732319531, guid: dc7f8ce0368bc46c583ca713f7dc5163, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8866629493369715902, guid: dc7f8ce0368bc46c583ca713f7dc5163, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 22
+      objectReference: {fileID: 0}
+    - target: {fileID: 8866629493369715902, guid: dc7f8ce0368bc46c583ca713f7dc5163, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8866629493369715902, guid: dc7f8ce0368bc46c583ca713f7dc5163, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8866629493369715902, guid: dc7f8ce0368bc46c583ca713f7dc5163, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8866629493369715902, guid: dc7f8ce0368bc46c583ca713f7dc5163, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8866629493369715902, guid: dc7f8ce0368bc46c583ca713f7dc5163, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8866629493369715902, guid: dc7f8ce0368bc46c583ca713f7dc5163, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8866629493369715902, guid: dc7f8ce0368bc46c583ca713f7dc5163, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8866629493369715902, guid: dc7f8ce0368bc46c583ca713f7dc5163, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8866629493369715902, guid: dc7f8ce0368bc46c583ca713f7dc5163, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dc7f8ce0368bc46c583ca713f7dc5163, type: 3}
+--- !u!114 &883679866 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8731832811601257972, guid: dc7f8ce0368bc46c583ca713f7dc5163, type: 3}
+  m_PrefabInstance: {fileID: 883679865}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72bb5b84b806d4e1cb6e35006f7b259b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.RoomShell
+--- !u!1 &887777611
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 887777613}
+  - component: {fileID: 887777612}
+  m_Layer: 0
+  m_Name: CI_Cutaway
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &887777612
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 887777611}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22d834381286447838fc7441d0b3a796, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.Cutaway
+  shell: {fileID: 744517694}
+  cam: {fileID: 1012062957}
+  threshold: 0.2
+  builder: {fileID: 5933028}
+--- !u!4 &887777613
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 887777611}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &921089470
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2684596871537982932, guid: 31ebdefa243ac47f0a2b55db67b0a65a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 2684596871537982932, guid: 31ebdefa243ac47f0a2b55db67b0a65a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2684596871537982932, guid: 31ebdefa243ac47f0a2b55db67b0a65a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2684596871537982932, guid: 31ebdefa243ac47f0a2b55db67b0a65a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2684596871537982932, guid: 31ebdefa243ac47f0a2b55db67b0a65a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2684596871537982932, guid: 31ebdefa243ac47f0a2b55db67b0a65a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2684596871537982932, guid: 31ebdefa243ac47f0a2b55db67b0a65a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2684596871537982932, guid: 31ebdefa243ac47f0a2b55db67b0a65a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2684596871537982932, guid: 31ebdefa243ac47f0a2b55db67b0a65a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2684596871537982932, guid: 31ebdefa243ac47f0a2b55db67b0a65a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3662192227020105456, guid: 31ebdefa243ac47f0a2b55db67b0a65a, type: 3}
+      propertyPath: m_Name
+      value: CI_Room_Kitchen
+      objectReference: {fileID: 0}
+    - target: {fileID: 3662192227020105456, guid: 31ebdefa243ac47f0a2b55db67b0a65a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 31ebdefa243ac47f0a2b55db67b0a65a, type: 3}
+--- !u!114 &921089471 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3067986869761295113, guid: 31ebdefa243ac47f0a2b55db67b0a65a, type: 3}
+  m_PrefabInstance: {fileID: 921089470}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72bb5b84b806d4e1cb6e35006f7b259b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.RoomShell
+--- !u!1001 &941314030
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 6704150455982131229, guid: c1b2846b31e654e4495c2a57fa4034bd, type: 3}
+      propertyPath: m_Name
+      value: CI_Room_Kids
+      objectReference: {fileID: 0}
+    - target: {fileID: 6704150455982131229, guid: c1b2846b31e654e4495c2a57fa4034bd, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8744833909050771163, guid: c1b2846b31e654e4495c2a57fa4034bd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 53
+      objectReference: {fileID: 0}
+    - target: {fileID: 8744833909050771163, guid: c1b2846b31e654e4495c2a57fa4034bd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8744833909050771163, guid: c1b2846b31e654e4495c2a57fa4034bd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8744833909050771163, guid: c1b2846b31e654e4495c2a57fa4034bd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8744833909050771163, guid: c1b2846b31e654e4495c2a57fa4034bd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8744833909050771163, guid: c1b2846b31e654e4495c2a57fa4034bd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8744833909050771163, guid: c1b2846b31e654e4495c2a57fa4034bd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8744833909050771163, guid: c1b2846b31e654e4495c2a57fa4034bd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8744833909050771163, guid: c1b2846b31e654e4495c2a57fa4034bd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8744833909050771163, guid: c1b2846b31e654e4495c2a57fa4034bd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c1b2846b31e654e4495c2a57fa4034bd, type: 3}
+--- !u!114 &941314031 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2464057197437494476, guid: c1b2846b31e654e4495c2a57fa4034bd, type: 3}
+  m_PrefabInstance: {fileID: 941314030}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72bb5b84b806d4e1cb6e35006f7b259b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.RoomShell
+--- !u!1 &1012062955
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1012062959}
+  - component: {fileID: 1012062957}
+  - component: {fileID: 1012062958}
+  - component: {fileID: 1012062956}
+  m_Layer: 0
+  m_Name: Main Camera
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1012062956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1012062955}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ef05db10b4144b049dc216e8cfbb789, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Demo::CozyInteriors.Demo.OrbitCamera
+  target: {x: 2.1205964, y: 0.9564326, z: 1.8794041}
+  yaw: -45
+  pitch: 35
+  distance: 10.101073
+  minDistance: 2
+  maxDistance: 40
+  dragSpeed: 0.25
+--- !u!20 &1012062957
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1012062955}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.6666667, g: 0.6509804, b: 0.61960787, a: 1}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 120
+  field of view: 32
+  orthographic: 0
+  orthographic size: 5
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!114 &1012062958
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1012062955}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 1
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
+--- !u!4 &1012062959
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1012062955}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.2778159, y: -0.3649717, z: 0.115075134, w: 0.88111955}
+  m_LocalPosition: {x: 7.971421, y: 6.7501698, z: -3.9714198}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1019947275
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5137011881599250717, guid: d4868b3cd026d42fbadd26a69d7a728d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 47
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137011881599250717, guid: d4868b3cd026d42fbadd26a69d7a728d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137011881599250717, guid: d4868b3cd026d42fbadd26a69d7a728d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137011881599250717, guid: d4868b3cd026d42fbadd26a69d7a728d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137011881599250717, guid: d4868b3cd026d42fbadd26a69d7a728d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137011881599250717, guid: d4868b3cd026d42fbadd26a69d7a728d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137011881599250717, guid: d4868b3cd026d42fbadd26a69d7a728d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137011881599250717, guid: d4868b3cd026d42fbadd26a69d7a728d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137011881599250717, guid: d4868b3cd026d42fbadd26a69d7a728d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5137011881599250717, guid: d4868b3cd026d42fbadd26a69d7a728d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8281806028416067393, guid: d4868b3cd026d42fbadd26a69d7a728d, type: 3}
+      propertyPath: m_Name
+      value: CI_Room_Bathroom
+      objectReference: {fileID: 0}
+    - target: {fileID: 8281806028416067393, guid: d4868b3cd026d42fbadd26a69d7a728d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d4868b3cd026d42fbadd26a69d7a728d, type: 3}
+--- !u!114 &1019947276 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6652260708566003898, guid: d4868b3cd026d42fbadd26a69d7a728d, type: 3}
+  m_PrefabInstance: {fileID: 1019947275}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72bb5b84b806d4e1cb6e35006f7b259b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.RoomShell
+--- !u!1001 &1372391062
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2174857465150194091, guid: 1b162592b8a1048b3a73950f0110512d, type: 3}
+      propertyPath: m_Name
+      value: CI_Room_Living
+      objectReference: {fileID: 0}
+    - target: {fileID: 2174857465150194091, guid: 1b162592b8a1048b3a73950f0110512d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8768589384088136230, guid: 1b162592b8a1048b3a73950f0110512d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 8768589384088136230, guid: 1b162592b8a1048b3a73950f0110512d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8768589384088136230, guid: 1b162592b8a1048b3a73950f0110512d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8768589384088136230, guid: 1b162592b8a1048b3a73950f0110512d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8768589384088136230, guid: 1b162592b8a1048b3a73950f0110512d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8768589384088136230, guid: 1b162592b8a1048b3a73950f0110512d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8768589384088136230, guid: 1b162592b8a1048b3a73950f0110512d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8768589384088136230, guid: 1b162592b8a1048b3a73950f0110512d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8768589384088136230, guid: 1b162592b8a1048b3a73950f0110512d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8768589384088136230, guid: 1b162592b8a1048b3a73950f0110512d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 1b162592b8a1048b3a73950f0110512d, type: 3}
+--- !u!114 &1372391063 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5817159876185475251, guid: 1b162592b8a1048b3a73950f0110512d, type: 3}
+  m_PrefabInstance: {fileID: 1372391062}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72bb5b84b806d4e1cb6e35006f7b259b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.RoomShell
+--- !u!1001 &1454220157
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 8481732590578424598, guid: 8060a47f45d634af0b235926b6593e3d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 31
+      objectReference: {fileID: 0}
+    - target: {fileID: 8481732590578424598, guid: 8060a47f45d634af0b235926b6593e3d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8481732590578424598, guid: 8060a47f45d634af0b235926b6593e3d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8481732590578424598, guid: 8060a47f45d634af0b235926b6593e3d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8481732590578424598, guid: 8060a47f45d634af0b235926b6593e3d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8481732590578424598, guid: 8060a47f45d634af0b235926b6593e3d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8481732590578424598, guid: 8060a47f45d634af0b235926b6593e3d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8481732590578424598, guid: 8060a47f45d634af0b235926b6593e3d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8481732590578424598, guid: 8060a47f45d634af0b235926b6593e3d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8481732590578424598, guid: 8060a47f45d634af0b235926b6593e3d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9191484454517282372, guid: 8060a47f45d634af0b235926b6593e3d, type: 3}
+      propertyPath: m_Name
+      value: CI_Room_Cafe
+      objectReference: {fileID: 0}
+    - target: {fileID: 9191484454517282372, guid: 8060a47f45d634af0b235926b6593e3d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 8060a47f45d634af0b235926b6593e3d, type: 3}
+--- !u!114 &1454220158 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6336585743629257381, guid: 8060a47f45d634af0b235926b6593e3d, type: 3}
+  m_PrefabInstance: {fileID: 1454220157}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72bb5b84b806d4e1cb6e35006f7b259b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.RoomShell
+--- !u!1 &1546685273
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1546685275}
+  - component: {fileID: 1546685274}
+  m_Layer: 0
+  m_Name: CI_Builder_Kids
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &1546685274
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1546685273}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1439ad71295474b0e8323602caf3df79, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.RoomBuilder
+  shell: {fileID: 941314031}
+  catalog: {fileID: 11400000, guid: b47204ccb7b6f4bb9b2be6e6a90d69d8, type: 2}
+  ghostMaterial: {fileID: 2100000, guid: ece6cc4e312044822856a64536495050, type: 2}
+  gridMaterial: {fileID: 2100000, guid: 653e357bc23284bb7ad43ce0c42f7631, type: 2}
+  themeController: {fileID: 1759717152}
+  lighting: {fileID: 1759717150}
+  themes:
+  - {fileID: 11400000, guid: 2d54caddcdd154ade8417a956f02d474, type: 2}
+  - {fileID: 11400000, guid: 61ef6b3e619784da696b64b2d1e8cec4, type: 2}
+  - {fileID: 11400000, guid: 23aef8853223344a1aa7dc9be6b65ef1, type: 2}
+  - {fileID: 11400000, guid: 74742c51d51214751a269a1e085e63af, type: 2}
+--- !u!4 &1546685275
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1546685273}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1601736269
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1601736270}
+  - component: {fileID: 1601736271}
+  m_Layer: 0
+  m_Name: Sun
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1601736270
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1601736269}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1759717151}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!108 &1601736271
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1601736269}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 1
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 1
+  m_Range: 10
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.802082
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 2
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!1 &1721619880
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1721619882}
+  - component: {fileID: 1721619881}
+  m_Layer: 0
+  m_Name: CI_Builder_Kitchen
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &1721619881
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1721619880}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1439ad71295474b0e8323602caf3df79, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.RoomBuilder
+  shell: {fileID: 921089471}
+  catalog: {fileID: 11400000, guid: b47204ccb7b6f4bb9b2be6e6a90d69d8, type: 2}
+  ghostMaterial: {fileID: 2100000, guid: ece6cc4e312044822856a64536495050, type: 2}
+  gridMaterial: {fileID: 2100000, guid: 653e357bc23284bb7ad43ce0c42f7631, type: 2}
+  themeController: {fileID: 1759717152}
+  lighting: {fileID: 1759717150}
+  themes:
+  - {fileID: 11400000, guid: 2d54caddcdd154ade8417a956f02d474, type: 2}
+  - {fileID: 11400000, guid: 61ef6b3e619784da696b64b2d1e8cec4, type: 2}
+  - {fileID: 11400000, guid: 23aef8853223344a1aa7dc9be6b65ef1, type: 2}
+  - {fileID: 11400000, guid: 74742c51d51214751a269a1e085e63af, type: 2}
+--- !u!4 &1721619882
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1721619880}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1723387322
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1723387324}
+  - component: {fileID: 1723387323}
+  m_Layer: 0
+  m_Name: Volume
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1723387323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1723387322}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 172515602e62fb746b5d573b38a5fe58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.Volume
+  m_IsGlobal: 1
+  priority: 0
+  blendDistance: 0
+  weight: 1
+  sharedProfile: {fileID: 0}
+--- !u!4 &1723387324
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1723387322}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1759717151}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1747515502
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1747515504}
+  - component: {fileID: 1747515503}
+  m_Layer: 0
+  m_Name: CI_Builder_Bakery
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &1747515503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1747515502}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1439ad71295474b0e8323602caf3df79, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.RoomBuilder
+  shell: {fileID: 883679866}
+  catalog: {fileID: 11400000, guid: b47204ccb7b6f4bb9b2be6e6a90d69d8, type: 2}
+  ghostMaterial: {fileID: 2100000, guid: ece6cc4e312044822856a64536495050, type: 2}
+  gridMaterial: {fileID: 2100000, guid: 653e357bc23284bb7ad43ce0c42f7631, type: 2}
+  themeController: {fileID: 1759717152}
+  lighting: {fileID: 1759717150}
+  themes:
+  - {fileID: 11400000, guid: 2d54caddcdd154ade8417a956f02d474, type: 2}
+  - {fileID: 11400000, guid: 61ef6b3e619784da696b64b2d1e8cec4, type: 2}
+  - {fileID: 11400000, guid: 23aef8853223344a1aa7dc9be6b65ef1, type: 2}
+  - {fileID: 11400000, guid: 74742c51d51214751a269a1e085e63af, type: 2}
+--- !u!4 &1747515504
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1747515502}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1759717149
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1759717151}
+  - component: {fileID: 1759717150}
+  - component: {fileID: 1759717152}
+  m_Layer: 0
+  m_Name: CI_Lighting
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1759717150
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1759717149}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 903b1a37c76814de9b8c46d4df0e0062, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.LightingController
+  sun: {fileID: 1601736271}
+  day: {fileID: 11400000, guid: 44d04c73c39704ddd8e2e722b1185567, type: 2}
+  evening: {fileID: 11400000, guid: 822fd7839fbf54453980371e46547e3c, type: 2}
+  night: {fileID: 11400000, guid: e1fb5063137c64e11a235942119ac5e8, type: 2}
+  volume: {fileID: 1723387323}
+  sky: {fileID: 2100000, guid: 2d89f2521ebe84bda80d01fb792e58a6, type: 2}
+--- !u!4 &1759717151
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1759717149}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1601736270}
+  - {fileID: 1723387324}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1759717152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1759717149}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8b21c4ca384a4cbea3f884371bf161a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.ThemeController
+  themes:
+  - {fileID: -1334292206444764732, guid: 2d54caddcdd154ade8417a956f02d474, type: 2}
+  - {fileID: -7046109770643676111, guid: 61ef6b3e619784da696b64b2d1e8cec4, type: 2}
+  - {fileID: -2153980597302660157, guid: 23aef8853223344a1aa7dc9be6b65ef1, type: 2}
+  - {fileID: 7874954766344896396, guid: 74742c51d51214751a269a1e085e63af, type: 2}
+--- !u!1001 &2044974564
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1291360794701912959, guid: 75aa26dbaa148441a8f4d34875db7700, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 1291360794701912959, guid: 75aa26dbaa148441a8f4d34875db7700, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1291360794701912959, guid: 75aa26dbaa148441a8f4d34875db7700, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1291360794701912959, guid: 75aa26dbaa148441a8f4d34875db7700, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1291360794701912959, guid: 75aa26dbaa148441a8f4d34875db7700, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1291360794701912959, guid: 75aa26dbaa148441a8f4d34875db7700, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1291360794701912959, guid: 75aa26dbaa148441a8f4d34875db7700, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1291360794701912959, guid: 75aa26dbaa148441a8f4d34875db7700, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1291360794701912959, guid: 75aa26dbaa148441a8f4d34875db7700, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1291360794701912959, guid: 75aa26dbaa148441a8f4d34875db7700, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2879992176367026401, guid: 75aa26dbaa148441a8f4d34875db7700, type: 3}
+      propertyPath: m_Name
+      value: CI_Room_Office
+      objectReference: {fileID: 0}
+    - target: {fileID: 2879992176367026401, guid: 75aa26dbaa148441a8f4d34875db7700, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 75aa26dbaa148441a8f4d34875db7700, type: 3}
+--- !u!114 &2044974565 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2067619195772085771, guid: 75aa26dbaa148441a8f4d34875db7700, type: 3}
+  m_PrefabInstance: {fileID: 2044974564}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72bb5b84b806d4e1cb6e35006f7b259b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.RoomShell
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 1759717151}
+  - {fileID: 1012062959}
+  - {fileID: 887777613}
+  - {fileID: 798942224}
+  - {fileID: 744517693}
+  - {fileID: 5933029}
+  - {fileID: 921089470}
+  - {fileID: 1721619882}
+  - {fileID: 1372391062}
+  - {fileID: 345108435}
+  - {fileID: 883679865}
+  - {fileID: 1747515504}
+  - {fileID: 1454220157}
+  - {fileID: 815449961}
+  - {fileID: 2044974564}
+  - {fileID: 722153135}
+  - {fileID: 1019947275}
+  - {fileID: 192870247}
+  - {fileID: 941314030}
+  - {fileID: 1546685275}
+  - {fileID: 233524824}

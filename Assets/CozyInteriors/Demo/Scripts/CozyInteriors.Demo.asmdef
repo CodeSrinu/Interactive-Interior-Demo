@@ -1,0 +1,14 @@
+{
+    "name": "CozyInteriors.Demo",
+    "rootNamespace": "CozyInteriors.Demo",
+    "references": ["CozyInteriors.Runtime","LowPolyToolkit.Runtime","Unity.InputSystem","Unity.RenderPipelines.Universal.Runtime","Unity.RenderPipelines.Core.Runtime"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": ["CI_INPUTSYSTEM"],
+    "versionDefines": [{"name": "com.unity.inputsystem", "expression": "1.0.0", "define": "CI_INPUTSYSTEM"}],
+    "noEngineReferences": false
+}

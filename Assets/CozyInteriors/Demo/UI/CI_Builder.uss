@@ -1,0 +1,162 @@
+/* Builder demo UI. Panel 246 238 224 at 94%, border 214 196 170, text 72 54 42, selection 186 104 74 (fixed, not themed). */
+.ci-root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    font-size: 18px;
+    color: rgb(72, 54, 42);
+}
+
+.ci-panel {
+    background-color: rgba(246, 238, 224, 0.94);
+    border-width: 1px;
+    border-bottom-width: 2px;
+    border-color: rgb(214, 196, 170);
+    border-bottom-color: rgb(176, 156, 130);
+    border-radius: 10px;
+    padding: 8px;
+}
+
+.ci-top {
+    position: absolute;
+    left: 23%;
+    right: 12px;
+    top: 12px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.ci-row {
+    flex-direction: row;
+    align-items: center;
+}
+
+.ci-group {
+    margin-left: 16px;
+}
+
+.ci-wrap {
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+    margin-bottom: 6px;
+}
+
+.ci-message {
+    flex-grow: 1;
+    margin-left: 16px;
+    -unity-text-align: middle-left;
+    transition-property: opacity;
+    transition-duration: 0.4s;
+}
+
+.ci-catalogue {
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    bottom: 12px;
+    width: 22%;
+}
+
+.ci-header {
+    font-size: 22px;
+    -unity-font-style: bold;
+    margin: 4px 2px;
+}
+
+.ci-button, .ci-tab, .ci-chip, .ci-slot {
+    background-color: rgb(236, 224, 204);
+    border-width: 1px;
+    border-color: rgb(214, 196, 170);
+    border-radius: 6px;
+    color: rgb(72, 54, 42);
+    margin: 2px;
+    padding: 3px 8px;
+    flex-shrink: 0;
+}
+
+.ci-tab {
+    font-size: 22px;
+}
+
+.ci-chip {
+    font-size: 16px;
+    padding: 2px 6px;
+}
+
+.ci-slot {
+    width: 32px;
+}
+
+.ci-button:hover, .ci-tab:hover, .ci-chip:hover, .ci-slot:hover, .ci-item:hover {
+    background-color: rgb(244, 232, 212);
+}
+
+.ci-selected {
+    border-width: 2px;
+    border-color: rgb(186, 104, 74);
+}
+
+.ci-swatch {
+    width: 30px;
+    height: 30px;
+    border-radius: 15px;
+    border-width: 2px;
+    border-color: rgb(214, 196, 170);
+    margin: 2px 4px;
+}
+
+.ci-filter {
+    margin: 2px 2px 6px 2px;
+}
+
+.ci-grid {
+    flex-grow: 1;
+}
+
+.ci-item {
+    width: 112px;
+    margin: 3px;
+    padding: 4px;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0);
+    border-width: 1px;
+    border-color: rgba(214, 196, 170, 0);
+    border-radius: 8px;
+}
+
+/* after .ci-item, which would otherwise hide the picked tile's border */
+.ci-item.ci-selected {
+    border-width: 2px;
+    border-color: rgb(186, 104, 74);
+    background-color: rgb(244, 232, 212);
+}
+
+.ci-icon {
+    width: 96px;
+    height: 96px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.ci-item-name {
+    font-size: 14px;
+    white-space: normal;
+    -unity-text-align: upper-center;
+    max-width: 104px;
+}
+
+.ci-hint {
+    position: absolute;
+    left: 23%;
+    bottom: 12px;
+    transition-property: opacity;
+    transition-duration: 0.6s;
+}
+
+.ci-swatch.ci-selected {
+    border-width: 3px;
+    border-color: rgb(186, 104, 74);
+}

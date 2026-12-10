@@ -1,0 +1,23 @@
+Copyright (c) 2026 the author of Cozy Interiors + Builder. Contact: cholak.apps@gmail.com
+
+When you download this pack you get a non-exclusive, worldwide, perpetual licence to use its
+models, palettes, patterns, materials, prefabs, layouts, scenes, shaders and scripts, changed or
+unchanged, in any number of your own commercial and non-commercial projects: games, apps,
+films, renders and similar finished works.
+
+You may not:
+- resell, share or give away the models, palettes, patterns, materials, prefabs, layouts,
+  scenes, shaders or scripts on their own, changed or unchanged;
+- include them in another asset pack, template, marketplace upload or content library;
+- use them as training data for machine learning models.
+
+Shipping them inside a finished game or app is fine, as long as they are not offered as
+separate source assets. A game in which players furnish rooms with the builder is a finished
+work. Credit is not required but appreciated.
+
+The models, palettes, patterns, materials, prefabs, layouts, scenes, shaders and scripts are
+provided as is, without warranty of any kind. The author is not liable for any damage arising
+from their use.
+
+If you got this pack on the Unity Asset Store, the Unity Asset Store EULA applies instead.
+If you got it on itch.io, this text is the licence.

@@ -1,0 +1,23 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <Style src="CI_Builder.uss" />
+    <ui:VisualElement name="ui-root" class="ci-root" picking-mode="Ignore">
+        <ui:VisualElement name="top-bar" class="ci-panel ci-top">
+            <ui:VisualElement name="rooms" class="ci-row" />
+            <ui:VisualElement name="themes" class="ci-row ci-group" />
+            <ui:VisualElement name="times" class="ci-row ci-group" />
+            <ui:VisualElement name="actions" class="ci-row ci-group" />
+            <ui:Label name="message" class="ci-message" />
+        </ui:VisualElement>
+        <ui:VisualElement name="catalogue" class="ci-panel ci-catalogue">
+            <ui:Label text="Catalogue" class="ci-header" />
+            <ui:VisualElement name="cat-tabs" class="ci-wrap" />
+            <ui:TextField name="filter" class="ci-filter" />
+            <ui:ScrollView name="grid" class="ci-grid" />
+            <ui:Label text="Floor" class="ci-header" />
+            <ui:VisualElement name="floors" class="ci-wrap" />
+            <ui:Label text="Walls" class="ci-header" />
+            <ui:VisualElement name="walls" class="ci-wrap" />
+        </ui:VisualElement>
+        <ui:Label name="hint" class="ci-panel ci-hint" />
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ce94585b9fb94cfca67761e134b8200, type: 3}
+  m_Name: CI_Defaults
+  m_EditorClassIdentifier: CozyInteriors.Runtime::CozyInteriors.CIDefaults
+  honey: {fileID: -5479534454845776480, guid: 2d54caddcdd154ade8417a956f02d474, type: 2}
+  patterns: {fileID: 18700000, guid: aa1ec4b118e0147e6ab96e70aaaed3ea, type: 3}
+  periods:
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.25
+  - 0.25
+  - 0.25
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.25
+  - 0.5
+  - 0.5
+  - 0.5
+  finishes:
+  - {x: 0, y: 16, z: 17, w: 0}
+  - {x: 0, y: 16, z: 17, w: 0}
+  - {x: 0, y: 16, z: 17, w: 0}
+  - {x: 0, y: 18, z: 17, w: 0}
+  - {x: 10, y: 20, z: 21, w: 0.6}
+  - {x: 10, y: 20, z: 21, w: 0.6}
+  - {x: 11, y: 20, z: 21, w: 1}
+  - {x: 11, y: 20, z: 21, w: 1}
+  - {x: 0, y: 16, z: 17, w: 0}
+  - {x: 6, y: 27, z: 29, w: 1}
+  - {x: 15, y: 29, z: 16, w: 1}
+  - {x: 15, y: 29, z: 16, w: 1}
+  - {x: 0, y: 0, z: 0, w: 0}
+  - {x: 0, y: 0, z: 0, w: 0}
+  - {x: 0, y: 0, z: 0, w: 0}
+  - {x: 0, y: 0, z: 0, w: 0}
