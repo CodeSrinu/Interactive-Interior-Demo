@@ -29,11 +29,13 @@ namespace InteriorDemo
         Renderer targetPart;
         int targetIndex = -1;
         bool targetSubtle;
+        Renderer[] targetScope;
 
         DemoAction active;
         Renderer activePart;
         int activeIndex = -1;
         bool activeSubtle;
+        Renderer[] activeScope;
         bool walked;
 
         public DemoAction Active => active;
@@ -96,17 +98,26 @@ namespace InteriorDemo
             if (Cursor.lockState != CursorLockMode.Locked && mouse != null && mouse.leftButton.wasPressedThisFrame)
                 SetLocked(true);
 
+            // T always brings up the room-wide settings (time of day + floor theme).
+            if (kb != null && kb.tKey.wasPressedThisFrame && ui.Settings != null)
+            {
+                OpenGlobal(ui.Settings);
+                UpdateCamera(dt);
+                return;
+            }
+
             Walk(dt, kb, mouse);
 
-            var found = Probe(out var part, out int index, out bool subtle);
+            var found = Probe(out var part, out int index, out bool subtle, out var scope);
             if (found != target || part != targetPart)
             {
                 target = found;
                 targetPart = part;
                 targetIndex = index;
                 targetSubtle = subtle;
+                targetScope = scope;
                 ui.SetTarget(target);
-                DemoHighlighter.Show(target, part, index, subtle);
+                DemoHighlighter.Show(target, part, index, subtle, scope);
             }
 
             if (kb != null && kb.eKey.wasPressedThisFrame && target != null) Open(target);
@@ -161,11 +172,23 @@ namespace InteriorDemo
             activePart = targetPart;
             activeIndex = targetIndex;
             activeSubtle = targetSubtle;
+            activeScope = targetScope;
             ui.Open(a);
             ui.SetTarget(null);
             SetLocked(false);
-            DemoHighlighter.Show(a, activePart, activeIndex, activeSubtle);
+            DemoHighlighter.Show(a, activePart, activeIndex, activeSubtle, activeScope);
             a.Changed += OnActiveChanged;
+        }
+
+        /// <summary>Opens a panel not tied to a world object (the room settings), clearing any world tint.</summary>
+        void OpenGlobal(DemoAction a)
+        {
+            target = null;
+            targetPart = null;
+            targetIndex = -1;
+            targetSubtle = false;
+            targetScope = null;
+            Open(a);
         }
 
         void Close()
@@ -174,16 +197,18 @@ namespace InteriorDemo
             active = null;
             activePart = null;
             activeIndex = -1;
+            activeScope = null;
             ui.Close();
             DemoHighlighter.Clear();
             target = null;
             targetPart = null;
             targetIndex = -1;
+            targetScope = null;
             SetLocked(true);
         }
 
         // Paint and floor swaps replace materials or whole pieces: rebuild the tint from the new state.
-        void OnActiveChanged() => DemoHighlighter.Show(active, activePart, activeIndex, activeSubtle);
+        void OnActiveChanged() => DemoHighlighter.Show(active, activePart, activeIndex, activeSubtle, activeScope);
 
         // ------------------------------------------------------------------ camera
 
@@ -203,11 +228,12 @@ namespace InteriorDemo
         // ------------------------------------------------------------------ probe
 
         /// <summary>What the crosshair is on, the exact renderer hit, and its room-surface index if any.</summary>
-        DemoAction Probe(out Renderer part, out int index, out bool subtle)
+        DemoAction Probe(out Renderer part, out int index, out bool subtle, out Renderer[] scope)
         {
             part = null;
             index = -1;
             subtle = false;
+            scope = null;
 
             var ray = new Ray(cam.transform.position, cam.transform.forward);
             if (!Physics.Raycast(ray, out var hit, 4f, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Collide))
@@ -220,13 +246,16 @@ namespace InteriorDemo
                 a = proxy.action;
                 part = hit.collider.GetComponentInParent<Renderer>();
                 if (part == null) part = hit.collider.GetComponentInChildren<Renderer>();
+
+                // A fixed group (ceiling tiles) highlights as one surface instead of one tile.
+                if (proxy.scope != null && proxy.scope.Length > 0) scope = proxy.scope;
             }
             else
             {
                 a = hit.collider.GetComponentInParent<DemoAction>();
             }
 
-            if (a == null || hit.distance > a.reach) { part = null; return null; }
+            if (a == null || hit.distance > a.reach) { part = null; scope = null; return null; }
 
             if (a is RoomAction room)
             {

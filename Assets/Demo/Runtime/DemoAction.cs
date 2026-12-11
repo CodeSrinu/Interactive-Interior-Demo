@@ -29,6 +29,10 @@ namespace InteriorDemo
         public string label;
         public GameObject prefab;
         public Texture2D icon;
+        [Tooltip("Local offset from the swap pivot, used to mount a wall shelf a little higher.")]
+        public Vector3 offset;
+        [Tooltip("Extra local yaw on top of the swap pivot.")]
+        public float yaw;
     }
 
     /// <summary>Anything the player can look at and press E on.</summary>
@@ -41,6 +45,9 @@ namespace InteriorDemo
         public abstract List<DemoGroup> Groups { get; }
 
         public event Action Changed;
+
+        /// <summary>Raise <see cref="Changed"/> from a subclass after it alters state outside a pick.</summary>
+        protected void NotifyChanged() => Changed?.Invoke();
 
         public virtual void Pick(int group, int option)
         {

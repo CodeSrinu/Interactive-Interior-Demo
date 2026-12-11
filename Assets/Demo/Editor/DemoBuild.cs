@@ -49,11 +49,12 @@ namespace InteriorDemo.EditorTools
             finishes.wall = "Paint";
 
             var lighting = BuildLighting();
-            BuildPlayer();
+            var ui = BuildPlayer();
             BuildProps();
             BuildWindowFills(room);
             BuildInteractions(room, lighting);
-            BuildSurfaces(room, finishes);
+            var floorAction = BuildSurfaces(room, finishes);
+            if (ui != null) ui.Bind(lighting, floorAction);
 
             EditorSceneManager.MarkSceneDirty(scene);
             System.IO.Directory.CreateDirectory("Assets/Scenes");
@@ -260,7 +261,7 @@ namespace InteriorDemo.EditorTools
 
         // ------------------------------------------------------------------- player
 
-        static void BuildPlayer()
+        static DemoUI BuildPlayer()
         {
             var go = new GameObject("Player");
             go.layer = 2;
@@ -293,6 +294,7 @@ namespace InteriorDemo.EditorTools
             rig.cam = cam;
             rig.ui = ui;
             ui.rig = rig;
+            return ui;
         }
 
         // -------------------------------------------------------------------- props
@@ -304,7 +306,6 @@ namespace InteriorDemo.EditorTools
             Put("Decor", "CI_Decor_Doormat", new Vector3(3.5f, 0f, 7.6f), 0f, props);
             Put("Living", "CI_Living_Sideboard", new Vector3(1.65f, 0f, 7.684f), 0f, props);
             Put("Decor", "CI_Decor_Vase_DriedFlowers", new Vector3(2.42f, 0.85f, 7.7f), 0f, props);
-            Put("Living", "CI_Living_Bookcase_Tall", new Vector3(0.36f, 0f, 5.5f), 270f, props);
             Put("Living", "CI_Living_MagazineRack", new Vector3(1.15f, 0f, 5.75f), 285f, props);
             Put("Living", "CI_Living_FloorCushion", new Vector3(0.95f, 0f, 3.6f), 40f, props);
             Put("Decor", "CI_Decor_Curtain_Long", new Vector3(3.0f, 2.32f, 0.11f), 180f, props);
@@ -312,9 +313,8 @@ namespace InteriorDemo.EditorTools
 
             Put("Decor", "CI_Decor_Rug_LargeRect", new Vector3(8.0f, 0f, 2.6f), 0f, props);
             Put("Bedroom", "CI_Bedroom_BedsideTable_Drawer", new Vector3(9.02f, 0f, 7.72f), 0f, props);
-            Put("Bedroom", "CI_Bedroom_Armchair_Reading", new Vector3(9.35f, 0f, 2.55f), 250f, props);
+            Put("Bedroom", "CI_Bedroom_Armchair_Reading", new Vector3(9.35f, 0f, 2.55f), 163f, props);
             Put("Bedroom", "CI_Bedroom_Mirror_Floor", new Vector3(6.33f, 0f, 4.45f), 270f, props);
-            Put("Decor", "CI_Decor_Plant_SnakePlant", new Vector3(9.55f, 0f, 0.55f), 0f, props);
             Put("Decor", "CI_Decor_Curtain_Long", new Vector3(9.89f, 2.32f, 3.0f), 90f, props);
             Put("Bedroom", "CI_Bedroom_Slippers", new Vector3(6.9f, 0f, 3.6f), 15f, props);
         }
@@ -401,12 +401,26 @@ namespace InteriorDemo.EditorTools
                 PropChoice("Living", "CI_Living_Sofa_Loveseat", "Loveseat"),
             }, 0);
 
-            Swap(root, "Armchair", new Vector3(1.3f, 0f, 2.4f), 305f, new[]
+            Swap(root, "Armchair", new Vector3(1.3f, 0f, 2.4f), 263f, new[]
             {
                 PropChoice("Living", "CI_Living_Armchair_Wingback", "Wingback"),
                 PropChoice("Living", "CI_Living_RockingChair", "Rocking chair"),
                 PropChoice("Living", "CI_Living_Pouf", "Pouf"),
                 PropChoice("Living", "CI_Living_FloorCushion", "Floor cushion"),
+            }, 0);
+
+            Swap(root, "Bookcase", new Vector3(0.36f, 0f, 5.5f), 270f, new[]
+            {
+                PropChoice("Living", "CI_Living_Bookcase_Tall", "Tall bookcase"),
+                PropChoice("Living", "CI_Living_Bookcase_Low", "Low bookcase"),
+                PropChoice("Office", "CI_Office_LadderShelf", "Ladder shelf"),
+                PropChoice("Office", "CI_Office_Bookcase_Glazed", "Glazed bookcase"),
+                new PrefabChoice
+                {
+                    label = "Wall shelf", icon = AssetDatabase.LoadAssetAtPath<Texture2D>(IconDir + "Living/CI_Living_WallShelf.png"),
+                    prefab = AssetDatabase.LoadAssetAtPath<GameObject>(PropDir + "Living/CI_Living_WallShelf.prefab"),
+                    offset = new Vector3(0f, 1.15f, 0f),
+                },
             }, 0);
 
             Swap(root, "CoffeeTable", new Vector3(3.6f, 0f, 2.7f), 0f, new[]
@@ -425,27 +439,25 @@ namespace InteriorDemo.EditorTools
                 PropChoice("Decor", "CI_Decor_Rug_Runner", "Runner"),
             }, 0);
 
-            Swap(root, "Fireplace", new Vector3(5.669f, 0f, 5.2f), 90f, new[]
+            var fireplace = Swap(root, "Fireplace", new Vector3(5.669f, 0f, 5.2f), 90f, new[]
             {
                 PropChoice("Living", "CI_Living_Fireplace_Mantel", "Mantel fireplace"),
                 PropChoice("Living", "CI_Living_Bookcase_Low", "Low bookcase"),
                 PropChoice("Living", "CI_Living_Sideboard", "Sideboard"),
             }, 0);
 
-            Swap(root, "BedroomPlant", new Vector3(6.5f, 0f, 1.5f), 0f, new[]
+            if (fireplace != null)
             {
-                PropChoice("Decor", "CI_Decor_Plant_OliveTree", "Olive tree"),
-                PropChoice("Decor", "CI_Decor_Plant_FernStand", "Fern"),
-                PropChoice("Decor", "CI_Decor_Plant_SnakePlant", "Snake plant"),
-            }, 0);
+                var guard = fireplace.AddComponent<FireplaceLightGuard>();
+                guard.swap = fireplace.GetComponent<SwapAction>();
+            }
 
-            Swap(root, "LivingPlant", new Vector3(4.42f, 0f, 7.35f), 0f, new[]
-            {
-                PropChoice("Decor", "CI_Decor_Plant_Monstera", "Monstera"),
-                PropChoice("Decor", "CI_Decor_Plant_OliveTree", "Olive tree"),
-                PropChoice("Decor", "CI_Decor_Plant_Cactus", "Cactus"),
-                PropChoice("Decor", "CI_Decor_Plant_SucculentTrio", "Succulents"),
-            }, 0);
+            Swap(root, "BedroomPlant", new Vector3(6.5f, 0f, 1.5f), 0f, PlantChoices(), 1);
+
+            Swap(root, "LivingPlant", new Vector3(4.42f, 0f, 7.35f), 0f, PlantChoices(), 0);
+
+            // The old static snake plant by the east window is a plant too, so it becomes a swap point.
+            Swap(root, "WindowPlant", new Vector3(9.55f, 0f, 0.55f), 0f, PlantChoices(), 5);
 
             Swap(root, "LivingArt", new Vector3(1.65f, 1.62f, 7.9f), 0f, new[]
             {
@@ -482,11 +494,20 @@ namespace InteriorDemo.EditorTools
             var ceiling = Prop("Decor", "CI_Decor_CeilingLight_ThreeArm", root, new Vector3(3.6f, 2.65f, 4.2f), 0f);
             if (ceiling != null)
             {
+                var lamp = ceiling.GetComponentInChildren<LampLight>(true);
+                // The kit fixture uses one omni point that also lights the ceiling. Replace it with
+                // three downward spots under the shades and leave the authored emitters disabled.
+                if (lamp != null)
+                {
+                    if (lamp.Point != null) { lamp.Point.enabled = false; lamp.Point.intensity = 0f; }
+                    if (lamp.Spot != null) { lamp.Spot.enabled = false; lamp.Spot.intensity = 0f; }
+                }
+
                 var t = ceiling.AddComponent<ToggleAction>();
                 t.title = "Ceiling light";
-                t.lamp = ceiling.GetComponentInChildren<LampLight>(true);
+                t.lamp = lamp;
                 t.lighting = lighting;
-                t.timeOfDay = lighting;
+                t.lights = AddDownlights(ceiling.transform);
                 t.on = false;
                 lightSwitch = t;
             }
@@ -494,10 +515,25 @@ namespace InteriorDemo.EditorTools
             var pendant = Prop("Bedroom", "CI_Bedroom_Pendant_Fabric", root, new Vector3(8.0f, 2.65f, 3.15f), 0f);
             if (pendant != null)
             {
+                var lamp = pendant.GetComponentInChildren<LampLight>(true);
+                if (lamp != null)
+                {
+                    // The authored spot is off by default; bring it up so the bedroom entrance reads lit.
+                    if (lamp.Spot != null)
+                    {
+                        lamp.Spot.intensity = 3.2f;
+                        lamp.Spot.range = 7f;
+                        lamp.Spot.spotAngle = 118f;
+                        lamp.Spot.innerSpotAngle = 70f;
+                    }
+                }
+
                 var t = pendant.AddComponent<ToggleAction>();
                 t.title = "Bedroom pendant";
-                t.lamp = pendant.GetComponentInChildren<LampLight>(true);
+                t.lamp = lamp;
                 t.lighting = lighting;
+                if (lamp != null && lamp.Point != null && lamp.Spot != null)
+                    t.lights = new[] { lamp.Point, lamp.Spot };
                 t.on = false;
             }
 
@@ -553,7 +589,65 @@ namespace InteriorDemo.EditorTools
             icon = AssetDatabase.LoadAssetAtPath<Texture2D>(IconDir + folder + "/" + id + ".png"),
         };
 
-        static void Swap(Transform parent, string name, Vector3 pivot, float yaw, PrefabChoice[] choices, int current)
+        static readonly string[] PlantIds =
+        {
+            "Monstera", "OliveTree", "FernStand", "Cactus",
+            "SucculentTrio", "SnakePlant", "IvyShelf", "PothosHanging",
+        };
+
+        static readonly string[] PlantLabels =
+        {
+            "Monstera", "Olive tree", "Fern", "Cactus",
+            "Succulents", "Snake plant", "Ivy shelf", "Pothos",
+        };
+
+        static PrefabChoice[] PlantChoices()
+        {
+            var list = new PrefabChoice[PlantIds.Length];
+            for (int i = 0; i < PlantIds.Length; i++)
+            {
+                var c = PropChoice("Decor", "CI_Decor_Plant_" + PlantIds[i], PlantLabels[i]);
+                // Pothos is authored as a ceiling-hung item (PlacementType.Ceiling), so its pivot is at
+                // the mount. Lift it to the ceiling when it is picked at a floor plant spot.
+                if (PlantIds[i] == "PothosHanging") c.offset = new Vector3(0f, 2.55f, 0f);
+                list[i] = c;
+            }
+            return list;
+        }
+
+        /// <summary>Three warm spots under the kit's three-arm shade, replacing its single omni point.</summary>
+        static Light[] AddDownlights(Transform fixture)
+        {
+            var offsets = new[]
+            {
+                new Vector3(0f, -0.2f, 0.22f),
+                new Vector3(-0.19f, -0.2f, -0.12f),
+                new Vector3(0.19f, -0.2f, -0.12f),
+            };
+
+            var lights = new Light[offsets.Length];
+            for (int i = 0; i < offsets.Length; i++)
+            {
+                var go = new GameObject("Downlight " + (i + 1));
+                go.transform.SetParent(fixture, false);
+                go.transform.localPosition = offsets[i];
+                go.transform.localRotation = Quaternion.Euler(90f, 0f, 0f);
+
+                var light = go.AddComponent<Light>();
+                light.type = LightType.Spot;
+                light.color = new Color(1f, 0.80784315f, 0.6117647f);
+                light.intensity = 1.45f;
+                light.range = 4.6f;
+                light.spotAngle = 88f;
+                light.innerSpotAngle = 50f;
+                light.shadows = LightShadows.None;
+                light.enabled = false;
+                lights[i] = light;
+            }
+            return lights;
+        }
+
+        static GameObject Swap(Transform parent, string name, Vector3 pivot, float yaw, PrefabChoice[] choices, int current)
         {
             var go = new GameObject(name);
             go.transform.SetParent(parent, false);
@@ -566,17 +660,18 @@ namespace InteriorDemo.EditorTools
             swap.current = current;
 
             var c = choices[current];
-            if (c.prefab == null) { L("missing prefab for " + name); return; }
+            if (c.prefab == null) { L("missing prefab for " + name); return go; }
             var inst = (GameObject)PrefabUtility.InstantiatePrefab(c.prefab, go.transform);
-            inst.transform.localPosition = Vector3.zero;
-            inst.transform.localRotation = Quaternion.identity;
+            inst.transform.localPosition = c.offset;
+            inst.transform.localRotation = Quaternion.Euler(0f, c.yaw, 0f);
             inst.transform.localScale = Vector3.one;
             inst.name = c.prefab.name;
+            return go;
         }
 
         // ----------------------------------------------------------------- surfaces
 
-        static void BuildSurfaces(Transform room, ShellFinishes finishes)
+        static RoomAction BuildSurfaces(Transform room, ShellFinishes finishes)
         {
             var walls = new List<Renderer>();
             foreach (var r in room.GetComponentsInChildren<MeshRenderer>(true))
@@ -585,6 +680,13 @@ namespace InteriorDemo.EditorTools
                 if (n.StartsWith("CI_Shell_Wall") || n.StartsWith("CI_Shell_Corner") || n.StartsWith("CI_Shell_HalfWall"))
                     walls.Add(r);
             }
+
+            var ceiling = new List<Renderer>();
+            foreach (var r in room.GetComponentsInChildren<MeshRenderer>(true))
+            {
+                if (r.transform.name.StartsWith("CI_Shell_Ceiling")) ceiling.Add(r);
+            }
+            var ceilingScope = ceiling.ToArray();
 
             var wallAction = room.gameObject.AddComponent<RoomAction>();
             wallAction.title = "Paintwork";
@@ -620,15 +722,19 @@ namespace InteriorDemo.EditorTools
             {
                 string n = c.gameObject.name;
                 DemoAction a = null;
+                Renderer[] scope = null;
                 if (n.StartsWith("CI_Shell_Floor")) a = floorAction;
-                else if (n.StartsWith("CI_Shell_Ceiling")) a = lightSwitch;
+                else if (n.StartsWith("CI_Shell_Ceiling")) { a = lightSwitch; scope = ceilingScope; }
                 else if (n.StartsWith("CI_Shell_Wall") || n.StartsWith("CI_Shell_Corner") || n.StartsWith("CI_Shell_HalfWall"))
                     a = wallAction;
                 if (a == null) continue;
                 var proxy = c.gameObject.GetComponent<ActionProxy>();
                 if (proxy == null) proxy = c.gameObject.AddComponent<ActionProxy>();
                 proxy.action = a;
+                if (scope != null) proxy.scope = scope;
             }
+
+            return floorAction;
         }
 
         static readonly string[] PaintNames = { "Warm white", "Oat", "Sage", "Clay", "Dusk", "Olive" };

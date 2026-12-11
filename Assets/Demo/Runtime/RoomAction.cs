@@ -70,18 +70,8 @@ namespace InteriorDemo
                     f.options.Add(new DemoOption { name = floorNames[i], icon = sprites[i] });
                 groups.Add(f);
 
-                if (themes.Length > 0)
-                {
-                    var t = new DemoGroup { label = "Colour mood", current = 0, pick = ApplyTheme };
-                    for (int i = 0; i < themes.Length; i++)
-                    {
-                        string n = themes[i] != null ? themes[i].name : "Theme";
-                        int cut = n.IndexOf("CI_Theme_", StringComparison.Ordinal);
-                        if (cut >= 0) n = n.Substring(cut + 9);
-                        t.options.Add(new DemoOption { name = n, icon = MakeSprite(themes[i] != null ? themes[i].texture : null) });
-                    }
-                    groups.Add(t);
-                }
+                // Colour themes live in the always-available Room settings panel, separate from the
+                // floor material picker, so they can be changed without hunting for the floor.
             }
         }
 
@@ -125,6 +115,45 @@ namespace InteriorDemo
         {
             if (themeController == null || index >= themes.Length || themes[index] == null) return;
             themeController.SetTheme(themes[index].palette, 0.6f);
+        }
+
+        // --------------------------------------------------------------- floor themes
+
+        public int CurrentTheme { get; private set; }
+        public int ThemeCount => themes.Length;
+
+        public string ThemeName(int index)
+        {
+            if (index < 0 || index >= themes.Length) return "Theme";
+            string n = themes[index] != null ? themes[index].name : "Theme";
+            int cut = n.IndexOf("CI_Theme_", StringComparison.Ordinal);
+            if (cut >= 0) n = n.Substring(cut + 9);
+            return n;
+        }
+
+        public Texture2D ThemeIcon(int index) =>
+            index >= 0 && index < themes.Length && themes[index] != null ? themes[index].texture : null;
+
+        public void SetTheme(int index)
+        {
+            if (index < 0 || index >= themes.Length || themes[index] == null) return;
+            ApplyTheme(index);
+            CurrentTheme = index;
+        }
+
+        /// <summary>Every renderer of the current surface group; used to highlight the whole floor.</summary>
+        public Renderer[] Parts()
+        {
+            if (kind != Kind.Floor) return walls;
+
+            var list = new List<Renderer>();
+            for (int i = 0; i < floorPieces.Length; i++)
+            {
+                var go = floorPieces[i];
+                if (go == null) continue;
+                list.AddRange(go.GetComponentsInChildren<Renderer>(true));
+            }
+            return list.ToArray();
         }
 
         /// <summary>Which wall or floor piece a renderer belongs to, so a highlight can follow it after a swap.</summary>

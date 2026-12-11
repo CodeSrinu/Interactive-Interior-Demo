@@ -9,7 +9,7 @@ namespace InteriorDemo
     {
         public string onName = "On";
         public string offName = "Off";
-        public bool on = false;
+        public bool on = true;
 
         [Header("Devices")]
         public Light[] lights = Array.Empty<Light>();
@@ -31,12 +31,37 @@ namespace InteriorDemo
         public DemoLighting timeOfDay;
 
         readonly List<DemoGroup> groups = new List<DemoGroup>();
+        DemoLighting subscribed;
         float t;
 
         void Awake()
         {
+            // Capture the authored lights before the first Apply switches anything off. Passing the
+            // explicit light list lets one fixture drive several emitters (three downlights, pendant spot).
+            if (lighting != null && lamp != null) lighting.Register(lamp, lights);
             BuildGroups();
             Apply(on, false);
+        }
+
+        void OnEnable()
+        {
+            if (lighting != null)
+            {
+                lighting.LampChanged += OnLampChanged;
+                subscribed = lighting;
+            }
+        }
+
+        void OnDisable()
+        {
+            if (subscribed != null) subscribed.LampChanged -= OnLampChanged;
+            subscribed = null;
+        }
+
+        void Start()
+        {
+            // A preset can be applied before this component subscribes, so reconcile once more.
+            if (lighting != null && lamp != null) SyncVisual(lighting.LampIsOn(lamp));
         }
 
         void BuildGroups()
@@ -66,18 +91,32 @@ namespace InteriorDemo
 
         void Apply(bool value, bool feedback)
         {
-            on = value;
-            groups[0].current = value ? 0 : 1;
-            foreach (var l in lights) if (l != null) l.enabled = value;
-            if (litMaterial != null && unlitMaterial != null)
-                foreach (var r in glow)
-                    if (r != null) r.sharedMaterial = value ? litMaterial : unlitMaterial;
+            SyncVisual(value);
             if (lamp != null)
             {
                 if (lighting != null) lighting.SetLampOn(lamp, value);
                 else if (lamp.Point != null) lamp.Point.enabled = value;
             }
             if (feedback) Say(title + " " + (value ? "on" : "off"));
+        }
+
+        /// <summary>Reflects the real device state without driving the lighting controller again.</summary>
+        void SyncVisual(bool value)
+        {
+            on = value;
+            if (groups.Count > 0) groups[0].current = value ? 0 : 1;
+            foreach (var l in lights) if (l != null) l.enabled = value;
+            if (litMaterial != null && unlitMaterial != null)
+                foreach (var r in glow)
+                    if (r != null) r.sharedMaterial = value ? litMaterial : unlitMaterial;
+        }
+
+        void OnLampChanged(CozyInteriors.LampLight changed, bool value)
+        {
+            if (changed != lamp) return;
+            bool had = on;
+            SyncVisual(value);
+            if (had != value) NotifyChanged();
         }
 
         void Update()

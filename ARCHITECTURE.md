@@ -17,9 +17,10 @@ of truth.
 Click  →  start card off, pointer locked
 WASD / Shift / mouse  →  PlayerRig moves a CharacterController and the camera (camera never detaches)
 Ray from camera (4 m)  →  ActionProxy or DemoAction
-        →  DemoHighlighter tints the exact object / wall panel / floor tile
+        →  DemoHighlighter tints the exact object / wall panel, the whole floor, or the whole ceiling
         →  DemoUI shows “E  <title>” at the crosshair
 E  →  PlayerRig.Open(action) → DemoUI builds the chip panel from action.Groups
+T  →  PlayerRig opens the always-available Room settings action (time of day + floor theme)
 Click a chip or 1–9  →  action.Pick(group, option) → a closure changes the world
         →  DemoAction.Changed fires → highlight is re-applied to the new state + toast says what changed
 E or Esc  →  panel closes, cursor locks again, highlight clears, you are exactly where you stood
@@ -68,14 +69,21 @@ const float W = 10f, D = 8f, DivX = 6f, Half = 0.075f;
 
 `BuildInteractions` is the catalogue:
 
-- `Swap(parent, name, pos, yaw, choices, current)` — furniture, art, plants, windows, front door.
+- `Swap(parent, name, pos, yaw, choices, current)` — furniture, art, plants, windows, front door,
+  bookcase. `PrefabChoice.offset/yaw` lets the wall shelf mount higher on the same pivot.
 - `Lamp(...)` — adds `ToggleAction` to the lamp prefab and registers its `LampLight`.
 - `Prop(...)` + `AddComponent<ToggleAction>()` — ceiling light, bedroom pendant, desk fan.
+  The ceiling fixture gets three generated downward spots (`AddDownlights`) and its authored omni
+  point is disabled; the pendant's authored spot is raised and driven with its point.
 - `Prop(...CI_Decor_Switch_Plate)` + `ActionProxy` — forwards the plate to the ceiling-light toggle.
+- `FireplaceLightGuard` on the fireplace swap keeps its glow a warm spot aimed into the living room
+  after every swap, so the unshadowed point cannot reach the bedroom.
 - `BuildSurfaces` — collects every wall/corner/half-wall renderer into `RoomAction(Walls)`, every floor
-  tile into `RoomAction(Floor)`, and adds an `ActionProxy` to each collider. Ceilings proxy to the
-  ceiling light; the wall switch plate proxy is marked `subtle = false` so the small plate gets the
-  strong highlight.
+  tile into `RoomAction(Floor)`, and adds an `ActionProxy` to each collider. Ceiling proxies carry the
+  full ceiling renderer list in `scope` so the whole ceiling highlights; the wall switch plate proxy is
+  marked `subtle = false` so the small plate gets the strong highlight.
+- `RoomSettingsAction` is created on the UI object (`DemoUI.Bind`) and exposes the Day/Evening/Night
+  preset plus the floor colour themes, separate from the `Flooring` panel.
 - Wall paint materials are **cloned** into `Assets/Demo/Materials/M_Wall_*.mat` with `_Tint` set to the
   paint colour. Paint is applied by assigning those materials, not by a property block, so it survives
   a wall finish change.
@@ -93,16 +101,18 @@ pivot base-centre, faces −Z. Painted surfaces use `CI_Soft` and respond to `_T
 
 | File | Responsibility |
 | --- | --- |
-| `PlayerRig.cs` | First-person input. CharacterController walk/run/gravity, mouse look, head bob, pointer lock, 4 m probe, highlight calls, E to open, E/Esc to close, click-to-recapture. Public speeds/eye height are serialized in the scene. |
-| `DemoUI.cs` | Builds all uGUI in code with `Lato-Regular.ttf`: start card, crosshair, prompt pill, toast, bottom chip panel, number keys, mouse hit-testing of chips, panel slide animation. Palette constants (`Ink`, `Paper`, `Accent`, …) live at the top. |
-| `DemoHighlighter.cs` | Selection feedback. Writes `_Tint` through a `MaterialPropertyBlock` (never mutates shared materials). Whole objects get a warm lift; a single wall/floor panel gets a faint cool lift. Room pieces are addressed by index, so the tint follows the re-instantiated floor tile after a swap. |
-| `DemoAction.cs` | Abstract base for everything interactable: `title`, `reach`, `Groups` (rows of options), `Pick(group, option)`, `Changed` event, static `Toast` event, sprite helper, `Pretty()` name formatter. |
+| `PlayerRig.cs` | First-person input. CharacterController walk/run/gravity, mouse look, head bob, pointer lock, 4 m probe, highlight calls (including whole-surface scope), E to open, T for room settings, E/Esc to close, click-to-recapture. Public speeds/eye height are serialized in the scene. |
+| `DemoUI.cs` | Builds all uGUI in code with `Lato-Regular.ttf`: start card, crosshair, prompt pill, toast, bottom chip panel, number keys, mouse hit-testing of chips, panel slide animation, and the `T` room-settings source. Palette constants (`Ink`, `Paper`, `Accent`, …) live at the top. |
+| `DemoHighlighter.cs` | Selection feedback. Writes `_Tint` through a `MaterialPropertyBlock` (never mutates shared materials). Whole objects get a warm lift; a single wall panel gets a faint cool lift; the whole floor or a fixed `scope` (all ceiling tiles) is tinted as one surface. Floor pieces are addressed by index, so the tint follows the re-instantiated pieces after a swap. |
+| `DemoAction.cs` | Abstract base for everything interactable: `title`, `reach`, `Groups` (rows of options), `Pick(group, option)`, `Changed` event, static `Toast` event, sprite helper, `Pretty()` name formatter. `PrefabChoice` carries an optional offset/yaw. |
 | `SwapAction.cs` | Hot-swaps a child prefab instance (furniture, plants, art, windows, door leaf). Destroys the old instance, instantiates the chosen prefab, keeps the pivot. |
-| `ToggleAction.cs` | On/off for lamps and the fan, plus the **Time of day** row on the ceiling light. Calls `DemoLighting`. Fan oscillates the mount yaw and spins blades. |
-| `RoomAction.cs` | Two modes. **Walls**: paint materials and `ShellFinishes` wall patterns (Paint/Dado/Stripes/Dots/TileLower/Brick). **Floor**: replaces every 2 m tile with the chosen finish and applies one of four colour themes. Also maps a renderer to a piece index for the highlighter. |
+| `ToggleAction.cs` | On/off for lamps and the fan, plus the optional **Time of day** row. Calls `DemoLighting`, subscribes to `LampChanged` so preset-driven lamps update their `on` state and chip, and reconciles once in `Start`. Fan oscillates the mount yaw and spins blades. |
+| `RoomAction.cs` | Two modes. **Walls**: paint materials and `ShellFinishes` wall patterns (Paint/Dado/Stripes/Dots/TileLower/Brick). **Floor**: replaces every 2 m tile with the chosen finish. Floor colour themes are exposed through `SetTheme`/`CurrentTheme` for the separate room panel. Also maps a renderer to a piece index and returns every current piece for whole-floor highlighting. |
 | `DoorAction.cs` | Hinged door with open/close animation. Present for the kit, **not used in the scene** — the front door is a `SwapAction` that stays closed. |
-| `ActionProxy.cs` | Attached to wall/floor/ceiling/switch colliders to forward E to an action hosted elsewhere. `subtle` selects the faint surface highlight vs the strong object highlight. |
-| `DemoLighting.cs` | Day / Evening / Night presets from `Assets/CozyInteriors/Lighting/CI_Light_*.asset` (sun, sky, ambient trilight, volume, lamp levels), plus per-lamp on/off through the `_CI_LampLevel` shader global. |
+| `ActionProxy.cs` | Attached to wall/floor/ceiling/switch colliders to forward E to an action hosted elsewhere. `subtle` selects the faint surface highlight vs the strong object highlight; `scope` replaces a single renderer with a fixed group (ceiling). |
+| `DemoLighting.cs` | Day / Evening / Night presets (sun, sky, ambient trilight, volume), lamp units with one or more driven lights, `_CI_LampLevel` glow, and `LampChanged`/`TimeChanged` events. `Register(lamp, extraLights)` supports multi-emitter fixtures. |
+| `RoomSettingsAction.cs` | Always-available `T` panel: Day / Evening / Night and the floor colour theme, both read back from the live controllers. |
+| `FireplaceLightGuard.cs` | Reconfigures the fireplace light into a warm living-room spot after the initial spawn and after every fireplace swap. |
 
 Supporting art-side files that were modified for this demo (pack otherwise untouched):
 
@@ -115,7 +125,12 @@ Supporting art-side files that were modified for this demo (pack otherwise untou
 ## 4. Adding things
 
 **A new furniture swap:** add a `Swap(root, "Name", pos, yaw, new[] { PropChoice(folder, prefab, "Label") … }, 0)`
-call in `BuildInteractions`. Pivot is the prefab's own; yaw 0 faces −Z.
+call in `BuildInteractions`. Pivot is the prefab's own; yaw 0 faces −Z. Use
+`PrefabChoice.offset/yaw` when a variant (wall shelf, ceiling-hung pothos) needs a local lift or turn.
+
+**A new room-wide control:** add a row to `RoomSettingsAction.Build` (or a new action and a key in
+`PlayerRig.Update`). Read the selected value back from the live controller in `Groups` so the chip
+cannot drift out of sync.
 
 **A new paint colour:** add to `PaintNames`, `PaintSwatches` (UI chip) and `PaintTints` (material `_Tint`).
 

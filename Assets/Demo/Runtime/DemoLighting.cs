@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using CozyInteriors;
 using UnityEngine;
@@ -19,11 +20,17 @@ namespace InteriorDemo
 
         public TimeOfDay Current { get; private set; } = TimeOfDay.Day;
 
+        /// <summary>Raised whenever a preset is applied, so panels can refresh their chips.</summary>
+        public event Action<TimeOfDay> TimeChanged;
+
+        /// <summary>Raised whenever one lamp is actually on or off (manual or preset driven).</summary>
+        public event Action<LampLight, bool> LampChanged;
+
         class Unit
         {
             public LampLight lamp;
-            public Light point;
-            public float baseIntensity;
+            public Light[] lights;
+            public float[] baseIntensity;
             public Renderer[] shades;
             public Material[] authored;
             public bool on;
@@ -32,20 +39,20 @@ namespace InteriorDemo
         readonly List<Unit> units = new List<Unit>();
         Material skyInstance;
         Material offShade;
-        bool ready;
 
         void Awake()
         {
-            ready = true;
             var src = shadeMaterial != null ? shadeMaterial : LoadSoft("Assets/CozyInteriors/Materials/CI_M_Emissive.mat");
             if (src != null)
             {
                 offShade = new Material(src) { name = "CI_Emissive_Off", hideFlags = HideFlags.HideAndDontSave };
+                // Both the unlit floor and the lit value are the same pale tone, so a lamp shade reads as
+                // unlit fabric at every time of day instead of turning into a black hole when lamps are off.
                 if (offShade.HasProperty("_OffLevel")) offShade.SetFloat("_OffLevel", 0.42f);
-                if (offShade.HasProperty("_Intensity")) offShade.SetFloat("_Intensity", 0f);
+                if (offShade.HasProperty("_Intensity")) offShade.SetFloat("_Intensity", 0.42f);
             }
 
-            foreach (var l in lamps) AddUnit(l);
+            foreach (var l in lamps) Register(l, null);
             SetTimeOfDay(Current);
         }
 
@@ -58,12 +65,22 @@ namespace InteriorDemo
 #endif
         }
 
-        Unit AddUnit(LampLight lamp)
+        /// <summary>
+        /// Captures a lamp before it is switched. <paramref name="extraLights"/> replaces the authored
+        /// point when a fixture needs several emitters (three downlights, a pendant spot plus its point).
+        /// </summary>
+        public void Register(LampLight lamp, Light[] extraLights)
         {
-            if (lamp == null) return null;
-            var u = new Unit { lamp = lamp, point = lamp.Point };
-            if (u.point == null) u.point = lamp.GetComponentInChildren<Light>(true);
-            u.baseIntensity = u.point != null ? u.point.intensity : 1f;
+            if (lamp == null) return;
+            var existing = Find(lamp);
+            if (existing != null)
+            {
+                if (extraLights != null && extraLights.Length > 0) SetLights(existing, extraLights);
+                return;
+            }
+
+            var u = new Unit { lamp = lamp };
+            SetLights(u, LightsFor(lamp, extraLights));
 
             var shades = new List<Renderer>();
             var mats = new List<Material>();
@@ -76,9 +93,24 @@ namespace InteriorDemo
             }
             u.shades = shades.ToArray();
             u.authored = mats.ToArray();
-            u.on = true;
+            u.on = false;
             units.Add(u);
-            return u;
+        }
+
+        static Light[] LightsFor(LampLight lamp, Light[] extra)
+        {
+            if (extra != null && extra.Length > 0) return extra;
+            if (lamp.Point != null) return new[] { lamp.Point };
+            var fallback = lamp.GetComponentInChildren<Light>(true);
+            return fallback != null ? new[] { fallback } : Array.Empty<Light>();
+        }
+
+        static void SetLights(Unit u, Light[] lights)
+        {
+            u.lights = lights ?? Array.Empty<Light>();
+            u.baseIntensity = new float[u.lights.Length];
+            for (int i = 0; i < u.lights.Length; i++)
+                u.baseIntensity[i] = u.lights[i] != null ? u.lights[i].intensity : 1f;
         }
 
         Unit Find(LampLight lamp) => units.Find(u => u.lamp == lamp);
@@ -112,16 +144,23 @@ namespace InteriorDemo
                 if (volume != null && p.volumeProfile != null) volume.sharedProfile = p.volumeProfile;
             }
 
-            Shader.SetGlobalFloat("_CI_LampLevel", 1f);
+            // Global glow level tracks the preset; the off-shade material is pinned to the same tone, so
+            // "off" lamps stay pale instead of going black. Day keeps a little glow so a lamp switched on
+            // by hand is still visibly different from one that is off.
+            Shader.SetGlobalFloat("_CI_LampLevel", GlowLevel(t));
 
-            // Day: lamps off. Evening and night: lamps on, brighter at night.
-            float level = t == TimeOfDay.Night ? 1.15f : t == TimeOfDay.Evening ? 0.8f : 0f;
+            // Day: lamps off. Evening and night: lamps on automatically, brighter at night.
+            bool auto = t != TimeOfDay.Day;
+            float level = LampLevel(t);
             foreach (var u in units)
             {
-                u.on = level > 0f;
+                u.on = auto;
                 Drive(u, level);
             }
             DynamicGI.UpdateEnvironment();
+
+            TimeChanged?.Invoke(t);
+            foreach (var u in units) LampChanged?.Invoke(u.lamp, u.on);
         }
 
         public void SetLampOn(LampLight lamp, bool on)
@@ -130,6 +169,13 @@ namespace InteriorDemo
             if (u == null) return;
             u.on = on;
             Drive(u, LampLevel(Current));
+            LampChanged?.Invoke(lamp, on);
+        }
+
+        Unit AddUnit(LampLight lamp)
+        {
+            Register(lamp, null);
+            return Find(lamp);
         }
 
         public bool LampIsOn(LampLight lamp)
@@ -139,16 +185,24 @@ namespace InteriorDemo
         }
 
         static float LampLevel(TimeOfDay t) =>
-            t == TimeOfDay.Night ? 1.15f : t == TimeOfDay.Evening ? 0.8f : 0.7f;
+            t == TimeOfDay.Night ? 1.15f : t == TimeOfDay.Evening ? 0.85f : 0.65f;
+
+        float GlowLevel(TimeOfDay t) =>
+            t == TimeOfDay.Night ? 1.15f : t == TimeOfDay.Evening ? 0.85f : 0.35f;
 
         void Drive(Unit u, float level)
         {
-            bool lit = u.on && level > 0f;
-            if (u.point != null)
+            bool lit = u.on;
+            if (u.lights != null)
             {
-                u.point.enabled = lit;
-                u.point.intensity = lit ? Mathf.Max(0.25f, u.baseIntensity * level) : 0f;
-                u.point.shadows = LightShadows.None;
+                for (int i = 0; i < u.lights.Length; i++)
+                {
+                    var l = u.lights[i];
+                    if (l == null) continue;
+                    l.enabled = lit;
+                    l.intensity = lit ? Mathf.Max(0.05f, u.baseIntensity[i] * level) : 0f;
+                    l.shadows = LightShadows.None;
+                }
             }
             if (u.shades == null) return;
             for (int i = 0; i < u.shades.Length; i++)

@@ -38,10 +38,16 @@ namespace InteriorDemo
         public bool PointerOverUI { get; private set; }
         public bool PanelOpen => active != null;
 
+        [Tooltip("Always-available room panel (time of day + floor theme).")]
+        public RoomSettingsAction settings;
+        public RoomSettingsAction Settings => settings;
+
         class Chip
         {
             public RectTransform rect;
             public Image bg;
+            public Text label;
+            public bool selected;
             public int group, index;
         }
 
@@ -84,9 +90,9 @@ namespace InteriorDemo
             promptBg.enabled = false;
 
             // ---- controls cue, bottom left
-            var cue = Txt("Cue", root, "WASD walk    SHIFT run    E interact    ESC close", 19,
+            var cue = Txt("Cue", root, "WASD walk    SHIFT run    E interact    T room settings    ESC close", 19,
                 new Color32(0xE8, 0xDF, 0xD0, 150), TextAnchor.LowerLeft);
-            Pin(cue.rectTransform, new Vector2(0f, 0f), new Vector2(42, 34), new Vector2(760, 28));
+            Pin(cue.rectTransform, new Vector2(0f, 0f), new Vector2(42, 34), new Vector2(900, 28));
 
             // ---- toast
             var tgo = new GameObject("Toast", typeof(RectTransform), typeof(CanvasGroup));
@@ -114,8 +120,8 @@ namespace InteriorDemo
             title = Txt("Title", panel, "", 27, Paper, TextAnchor.MiddleLeft);
             Pin(title.rectTransform, new Vector2(0f, 1f), new Vector2(30f, -20f), new Vector2(560, 34));
 
-            hint = Txt("Hint", panel, "E or ESC to close", 18, new Color32(0x9E, 0x92, 0x82, 255), TextAnchor.MiddleRight);
-            Pin(hint.rectTransform, new Vector2(1f, 1f), new Vector2(-30f, -22f), new Vector2(260, 26));
+            hint = Txt("Hint", panel, "click or 1-9  ·  ESC", 16, new Color32(0x9E, 0x92, 0x82, 255), TextAnchor.MiddleRight);
+            Pin(hint.rectTransform, new Vector2(1f, 1f), new Vector2(-30f, -22f), new Vector2(220, 26));
 
             content = (RectTransform)new GameObject("Content", typeof(RectTransform)).transform;
             content.SetParent(panel, false);
@@ -146,8 +152,8 @@ namespace InteriorDemo
 
             var keys = Txt("Keys", sr,
                 "WASD  walk          SHIFT  run          MOUSE  look\n" +
-                "E  open the change panel for what you are looking at          ESC  close\n" +
-                "1 - 9  pick an option while the panel is open", 24,
+                "E  open the change panel for what you are looking at          T  room settings\n" +
+                "ESC  close         1 - 9  pick an option while a panel is open", 24,
                 new Color32(0xB3, 0xA6, 0x93, 255), TextAnchor.MiddleCenter);
             Pin(keys.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0f, 6f), new Vector2(1400, 110));
 
@@ -205,6 +211,18 @@ namespace InteriorDemo
             startScreen.SetActive(false);
         }
 
+        /// <summary>Creates the always-available room settings panel source (time of day + floor theme).</summary>
+        public void Bind(DemoLighting lighting, RoomAction floor)
+        {
+            if (settings != null) return;
+            var go = new GameObject("RoomSettings");
+            go.transform.SetParent(transform, false);
+            settings = go.AddComponent<RoomSettingsAction>();
+            settings.lighting = lighting;
+            settings.floor = floor;
+            settings.Build();
+        }
+
         // ------------------------------------------------------------------ frame
 
         void Update()
@@ -252,6 +270,17 @@ namespace InteriorDemo
                 }
             }
 
+            // Pointer feedback: cards brighten under the mouse so the panel feels like a menu.
+            for (int i = 0; i < chips.Count; i++)
+            {
+                var c = chips[i];
+                bool over = active != null && RectTransformUtility.RectangleContainsScreenPoint(c.rect, mp, null);
+                if (c.selected) c.bg.color = ChipOn;
+                else c.bg.color = over ? new Color(1f, 1f, 1f, 0.17f) : ChipTone;
+                if (!c.selected && c.label != null)
+                    c.label.color = over ? Paper : new Color32(0xE2, 0xD8, 0xC8, 255);
+            }
+
             float dt = Time.unscaledDeltaTime;
             panelT = Mathf.MoveTowards(panelT, active != null ? 1f : 0f, dt * 7f);
             panelGroup.alpha = panelT;
@@ -283,6 +312,12 @@ namespace InteriorDemo
 
         // ------------------------------------------------------------- panel build
 
+        // Cards are laid out in centred rows. Anything past five options wraps onto a second row
+        // instead of running off the panel, and every label shrinks to fit rather than being cut.
+        const float MaxRowWidth = 660f;
+        const float MinChipW = 96f, MaxChipW = 118f, ChipH = 120f, ChipGap = 10f;
+        const float GroupGap = 18f, PadX = 28f, PadTop = 58f, PadBottom = 16f;
+
         void Rebuild()
         {
             chips.Clear();
@@ -299,32 +334,49 @@ namespace InteriorDemo
             var groups = active.Groups;
             float y = 0f;
             float widest = 0f;
+            int number = 1;
 
-            const float chipW = 104f, chipH = 118f, gap = 10f;
-
-            foreach (var g in groups)
+            for (int gi = 0; gi < groups.Count; gi++)
             {
+                var g = groups[gi];
                 if (!string.IsNullOrEmpty(g.label))
                 {
-                    var lbl = Txt("GroupLabel", content, g.label.ToUpperInvariant(), 16,
+                    var lbl = Txt("GroupLabel", content, g.label.ToUpperInvariant(), 15,
                         new Color32(0x9E, 0x92, 0x82, 255), TextAnchor.MiddleLeft);
-                    Pin(lbl.rectTransform, new Vector2(0.5f, 1f), new Vector2(0f, -y), new Vector2(1600, 20));
-                    y += 26f;
+                    Pin(lbl.rectTransform, new Vector2(0.5f, 1f), new Vector2(0f, -y - 2f), new Vector2(MaxRowWidth, 20));
+                    y += 28f;
                 }
 
                 int n = g.options.Count;
-                float total = n * chipW + (n - 1) * gap;
-                widest = Mathf.Max(widest, total);
-                float x = -total * 0.5f + chipW * 0.5f;
+                if (n == 0) continue;
+
+                // Five cards read comfortably in one row; longer sets split into balanced rows.
+                int rows = n <= 5 ? 1 : (n <= 8 ? 2 : 2);
+                int perRow = Mathf.CeilToInt(n / (float)rows);
+                float chipW = Mathf.Clamp((MaxRowWidth - (perRow - 1) * ChipGap) / perRow, MinChipW, MaxChipW);
 
                 for (int i = 0; i < n; i++)
                 {
+                    if (i % perRow == 0)
+                    {
+                        int inRow = Mathf.Min(perRow, n - i);
+                        float rowW = inRow * chipW + (inRow - 1) * ChipGap;
+                        widest = Mathf.Max(widest, rowW);
+                    }
+
+                    int col = i % perRow;
+                    int row = i / perRow;
+                    int countThisRow = Mathf.Min(perRow, n - row * perRow);
+                    float rowWidth = countThisRow * chipW + (countThisRow - 1) * ChipGap;
+                    float x = -rowWidth * 0.5f + chipW * 0.5f + col * (chipW + ChipGap);
+                    float top = -y - row * (ChipH + ChipGap);
+
                     var opt = g.options[i];
                     bool sel = i == g.current;
 
                     var cr = (RectTransform)new GameObject("Chip", typeof(RectTransform)).transform;
                     cr.SetParent(content, false);
-                    Pin(cr, new Vector2(0.5f, 1f), new Vector2(x, -y - chipH * 0.5f), new Vector2(chipW, chipH));
+                    Pin(cr, new Vector2(0.5f, 1f), new Vector2(x, top), new Vector2(chipW, ChipH));
 
                     var bg = Img("Bg", cr, Round, sel ? ChipOn : ChipTone);
                     bg.type = Image.Type.Sliced;
@@ -333,36 +385,61 @@ namespace InteriorDemo
                     if (opt.hasColor)
                     {
                         var sw = Img("Swatch", cr, Circle, opt.color);
-                        Pin(sw.rectTransform, new Vector2(0.5f, 1f), new Vector2(0f, -40f), new Vector2(52, 52));
+                        Pin(sw.rectTransform, new Vector2(0.5f, 1f), new Vector2(0f, -42f), new Vector2(46, 46));
                     }
                     else if (opt.icon != null)
                     {
                         var ic = Img("Icon", cr, null, Color.white);
                         ic.sprite = opt.icon;
                         ic.preserveAspect = true;
-                        Pin(ic.rectTransform, new Vector2(0.5f, 1f), new Vector2(0f, -40f), new Vector2(56, 56));
+                        Pin(ic.rectTransform, new Vector2(0.5f, 1f), new Vector2(0f, -42f), new Vector2(52, 52));
                     }
                     else
                     {
                         var glyph = Img("Dot", cr, Circle, sel ? Ink : new Color(1f, 1f, 1f, 0.28f));
-                        Pin(glyph.rectTransform, new Vector2(0.5f, 1f), new Vector2(0f, -40f), new Vector2(14, 14));
+                        Pin(glyph.rectTransform, new Vector2(0.5f, 1f), new Vector2(0f, -42f), new Vector2(12, 12));
                     }
 
                     var txt = Txt("Label", cr, opt.name, 15,
                         sel ? Ink : new Color32(0xE2, 0xD8, 0xC8, 255), TextAnchor.UpperCenter);
-                    Pin(txt.rectTransform, new Vector2(0.5f, 0f), new Vector2(0f, 10f), new Vector2(chipW - 12, 38));
+                    Pin(txt.rectTransform, new Vector2(0.5f, 0f), new Vector2(0f, 8f), new Vector2(chipW - 10, 42));
                     txt.horizontalOverflow = HorizontalWrapMode.Wrap;
                     txt.verticalOverflow = VerticalWrapMode.Truncate;
+                    txt.resizeTextForBestFit = true;
+                    txt.resizeTextMinSize = 10;
+                    txt.resizeTextMaxSize = 15;
 
-                    chips.Add(new Chip { rect = cr, bg = bg, group = groups.IndexOf(g), index = i });
-                    x += chipW + gap;
+                    // Number badges make the 1-9 shortcuts discoverable.
+                    if (number <= 9)
+                    {
+                        var key = Img("Key", cr, Round, sel ? new Color(0f, 0f, 0f, 0.10f) : new Color(1f, 1f, 1f, 0.10f));
+                        key.type = Image.Type.Sliced;
+                        Pin(key.rectTransform, new Vector2(0f, 1f), new Vector2(8f, -8f), new Vector2(20, 20));
+                        var kn = Txt("N", key.rectTransform, number.ToString(), 11,
+                            sel ? new Color32(0x6A, 0x5C, 0x4C, 255) : new Color32(0xB9, 0xAC, 0x99, 255),
+                            TextAnchor.MiddleCenter);
+                        Stretch(kn.rectTransform, 0, 0);
+                    }
+
+                    chips.Add(new Chip
+                    {
+                        rect = cr, bg = bg, label = txt, selected = sel,
+                        group = gi, index = i,
+                    });
+                    number++;
                 }
-                y += chipH + 14f;
+
+                int groupRows = Mathf.CeilToInt(n / (float)perRow);
+                y += groupRows * (ChipH + ChipGap) + GroupGap - ChipGap;
             }
 
-            float width = Mathf.Max(420f, widest + 72f);
-            content.sizeDelta = new Vector2(width - 60f, y);
-            panel.sizeDelta = new Vector2(width, y + 62f + 18f);
+            float width = Mathf.Max(440f, widest + PadX * 2f);
+            content.sizeDelta = new Vector2(width - PadX * 2f, y);
+            panel.sizeDelta = new Vector2(width, PadTop + y + PadBottom);
+
+            // Long titles get the space the hint does not need.
+            float hintW = Mathf.Max(120f, hint.preferredWidth + 8f);
+            title.rectTransform.sizeDelta = new Vector2(Mathf.Max(190f, width - PadX * 2f - hintW - 24f), 34);
         }
 
         // ----------------------------------------------------------------- helpers

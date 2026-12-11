@@ -39,8 +39,8 @@ namespace InteriorDemo
             var prefab = choices[index].prefab;
             if (prefab == null) return;
             var spawned = Instantiate(prefab, transform);
-            spawned.transform.localPosition = Vector3.zero;
-            spawned.transform.localRotation = Quaternion.identity;
+            spawned.transform.localPosition = choices[index].offset;
+            spawned.transform.localRotation = Quaternion.Euler(0f, choices[index].yaw, 0f);
             spawned.transform.localScale = Vector3.one;
             spawned.name = prefab.name;
         }
